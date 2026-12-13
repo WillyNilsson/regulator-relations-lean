@@ -1,0 +1,68 @@
+{
+  "manuscript_version": "1.4",
+  "base_article": "https://certxiv.org/abs/certxiv:2612.00071v1",
+  "public_review_id": "rev-22ed42370328",
+  "base_public_commit": "59bdb283bcbcb9346f19ec6201192d59ff9749de",
+  "base_public_tree": "75cbf847af9a2bfaac8e1e60d3defcf8ee44f651",
+  "base_files_verified_by_git_blob": 956,
+  "formal_input_comparison": {
+    "file_count": 890,
+    "lean_source_count": 878,
+    "all_byte_identical": true,
+    "unchanged_git_subtrees": {
+      "Proof": "f995ce3975d81c0b9305ac460b3a1cc6e11ff180",
+      "Checks": "1ea9588389ada1e3384df76de43a58a28ad85162"
+    },
+    "root_inputs_sha256": {
+      "verify.py": "818387f34736748660f3ddb5675c581ea8b64e55794ceec43a53b3dcd62dd2d6",
+      "certxiv.json": "6324f67fb99005e90de294a235946f05075797534d8cfac95b124ad932eee88f"
+    },
+    "protected_input_digest_sha256": "a244944093b112677570ec4d42525e83a452b44fde38887e8b02bf8c52f635ca",
+    "digest_format": "Sorted protected paths; each line SHA256, two spaces, path, LF. Protected paths are all Proof/ and Checks/ files plus root verify.py and certxiv.json."
+  },
+  "new_lean_build": false,
+  "new_kernel_replay": false,
+  "new_finite_proof_suite_run": false,
+  "written_calculation": "Exact four 3x3 sign minors 4,-4,4,-4; no numerical unit-index calculation or new formal theorem. See clarification-calculations.json.",
+  "retained_evidence_scope": "Version 1.3 226-report build and five ordinary module checks; source-identical version 1.2 original ordinary checks and reduced 300-module p-adic fresh traversal. No combined full fresh replay claimed. Existing receipts and current-integration.json are preserved unchanged.",
+  "public_status_snapshot": {
+    "declared_requested_tcb": "TCB-0",
+    "earned_displayed_tcb": "TCB-2",
+    "sandbox_job": "job-2a55f61aa980",
+    "sandbox_commit": "59bdb283bcbcb9346f19ec6201192d59ff9749de",
+    "lean_job": "job-2e84a5a3e501",
+    "lean_status_in_observed_record": "queued",
+    "note": "This is the observed public version-1 snapshot, not an assertion of a later live status."
+  },
+  "source_tex_sha256": "c63f57574f674d2e6f7897e2a46bf7d0d6e69a96c03e704e813a2e0a4bbf63af",
+  "source_pdf_sha256": "77345183d988dcbb332b76ed0fc6a993e1b50304f06657d0a26318e5391bb124",
+  "references_bib_sha256": "411d0863919ada18b667b10098bfadb9d61767084bb1963783b772f4a98828e5",
+  "bibliography_unchanged": true,
+  "build": {
+    "command": [
+      "tectonic",
+      "--untrusted",
+      "--keep-logs",
+      "--outdir",
+      "Manuscript",
+      "Manuscript/source.tex"
+    ],
+    "exit_code": 0,
+    "pages": 13,
+    "bytes": 152188,
+    "log_sha256": "4921b6080fdc6d102df9dfb3448fd4129468d96ff72141c4b0df861be4604c25",
+    "overfull_boxes": 0,
+    "underfull_note": "One underfull hbox, badness 1688, source lines 493\u2013494; no clipping observed.",
+    "visual_review_pages": [
+      1,
+      2,
+      7,
+      8,
+      11,
+      12,
+      13
+    ],
+    "visual_review": "Abstract and scope, relation-ideal explanation, residue boundary example, 3x3 unit-index coefficient, weighted-minor invariance, transport hypotheses, formal boundary and references inspected. Removed the obsolete forced page break after the opening convention to avoid an almost empty page."
+  },
+  "bounded_second_agent_source_review": "A second ChatGPT/Codex agent compared the new coefficient and unit/place arguments with the actual formal definitions. It confirmed the weighted column convention, norm sum, orientation signs, integral versus rational basis distinction, determinant -4 and the complex-ideal/local-transport scope. This was an AI source read, not a proof replay or human review."
+}

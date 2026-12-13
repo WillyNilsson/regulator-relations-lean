@@ -1,0 +1,113 @@
+{
+  "convention": "Rows are the three quadratic fundamental units, columns the four real embeddings. Multiply row i by R_Ki.",
+  "full_sign_matrix": [
+    [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "minors": [
+    {
+      "deleted_place": 0,
+      "matrix": [
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "determinant": 4
+    },
+    {
+      "deleted_place": 1,
+      "matrix": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      "determinant": -4
+    },
+    {
+      "deleted_place": 2,
+      "matrix": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      "determinant": 4
+    },
+    {
+      "deleted_place": 3,
+      "matrix": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "determinant": -4
+    }
+  ],
+  "absolute_determinant_factor": 4,
+  "unit_index": "Q=[E_L:E_K1 E_K2 E_K3]",
+  "conclusion": "Q*R_L = 4*R_K1*R_K2*R_K3",
+  "scope": "Exact small determinant calculation supporting the written coefficient derivation; no number-field unit index computation or new Lean run."
+}

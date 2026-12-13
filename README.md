@@ -1,16 +1,36 @@
 # All polynomial relations among number field regulators
 
-**Research manuscript 1.3, 13 December 2026.** Willy Nilsson directed the
+**Research manuscript 1.4, 13 December 2026.** Willy Nilsson directed the
 project. ChatGPT/Codex did the technical research, formalization, checks and
 writing. The manuscript and notice credit OpenAI and Mathlib. Claude provided
 an earlier source critique. This is an AI-assisted research artifact; local
 verification does not constitute independent human mathematical review.
 
 Public source repository: <https://github.com/WillyNilsson/regulator-relations-lean>.
-The preceding v1.2 release is commit `1dcdf12aedbd9d99fb8e3f98d43c1d1ba11b7a2a`.
+The preceding manuscript 1.3 was published as certXiv version 1 at commit
+`59bdb283bcbcb9346f19ec6201192d59ff9749de`.
 The repository and certXiv publication records determine which revision is live.
 
-## Result and new formal theorem
+## Manuscript 1.4 clarification
+
+This prose revision responds to the public review of
+[certXiv:2612.00071v1](https://certxiv.org/abs/certxiv:2612.00071v1).
+The abstract now repeats the degree-at-least-two restriction for residue
+pairs. Local transport omits pi and excludes the local prime from the added
+prime logarithms. Direct equal-row identities need neither logarithm theorem;
+local nonvanishing uses the p-adic theorem alone; equality of the full complex
+and local vanishing ideals uses both. The manuscript also derives the
+biquadratic coefficient `4/Q` from the unit index and proves invariance under
+fundamental-unit and deleted-place choices with the specified weights and
+real orientation. Dependence on the embedding j in complex signature remains.
+
+Every proof, checker and build input is unchanged. No Lean build or kernel
+replay was run for manuscript 1.4. The retained replay evidence below has its
+original cumulative scope. See [the public review response](REVIEW_RESPONSE.md)
+and `Evidence/manuscript-v1.4.json` for this revision's source comparison and
+PDF build.
+
+## Result and formal theorem
 
 Start with [the paper](Manuscript/source.pdf), its
 [editable source](Manuscript/source.tex), the [claim ledger](CLAIM_LEDGER.md),
@@ -19,14 +39,16 @@ and the [independent audit](INDEPENDENT_AUDIT.md).
 
 For each number field, count embeddings fixed by each symmetry in a common
 normal closure, average with the count after complex conjugation, and subtract
-one. These rows determine the algebraic relations among the field regulators.
+one. These rows determine the normalized algebraic relations among the field regulators.
 Equal rows give rational quotients without the imported logarithm theorem.
 The converse uses OpenAI's complex logarithm result. The paper also treats
 zeta residues, prime logarithms and a specified signed determinant over each
-p-adic field.
+p-adic field. Coefficients in the original coordinates additionally use the
+rational calibration constructed from unit data and any prescribed algebraic
+scales; the row table alone does not compute those arithmetic constants.
 
-This revision closes the former formal gap between coefficient grouping and
-the entire polynomial relation ideal. The new closed theorem
+Version 1.3 closed the former formal gap between coefficient grouping and
+the entire polynomial relation ideal. Its closed theorem
 `RegulatorRelations.Result.prime_relation_ideals` identifies an actual
 `RingHom.ker` with an `Ideal.span`. It chooses **one positive rational
 calibration before every finite prime set, finite monomial family and family
@@ -106,7 +128,7 @@ lake env leanchecker --fresh -v PadicOnlyTarget
 ```
 
 `--fresh-all` instead freshly checks `RegulatorIdealTarget` and all imports.
-This stronger combined traversal was **not rerun in the present audit**.
+This stronger combined traversal was **not run for manuscript 1.3 or 1.4**.
 The actual evidence is cumulative and bound to unchanged source hashes:
 
 - v1.2 rebuilt the whole original target, checked all fourteen original local
@@ -119,6 +141,8 @@ The actual evidence is cumulative and bound to unchanged source hashes:
 `Evidence/current-full-*` and `current-padic-*` retain the v1.2 receipts.
 `Evidence/current-integration.json` binds the final shipped inputs to both.
 The older unprefixed replay records concern v1.1.
+That integration record retains manuscript 1.3's PDF/source hashes; the
+manuscript-1.4 comparison is recorded separately without replacing its receipts.
 
 ## Manuscript and provenance
 
@@ -143,6 +167,10 @@ foundational dependencies. It does not establish priority, every prose
 corollary or the prose-to-type correspondence. The bounded literature review
 is documented in the historical audit and provenance receipts.
 
-A local check does not assert a certXiv status or TCB tier. The venue must run
-its own validation; automatic multi-module invocation can have different
-resource requirements. The upstream Apache notice is retained.
+The observed public version-1 record declared/requested TCB-0 and displayed
+TCB-2 from the sandboxed Python replay (`job-2a55f61aa980`); its separate Lean
+job (`job-2e84a5a3e501`) was queued in that record. Requested and earned tiers
+are distinct. The requested formal tier concerns the actual closed relation
+ideal and scoped formal targets, while the written applications stay labeled.
+A local ordinary check does not establish a fresh combined venue replay.
+The upstream Apache notice is retained.

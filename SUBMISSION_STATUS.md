@@ -1,13 +1,22 @@
-# Submission status: Regulator relations v1.3
+# Submission status: Regulator relations manuscript 1.4
 
-**13 December 2026; prepared update to the public source repository.**
+**13 December 2026; prepared prose revision of public certXiv version 1.**
 The full polynomial relation ideal is now an actual named Lean kernel/ideal
 span equality. The default build and replay include the new theorem. The
 correct simultaneous calibration, normalized pure generators and arbitrary
 nonzero algebraic scales are explicit. Publication/venue status is determined
 by the repository and certXiv records, not by these local receipts.
 
-## Executed gates
+Manuscript 1.4 corrects the abstract's residue-degree and local-transport
+scope, distinguishes row data from calibration coefficients, computes the
+biquadratic coefficient `4/Q`, and proves the stated weighted-minor choice
+invariance. All proof, checker and build inputs remain byte-identical to
+`59bdb283bcbcb9346f19ec6201192d59ff9749de`. No Lean build, kernel replay or
+finite proof suite was rerun for this prose revision. The exact 3×3 sign
+determinants supporting its new written explanation were computed directly.
+`Evidence/manuscript-v1.4.json` identifies the revised source/PDF and comparison.
+
+## Retained executed gates from manuscripts 1.2 and 1.3
 
 | Gate | Result and exact scope | Evidence |
 | --- | --- | --- |
@@ -19,7 +28,7 @@ by the repository and certXiv records, not by these local receipts.
 | Integrity | Nineteen local files, 859 upstream sources, 583 direct Mathlib roots, pinned package revisions and unchanged 300-module p-adic boundary passed | `current-ideal-build.log`, `current-integration.json` |
 | Source screen | Comment/string-aware scan of all 878 Lean sources; no proof placeholders or explicit axiom declarations | `current-source-scan.json` |
 | Finite evidence | Standard-library replay: 3,572 finite action pairs plus exact polynomial/matrix examples | `current-finite-replay.txt`, `.json` |
-| Manuscript | Thirteen-page v1.3 TeX/PDF rebuilt with Tectonic; modified verification pages visually checked, no overfull boxes; new ideal theorem and remaining formal scope explicit | `Manuscript/source.tex`, `source.pdf` |
+| Previous manuscript | Manuscript 1.3 TeX/PDF was built with Tectonic; its source and PDF hashes remain in the original integration receipt | `current-integration.json`; the current manuscript-1.4 build is recorded separately |
 
 The v1.3 ordinary kernel stage took 398.413 seconds. It checks
 local modules against compiled imports; it does not freshly rebuild the
@@ -50,8 +59,14 @@ sequence. Current receipts retain their original local execution paths.
 
 The repository is <https://github.com/WillyNilsson/regulator-relations-lean>.
 The preserved v1.2 base is commit `1dcdf12aedbd9d99fb8e3f98d43c1d1ba11b7a2a`.
-The root collaborator handles publishing this update and the venue replay.
-These local gates alone do not award a certXiv TCB tier.
+The observed public version-1 record at commit
+`59bdb283bcbcb9346f19ec6201192d59ff9749de` declared/requested TCB-0 and displayed
+TCB-2 from sandboxed Python job `job-2a55f61aa980`. Its separate TCB-0 Lean job,
+`job-2e84a5a3e501`, was queued in that record. The declaration, displayed earned
+tier and pending formal job are different facts. The requested formal tier
+is scoped to the closed relation ideal and the other actual formal targets;
+it does not assert that every written application is formalized. These local
+gates alone do not award a new venue tier or establish a combined fresh replay.
 
 The formal ideal theorem is for ordinary multivariate polynomials with
 nonnegative exponents. Laurent scalar clearing, transcendence degree, the

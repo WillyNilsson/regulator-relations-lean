@@ -1,5 +1,32 @@
 # Independent audit update: full polynomial relation ideals
 
+## Manuscript 1.4 clarification
+
+This is a narrow AI source review and prose correction, not a new independent
+human audit or proof replay. The residue-pair assertion now repeats that both
+field degrees exceed one. Local transport explicitly omits pi and requires
+the local prime outside the adjoined prime set. Direct equal-row identities,
+p-adic-only nonvanishing, and the two-logarithm full vanishing equivalence
+retain their distinct assumptions. The latter is a formal universal
+polynomial iff; the local ideal description combines it with the formal
+complex `Ideal.span` equality.
+
+The biquadratic example now derives `R_L=(4/Q)R_K1 R_K2 R_K3`, with Q the
+index of the product of the quadratic unit groups. The exact sign-matrix
+minors are 4, -4, 4, -4; their subgroup regulator is Q times the full one.
+The local section also proves fundamental-unit and deleted-place invariance
+with the multiplicity weights and real orientation retained. A rational
+basis change multiplies both oriented determinants by the same positive
+rational factor. The possible dependence on j in complex signature remains.
+These are written arguments, with no added Lean declaration. All proof,
+checker and build files are unchanged from the public manuscript-1.3 source.
+
+The public version-1 snapshot requested/declared TCB-0, earned/displayed TCB-2
+for sandboxed Python, and listed the separate Lean job as queued. The public
+review's description of TCB-2 as the declaration does not match that metadata.
+The retained evidence below distinguishes ordinary module checks from the
+reduced p-adic fresh traversal; no full combined fresh run is asserted.
+
 ## Outcome
 
 Version 1.3 closes the explicit formal gap identified in the v1.2 audit:
