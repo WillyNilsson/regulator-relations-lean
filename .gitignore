@@ -1,0 +1,7 @@
+Proof/.lake/
+**/__pycache__/
+*.pyc
+Manuscript/*.aux
+Manuscript/*.log
+Manuscript/*.out
+Manuscript/*.synctex.gz

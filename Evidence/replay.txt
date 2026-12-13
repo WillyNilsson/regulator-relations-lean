@@ -1,0 +1,1845 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+Local hashes, five negative controls, 859 upstream modules and 583 direct Mathlib imports passed.
+✔ [3744/3755] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Shuffle (1.0s)
+✔ [3745/3756] Built OAI.NumberTheory.Transcendence.Basic (3.1s)
+✔ [3748/3757] Built OAI.NumberTheory.Transcendence.Curves.Paths.TWordsCore (3.2s)
+✔ [3750/3757] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Defs (2.7s)
+✔ [3751/3758] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.KZ (2.8s)
+✔ [3759/3795] Built OAI.NumberTheory.Transcendence.Curves.Paths.TWordsBasis (4.7s)
+✔ [3786/3795] Built OAI.NumberTheory.Transcendence.Groups.Structure.Jordan (3.3s)
+✔ [3787/3823] Built OAI.NumberTheory.Transcendence.Drive.AGL (3.0s)
+✔ [3851/3865] Built OAI.NumberTheory.Transcendence.Groups.Structure.NilExp (4.2s)
+✔ [3853/3865] Built OAI.NumberTheory.Transcendence.MatrixApprox.Defs (3.7s)
+✔ [3854/3871] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs (5.5s)
+✔ [3862/3871] Built OAI.NumberTheory.Transcendence.Curves.Paths.TWordsExp (6.0s)
+✔ [3863/3871] Built Regulators (26s)
+✔ [3864/3871] Built OAI.NumberTheory.Transcendence.Torsion.ZHat (3.2s)
+✔ [3865/3871] Built OAI.NumberTheory.Transcendence.Arith.Galois (9.0s)
+✔ [3866/3875] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Actor (3.1s)
+✔ [3867/3877] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient (1.4s)
+✔ [3869/3877] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Defs (3.5s)
+✔ [3870/3877] Built OAI.NumberTheory.Transcendence.Drive.Defs (6.4s)
+✔ [3871/3882] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support (3.4s)
+✔ [3874/3886] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Coords (3.1s)
+✔ [3875/3886] Built OAI.NumberTheory.Transcendence.Groups.RSys.Matrix (6.6s)
+✔ [3876/3886] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Basic (5.8s)
+✔ [3877/3886] Built OAI.NumberTheory.Transcendence.Groups.RSys.Block (19s)
+✔ [3878/3886] Built OAI.NumberTheory.Transcendence.Arith.Often (20s)
+✔ [3879/3887] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Rep (4.8s)
+✔ [3880/3887] Built OAI.NumberTheory.Transcendence.MixedTate.Kalman (7.2s)
+✔ [3881/3887] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Lower (4.7s)
+✔ [3882/3911] Built OAI.NumberTheory.Transcendence.Mobile.Basic (7.4s)
+✔ [3898/3919] Built FixedCounts (48s)
+✔ [3907/3919] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Drive (5.1s)
+✔ [3908/3920] Built OAI.NumberTheory.Transcendence.Arith.Adelic.Defs (6.8s)
+✔ [3910/3920] Built OAI.NumberTheory.Transcendence.MatrixApprox.Basic (5.9s)
+✔ [3911/3920] Built Scaled (8.3s)
+✔ [3912/3920] Built Fields (16s)
+✔ [3915/3921] Built OAI.NumberTheory.Transcendence.MixedTate.Kalman.Reach (4.1s)
+✔ [3916/3922] Built OAI.NumberTheory.Transcendence.Mobile.Spec (4.7s)
+✔ [3917/3922] Built OAI.NumberTheory.Transcendence.Mobile.Graph (5.2s)
+✔ [3918/3922] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Degree (4.6s)
+✔ [3919/3933] Built OAI.NumberTheory.Transcendence.Drive.Operations (5.7s)
+✔ [3923/3936] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.World (3.0s)
+✔ [3924/3938] Built OAI.NumberTheory.Transcendence.Arith.Adelic.Basic (3.1s)
+✔ [3925/3938] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm (4.4s)
+✔ [3926/3940] Built OAI.NumberTheory.Transcendence.Arith.Place.Defs (6.7s)
+✔ [3927/3940] Built OAI.NumberTheory.Transcendence.Mobile.Machine (5.2s)
+✔ [3929/3942] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Bounds (6.0s)
+✔ [3934/3948] Built OAI.NumberTheory.Transcendence.Arith.Place.Value (5.0s)
+✔ [3936/3948] Built OAI.NumberTheory.Transcendence.Mobile.Carry (6.7s)
+✔ [3937/3948] Built OAI.NumberTheory.Transcendence.MatrixApprox.Det (3.3s)
+✔ [3938/3953] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Qual (3.8s)
+✔ [3941/3953] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Span (2.4s)
+✔ [3942/3955] Built OAI.NumberTheory.Transcendence.Arith.Place.Padic (5.3s)
+✔ [3943/3957] Built OAI.NumberTheory.Transcendence.Curves.Basic (1.6s)
+✔ [3944/3957] Built OAI.NumberTheory.Transcendence.Geo.Analytic.Plots (5.5s)
+✔ [3945/3957] Built OAI.NumberTheory.Transcendence.AffineSol (3.4s)
+✔ [3946/3957] Built OAI.NumberTheory.Transcendence.Arith.Place.Product (4.5s)
+✔ [3947/3957] Built OAI.NumberTheory.Transcendence.Curves.AlgebraDefs (2.1s)
+✔ [3948/3957] Built OAI.NumberTheory.Transcendence.Geo.An.Sol (2.0s)
+✔ [3949/3957] Built OAI.NumberTheory.Transcendence.Geo.Analytic.Models (6.7s)
+✔ [3950/3981] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Logs (6.3s)
+✔ [3967/3982] Built OAI.NumberTheory.Transcendence.Arith.Place.Budget (5.7s)
+✔ [3970/3984] Built OAI.NumberTheory.Transcendence.Curves.Integrals.OneForm (7.0s)
+✔ [3972/3984] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic (5.8s)
+✔ [3973/3984] Built OAI.NumberTheory.Transcendence.Geo.Analytic.Chart (6.5s)
+✔ [3974/3984] Built OAI.NumberTheory.Transcendence.Curves.Integrals.LocalSolve (3.3s)
+✔ [3975/3984] Built OAI.NumberTheory.Transcendence.Curves.Integrals.PathDeriv (4.1s)
+✔ [3976/3985] Built OAI.NumberTheory.Transcendence.Shared.Matrix.Shift (4.4s)
+✔ [3977/3985] Built OAI.NumberTheory.Transcendence.Shared.TatePeriod (2.5s)
+✔ [3979/3986] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Basic (5.1s)
+✔ [3980/3991] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations (5.8s)
+✔ [3982/3993] Built OAI.NumberTheory.Transcendence.MixedTate.TMatrix.Defs (4.9s)
+✔ [3986/3995] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Holonomy (5.3s)
+✔ [3987/3995] Built OAI.NumberTheory.Transcendence.Curves.Punctured (6.2s)
+✔ [3988/3995] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.WorldProof (7.1s)
+✔ [3989/3995] Built OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular (2.6s)
+✔ [3990/3995] Built OAI.NumberTheory.Transcendence.Curves.Integrals.PathMatrix (3.2s)
+✔ [3991/4003] Built OAI.NumberTheory.Transcendence.Geo.Gauge.Basis (7.7s)
+✔ [4019/4031] Built OAI.NumberTheory.Transcendence.Curves.Paths.PathBasis (5.9s)
+✔ [4021/4034] Built OAI.NumberTheory.Transcendence.Curves.Cover.Defs (7.3s)
+✔ [4023/4034] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Engine (10s)
+✔ [4024/4034] Built OAI.NumberTheory.Transcendence.Curves.Paths.Matrices (6.6s)
+✔ [4026/4044] Built OAI.NumberTheory.Transcendence.Curves.PeriodDefs (4.4s)
+✔ [4029/4045] Built OAI.NumberTheory.Transcendence.Curves.Algebra (5.4s)
+✔ [4030/4045] Built OAI.NumberTheory.Transcendence.Curves.SolMaps (7.5s)
+✔ [4031/4045] Built OAI.NumberTheory.Transcendence.Curves.ShrinkSpec (3.7s)
+✔ [4032/4048] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.PolylogCoeff (4.8s)
+✔ [4033/4052] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Lyndon (4.0s)
+✔ [4034/4052] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Series (2.6s)
+✔ [4041/4060] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Deletion (3.9s)
+✔ [4042/4060] Built OAI.NumberTheory.Transcendence.Curves.ComparisonSpec (4.6s)
+✔ [4043/4060] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Words (2.5s)
+✔ [4044/4060] Built OAI.NumberTheory.Transcendence.Curves.Paths.TWordsTopology (1.9s)
+✔ [4045/4060] Built OAI.NumberTheory.Transcendence.Curves.Paths.BasisSpec (2.8s)
+✔ [4046/4060] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Reduction (4.4s)
+✔ [4047/4061] Built OAI.NumberTheory.Transcendence.Curves.PeriodSpec (4.0s)
+✔ [4048/4062] Built OAI.NumberTheory.Transcendence.Curves.Integrals.WordDeriv (4.2s)
+✔ [4049/4062] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.PolylogDeriv (4.0s)
+✔ [4050/4066] Built OAI.NumberTheory.Transcendence.Groups.Hodge.OpposedDefs (1.9s)
+✔ [4051/4070] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Comparison (5.9s)
+✔ [4052/4075] Built OAI.NumberTheory.Transcendence.Groups.Affine.Defs (2.0s)
+✔ [4054/4075] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Confluence (3.5s)
+✔ [4055/4075] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Pole (2.0s)
+✔ [4056/4075] Built OAI.NumberTheory.Transcendence.Groups.Group.Defs (1.6s)
+✔ [4057/4075] Built OAI.NumberTheory.Transcendence.Groups.Affine.Twist (2.9s)
+✔ [4058/4075] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Spanning (3.0s)
+✔ [4059/4075] Built OAI.NumberTheory.Transcendence.Curves.Integrals.PoleGauge (3.7s)
+✔ [4060/4075] Built OAI.NumberTheory.Transcendence.Groups.RSys.Defs (2.8s)
+✔ [4061/4075] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Line (4.2s)
+✔ [4062/4075] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Traverse (3.6s)
+✔ [4063/4075] Built OAI.NumberTheory.Transcendence.Groups.Hodge.Defs (3.1s)
+✔ [4064/4077] Built OAI.NumberTheory.Transcendence.Groups.RSys.TateDefs (4.0s)
+✔ [4065/4077] Built OAI.NumberTheory.Transcendence.Curves.GM.Basic (4.5s)
+✔ [4066/4077] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Affine (3.2s)
+✔ [4067/4081] Built OAI.NumberTheory.Transcendence.Groups.RSys.WeightDefs (4.1s)
+✔ [4068/4081] Built OAI.NumberTheory.Transcendence.Geo.Topos.Defs (2.0s)
+✔ [4069/4081] Built OAI.NumberTheory.Transcendence.Groups.Hodge.Tate (2.5s)
+✔ [4070/4081] Built OAI.NumberTheory.Transcendence.Geo.Topos.Basic (2.5s)
+✔ [4071/4081] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Straight (4.1s)
+✔ [4072/4087] Built OAI.NumberTheory.Transcendence.Deep.Lisse.Basic (1.6s)
+✔ [4073/4087] Built OAI.NumberTheory.Transcendence.Geo.Topos.Geom (1.3s)
+✔ [4074/4087] Built OAI.NumberTheory.Transcendence.Deep.Lisse.Near (1.6s)
+✔ [4075/4087] Built OAI.NumberTheory.Transcendence.MixedTate.TMatrix.Sys (3.2s)
+✔ [4076/4087] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.KZPath (2.7s)
+✔ [4077/4087] Built OAI.NumberTheory.Transcendence.Geo.Topos.Quotient (1.1s)
+✔ [4078/4089] Built OAI.NumberTheory.Transcendence.Deep.Comonad.Basic (2.0s)
+✔ [4079/4089] Built OAI.NumberTheory.Transcendence.Deep.Lisse.Operations (1.0s)
+✔ [4080/4089] Built OAI.NumberTheory.Transcendence.MixedTate.TMatrix.Reindex (2.8s)
+✔ [4081/4089] Built OAI.NumberTheory.Transcendence.Geo.Topos.OverSite (1.0s)
+✔ [4082/4107] Built OAI.NumberTheory.Transcendence.Geo.Topos.OverPoint (1.4s)
+✔ [4262/4273] Built OAI.NumberTheory.Transcendence.Deep.Comonad.Algebra (5.8s)
+✔ [4264/4273] Built OAI.NumberTheory.Transcendence.Curves.GM.Matrix (3.9s)
+✔ [4266/4273] Built OAI.NumberTheory.Transcendence.Deep.Comonad.Geom (1.6s)
+✔ [4267/4284] Built OAI.NumberTheory.Transcendence.Geo.Point.Basic (2.5s)
+✔ [4506/4516] Built OAI.NumberTheory.Transcendence.Curves.GM.Basis (3.1s)
+✔ [4510/4517] Built OAI.NumberTheory.Transcendence.Deep.Comonad.Finite (1.9s)
+✔ [4511/4517] Built OAI.NumberTheory.Transcendence.Geo.Topos.OverMap (1.9s)
+✔ [4513/4527] Built OAI.NumberTheory.Transcendence.Geo.Topos.GermMap (1.1s)
+✔ [4520/4549] Built OAI.NumberTheory.Transcendence.Deep.Et.Site (2.5s)
+✔ [4544/4556] Built OAI.NumberTheory.Transcendence.Deep.Lisse.Paths (2.4s)
+✔ [4546/4556] Built OAI.NumberTheory.Transcendence.Geo.Cx.Basic (3.6s)
+✔ [4548/4561] Built OAI.NumberTheory.Transcendence.Deep.Et.Hensel (3.1s)
+✔ [4550/4561] Built OAI.NumberTheory.Transcendence.Geo.Topos.CxSh (2.8s)
+✔ [4551/4564] Built OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk (3.8s)
+✔ [4552/4564] Built OAI.NumberTheory.Transcendence.Deep.Et.Basis (3.6s)
+✔ [4553/4564] Built OAI.NumberTheory.Transcendence.Deep.Et.Strict (3.1s)
+✔ [4554/4564] Built OAI.NumberTheory.Transcendence.Geo.Topos.Diagram (3.6s)
+✔ [4555/4564] Built OAI.NumberTheory.Transcendence.Deep.Lisse.Affine (12s)
+✔ [4556/4564] Built OAI.NumberTheory.Transcendence.Geo.Point.Local (3.9s)
+✔ [4557/4566] Built OAI.NumberTheory.Transcendence.Geo.ModSh.Defs (3.2s)
+✔ [4558/4594] Built OAI.NumberTheory.Transcendence.Deep.Et.Map (2.2s)
+✔ [4579/4594] Built OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Global (3.8s)
+✔ [4580/4594] Built OAI.NumberTheory.Transcendence.Geo.ModSh.Sections (4.4s)
+✔ [4581/4594] Built OAI.NumberTheory.Transcendence.Curves.Paths.ProPath (4.1s)
+✔ [4582/4594] Built OAI.NumberTheory.Transcendence.Curves.Cover.IsChange (2.5s)
+✔ [4583/4594] Built OAI.NumberTheory.Transcendence.Geo.An.Immersion (2.7s)
+✔ [4584/4594] Built OAI.NumberTheory.Transcendence.Geo.ModSh.Map (4.1s)
+✔ [4585/4600] Built OAI.NumberTheory.Transcendence.Curves.Paths.Covering (3.2s)
+✔ [4588/4600] Built OAI.NumberTheory.Transcendence.Deep.Et.Loc (6.4s)
+✔ [4589/4602] Built OAI.NumberTheory.Transcendence.Geo.An.Basic (2.1s)
+✔ [4590/4602] Built OAI.NumberTheory.Transcendence.Curves.Cover.BaseChange (4.7s)
+✔ [4591/4604] Built OAI.NumberTheory.Transcendence.Deep.Et.LocFlat (2.5s)
+✔ [4592/4605] Built OAI.NumberTheory.Transcendence.Geo.An.Plots (2.2s)
+✔ [4593/4605] Built OAI.NumberTheory.Transcendence.Geo.Smooth.RingDefs (1.6s)
+✔ [4594/4606] Built OAI.NumberTheory.Transcendence.Curves.Cover.Splitting (5.2s)
+✔ [4595/4606] Built OAI.NumberTheory.Transcendence.Geo.An.Eval (5.3s)
+✔ [4596/4606] Built OAI.NumberTheory.Transcendence.Deep.Et.EtO (6.0s)
+✔ [4597/4606] Built OAI.NumberTheory.Transcendence.Geo.Smooth.Defs (2.5s)
+✔ [4598/4606] Built OAI.NumberTheory.Transcendence.Curves.Cover.RET (3.8s)
+✔ [4599/4606] Built OAI.NumberTheory.Transcendence.Geo.An.HolRing (3.1s)
+✔ [4600/4616] Built OAI.NumberTheory.Transcendence.Geo.An.Separated (2.6s)
+✔ [4605/4618] Built OAI.NumberTheory.Transcendence.Geo.Smooth.RingBasic (11s)
+✔ [4607/4618] Built OAI.NumberTheory.Transcendence.Deep.Lisse.EtGalois (5.6s)
+✔ [4608/4618] Built OAI.NumberTheory.Transcendence.Geo.An.HolFamily (5.3s)
+✔ [4609/4618] Built OAI.NumberTheory.Transcendence.Geo.An.Polynomial (2.2s)
+✔ [4610/4618] Built OAI.NumberTheory.Transcendence.Geo.An.Henselian (2.2s)
+✔ [4611/4618] Built OAI.NumberTheory.Transcendence.Geo.An.SolEquiv (2.3s)
+✔ [4612/4624] Built OAI.NumberTheory.Transcendence.Geo.Smooth.Basic (3.8s)
+✔ [4613/4624] Built OAI.NumberTheory.Transcendence.Curves.GM.Cover (2.0s)
+✔ [4614/4624] Built OAI.NumberTheory.Transcendence.Geo.An.SmoothLift (2.2s)
+✔ [4615/4624] Built OAI.NumberTheory.Transcendence.Geo.An.HolOs (3.3s)
+✔ [4616/4625] Built OAI.NumberTheory.Transcendence.Geo.An.Etale (3.5s)
+✔ [4617/4638] Built OAI.NumberTheory.Transcendence.Curves.Paths.ProBetti (4.0s)
+✔ [4627/4638] Built OAI.NumberTheory.Transcendence.Fields.Core (5.8s)
+✔ [4629/4638] Built OAI.NumberTheory.Transcendence.Curves.Cover.Analytic (2.8s)
+✔ [4630/4640] Built OAI.NumberTheory.Transcendence.Shared.Logs (2.0s)
+✔ [4667/4688] Built OAI.NumberTheory.Transcendence.Fields.Automorphism (2.2s)
+✔ [4670/4688] Built OAI.NumberTheory.Transcendence.Arith.Local.StdEmb (2.3s)
+✔ [4672/4697] Built OAI.NumberTheory.Transcendence.Shared.ModCyc (3.5s)
+✔ [4678/4697] Built OAI.NumberTheory.Transcendence.Fields.TopAuto (3.5s)
+✔ [4681/4697] Built OAI.NumberTheory.Transcendence.Drive.RSys (2.0s)
+✔ [4685/4702] Built OAI.NumberTheory.Transcendence.Arith.Local.Split (1.7s)
+✔ [4686/4702] Built OAI.NumberTheory.Transcendence.Torsion.Tate (2.4s)
+✔ [4687/4702] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Kummer (3.6s)
+✔ [4689/4702] Built OAI.NumberTheory.Transcendence.Arith.Local.Basic (5.8s)
+✔ [4690/4702] Built OAI.NumberTheory.Transcendence.Curves.Paths.GalRel (7.7s)
+✔ [4691/4705] Built OAI.NumberTheory.Transcendence.PadicLogarithms.LogData (3.3s)
+✔ [4692/4705] Built OAI.NumberTheory.Transcendence.Arith.Place.Infinity (3.5s)
+✔ [4694/4705] Built OAI.NumberTheory.Transcendence.Curves.Paths.GalMatrix (8.6s)
+✔ [4696/4705] Built OAI.NumberTheory.Transcendence.Arith.Local.Action (9.6s)
+✔ [4697/4705] Built OAI.NumberTheory.Transcendence.Arith.Place.Approx (8.5s)
+✔ [4698/4706] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Frame (3.8s)
+✔ [4699/4706] Built OAI.NumberTheory.Transcendence.Arith.Place.Residue (3.1s)
+✔ [4700/4709] Built OAI.NumberTheory.Transcendence.Arith.Local.Adic (7.1s)
+✔ [4726/4736] Built OAI.NumberTheory.Transcendence.Arith.Local.Defs (7.5s)
+✔ [4728/4736] Built OAI.NumberTheory.Transcendence.Arith.Local.CycloBasis (3.0s)
+✔ [4729/4738] Built OAI.NumberTheory.Transcendence.Curves.GM.Galois (4.8s)
+✔ [4730/4741] Built OAI.NumberTheory.Transcendence.Shared.DenseNF (2.1s)
+✔ [4733/4742] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Intertwine (1.5s)
+✔ [4734/4743] Built OAI.NumberTheory.Transcendence.Arith.Local.CycBridge (2.2s)
+✔ [4735/4743] Built OAI.NumberTheory.Transcendence.Groups.RSys.Restrict (2.4s)
+✔ [4736/4743] Built OAI.NumberTheory.Transcendence.Arith.Local.Place (5.8s)
+✔ [4737/4744] Built OAI.NumberTheory.Transcendence.Groups.MatrixField (1.7s)
+✔ [4738/4749] Built OAI.NumberTheory.Transcendence.Groups.RSys.Gen (2.6s)
+✔ [4741/4750] Built OAI.NumberTheory.Transcendence.MixedTate.Actor.Series (7.8s)
+✔ [4742/4750] Built OAI.NumberTheory.Transcendence.Shared.Rank (3.1s)
+✔ [4743/4752] Built OAI.NumberTheory.Transcendence.Groups.RSys.Rect (4.2s)
+✔ [4744/4757] Built OAI.NumberTheory.Transcendence.Arith.Local.Frob (8.6s)
+✔ [4745/4757] Built OAI.NumberTheory.Transcendence.MatrixApprox.Factor (3.3s)
+✔ [4746/4759] Built OAI.NumberTheory.Transcendence.Groups.RSys.Stable (2.7s)
+✔ [4747/4759] Built OAI.NumberTheory.Transcendence.MixedTate.Actor.Transfer (5.3s)
+✔ [4748/4761] Built OAI.NumberTheory.Transcendence.Shared.KroneckerRank (2.0s)
+✔ [4749/4765] Built OAI.NumberTheory.Transcendence.Groups.RationalPoint (2.3s)
+✔ [4750/4765] Built OAI.NumberTheory.Transcendence.Groups.RSys.RectField (2.8s)
+✔ [4751/4765] Built OAI.NumberTheory.Transcendence.Groups.RSys.GoursatDefs (1.0s)
+✔ [4752/4765] Built OAI.NumberTheory.Transcendence.Arith.Local.Unramified (6.3s)
+✔ [4753/4768] Built OAI.NumberTheory.Transcendence.Groups.RSys.Rational (3.1s)
+✔ [4754/4768] Built OAI.NumberTheory.Transcendence.Groups.RSys.Reindex (3.7s)
+✔ [4755/4768] Built OAI.NumberTheory.Transcendence.Groups.RSys.Period (4.8s)
+✔ [4756/4771] Built OAI.NumberTheory.Transcendence.Groups.RSys.Hom (5.4s)
+✔ [4757/4775] Built OAI.NumberTheory.Transcendence.Arith.Local.ModCyc (5.7s)
+✔ [4760/4777] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Action (5.9s)
+✔ [4762/4779] Built OAI.NumberTheory.Transcendence.Arith.Scl.Simplex (2.2s)
+✔ [4763/4779] Built OAI.NumberTheory.Transcendence.Groups.RSys.Sub (3.2s)
+✔ [4764/4782] Built OAI.NumberTheory.Transcendence.Arith.Scl.AppKey (1.2s)
+✔ [4765/4782] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Orbit (4.7s)
+✔ [4766/4782] Built OAI.NumberTheory.Transcendence.Arith.Scl.Pack (2.8s)
+✔ [4767/4783] Built OAI.NumberTheory.Transcendence.Groups.RSys.Biprod (2.9s)
+✔ [4768/4783] Built OAI.NumberTheory.Transcendence.Shared.GenericPoint (1.5s)
+✔ [4769/4783] Built OAI.NumberTheory.Transcendence.Groups.RSys.Subquotient (2.5s)
+✔ [4770/4785] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Lead (4.4s)
+✔ [4771/4785] Built OAI.NumberTheory.Transcendence.Arith.Scl.Rules (4.8s)
+✔ [4772/4785] Built OAI.NumberTheory.Transcendence.MixedTate.CurveDrive (2.5s)
+✔ [4773/4787] Built OAI.NumberTheory.Transcendence.Groups.RSys.Generated (3.2s)
+✔ [4774/4787] Built OAI.NumberTheory.Transcendence.Arith.Diophantine.Defs (2.4s)
+✔ [4775/4789] Built OAI.NumberTheory.Transcendence.MixedTate.Hoffman.Independence (3.0s)
+✔ [4776/4789] Built OAI.NumberTheory.Transcendence.Arith.Scl.Search (3.0s)
+✔ [4777/4789] Built OAI.NumberTheory.Transcendence.Arith.Scl.Generate (5.2s)
+✔ [4778/4789] Built OAI.NumberTheory.Transcendence.Arith.Diophantine.Bounds (2.2s)
+✔ [4779/4789] Built OAI.NumberTheory.Transcendence.MixedTate.CurveType (1.9s)
+✔ [4780/4789] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Systems (8.8s)
+✔ [4781/4789] Built OAI.NumberTheory.Transcendence.MixedTate.Kalman.Exact (4.4s)
+✔ [4782/4789] Built OAI.NumberTheory.Transcendence.Arith.Scl.Cuts (3.6s)
+✔ [4783/4791] Built OAI.NumberTheory.Transcendence.Arith.Diophantine.Transfer (2.9s)
+✔ [4784/4791] Built OAI.NumberTheory.Transcendence.MixedTate.Actor.Reflection (5.7s)
+✔ [4785/4793] Built OAI.NumberTheory.Transcendence.Arith.Scl (5.2s)
+✔ [4786/4793] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Transfer (4.5s)
+✔ [4787/4796] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int (2.7s)
+✔ [4788/4796] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Roots (4.5s)
+✔ [4789/4796] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.CoeffsSubring (1.6s)
+✔ [4790/4796] Built OAI.NumberTheory.Transcendence.MixedTate.Actor.Proof (5.8s)
+✔ [4791/4800] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Orbit (2.7s)
+✔ [4794/4800] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Mv (3.8s)
+✔ [4795/4800] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Transfer (2.1s)
+✔ [4796/4804] Built OAI.NumberTheory.Transcendence.MixedTate.LoopD.Scales (8.8s)
+✔ [4797/4805] Built OAI.NumberTheory.Transcendence.Compiler.Basic (2.0s)
+✔ [4798/4805] Built OAI.NumberTheory.Transcendence.Arith.Diophantine.Eliminate (4.5s)
+✔ [4799/4805] Built OAI.NumberTheory.Transcendence.Compiler.Recipe.Defs (1.8s)
+✔ [4800/4805] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Tape (2.2s)
+✔ [4801/4806] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Transference (7.0s)
+✔ [4802/4806] Built OAI.NumberTheory.Transcendence.Compiler.Packing (2.5s)
+✔ [4803/4811] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Gate (1.0s)
+✔ [4806/4819] Built OAI.NumberTheory.Transcendence.Arith.Diophantine.Fixed (4.5s)
+✔ [4807/4819] Built OAI.NumberTheory.Transcendence.Compiler.Actions (2.5s)
+✔ [4809/4833] Built OAI.NumberTheory.Transcendence.Shared.ZariskiCurve (1.9s)
+✔ [4810/4833] Built OAI.NumberTheory.Transcendence.Compiler.Thin (1.6s)
+✔ [4815/4835] Built OAI.NumberTheory.Transcendence.Shared.Grid.Vandermonde (2.3s)
+✔ [4818/4835] Built OAI.NumberTheory.Transcendence.MatrixApprox.Chain (2.1s)
+✔ [4819/4835] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Game (3.3s)
+✔ [4820/4835] Built OAI.NumberTheory.Transcendence.Shared.Grid.Mv (2.6s)
+✔ [4821/4835] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Def (1.8s)
+✔ [4822/4838] Built OAI.NumberTheory.Transcendence.Compiler.Spec (3.0s)
+✔ [4823/4838] Built OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker (3.6s)
+✔ [4824/4838] Built OAI.NumberTheory.Transcendence.MatrixApprox.Coords (4.3s)
+✔ [4825/4838] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Spec.GrossKuzmin (2.0s)
+✔ [4826/4838] Built OAI.NumberTheory.Transcendence.Compiler.Samples (2.5s)
+✔ [4827/4838] Built OAI.NumberTheory.Transcendence.Compiler.Slots.Spec (2.5s)
+✔ [4828/4844] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Disc (1.4s)
+✔ [4829/4845] Built OAI.NumberTheory.Transcendence.MatrixApprox.Tensor (2.4s)
+✔ [4831/4845] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Spec.Main (2.5s)
+✔ [4832/4848] Built OAI.NumberTheory.Transcendence.Compiler.Slots.Packing (2.8s)
+✔ [4833/4848] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Spec.Specialization (1.0s)
+✔ [4834/4848] Built OAI.NumberTheory.Transcendence.Arith.SUnit (3.4s)
+✔ [4835/4849] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Series (2.5s)
+✔ [4836/4851] Built OAI.NumberTheory.Transcendence.PadicLogarithms.LocalLaw (1.6s)
+✔ [4837/4851] Built OAI.NumberTheory.Transcendence.Compiler.Core.Idle (2.5s)
+✔ [4838/4851] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Approximation (2.2s)
+✔ [4839/4854] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Spec.Leopoldt (1.0s)
+✔ [4840/4854] Built OAI.NumberTheory.Transcendence.Shared.Matrix.RankMinor (1.5s)
+✔ [4841/4855] Built OAI.NumberTheory.Transcendence.Compiler.Core.Numeric (3.4s)
+✔ [4842/4855] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Spec.Algebraic (2.3s)
+✔ [4843/4855] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Basic (2.7s)
+✔ [4844/4855] Built OAI.NumberTheory.Transcendence.Compiler.Core.Encode (2.6s)
+✔ [4845/4855] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Reduction (2.9s)
+✔ [4846/4862] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Specialization (4.3s)
+✔ [4848/4862] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Log.Exp (2.6s)
+✔ [4849/4865] Built OAI.NumberTheory.Transcendence.Compiler.Core.Extract (3.3s)
+✔ [4850/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.AffRep (1.7s)
+✔ [4851/4865] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse (2.6s)
+✔ [4852/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Relations (2.9s)
+✔ [4853/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Centered (2.8s)
+✔ [4854/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Measure (3.5s)
+✔ [4855/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.PolyRep (2.1s)
+✔ [4856/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.TorusData (2.7s)
+✔ [4857/4865] Built OAI.NumberTheory.Transcendence.Compiler.Core.Pack (4.3s)
+✔ [4858/4865] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.Leopoldt (3.2s)
+✔ [4859/4869] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Consequences.GrossKuzmin (3.0s)
+✔ [4863/4886] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Spec (2.6s)
+✔ [4876/4893] Built OAI.NumberTheory.Transcendence.Arith.Lcm (2.3s)
+✔ [4878/4893] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Trial (3.5s)
+✔ [4880/4893] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Fourier (4.3s)
+✔ [4882/4898] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Flow (3.1s)
+✔ [4883/4899] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Horizontal (3.9s)
+✔ [4884/4899] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Binom (4.2s)
+✔ [4885/4901] Built OAI.NumberTheory.Transcendence.Mobile.Resample (2.6s)
+✔ [4886/4905] Built OAI.NumberTheory.Transcendence.Mobile.Algebra (5.7s)
+✔ [4887/4905] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Rect (2.2s)
+✔ [4888/4905] Built OAI.NumberTheory.Transcendence.PadicLogarithms.SplitDrop (5.4s)
+✔ [4889/4906] Built OAI.NumberTheory.Transcendence.MumfordTate.L.TapeAlgebra (2.7s)
+✔ [4890/4908] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Kernel (3.3s)
+✔ [4891/4908] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Proof (3.4s)
+✔ [4892/4908] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Padic (5.0s)
+✔ [4893/4908] Built OAI.NumberTheory.Transcendence.Mobile.Clock (5.8s)
+✔ [4894/4911] Built OAI.NumberTheory.Transcendence.Arith.Adelic.Often (3.9s)
+✔ [4895/4913] Built OAI.NumberTheory.Transcendence.Mobile.Costs (4.2s)
+✔ [4896/4916] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map (1.7s)
+✔ [4897/4916] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Moves (6.5s)
+✔ [4898/4916] Built OAI.NumberTheory.Transcendence.Mobile.Ideal (4.9s)
+✔ [4899/4916] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec (1.5s)
+✔ [4900/4916] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk (1.0s)
+✔ [4901/4916] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic (1.9s)
+✔ [4902/4916] Built OAI.NumberTheory.Transcendence.Mobile.Polynomial (3.6s)
+✔ [4903/4918] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec (1.1s)
+✔ [4904/4918] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Localization (5.7s)
+✔ [4905/4918] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskEuler (4.1s)
+✔ [4906/4918] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale (1.1s)
+✔ [4907/4918] Built OAI.NumberTheory.Transcendence.Mobile.Endpoint (3.2s)
+✔ [4908/4918] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskRouting (3.3s)
+✔ [4909/4918] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup (1.7s)
+✔ [4910/4928] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskPanel (3.0s)
+✔ [4915/4929] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Certification (5.2s)
+✔ [4917/4931] Built OAI.NumberTheory.Transcendence.Mobile.Trail (3.9s)
+✔ [4919/4931] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near (1.8s)
+✔ [4920/4931] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal (1.1s)
+✔ [4921/4931] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL (1.8s)
+✔ [4922/4935] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Torus.Proof (4.8s)
+✔ [4923/4935] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing (1.1s)
+✔ [4924/4935] Built OAI.NumberTheory.Transcendence.Mobile.Scales (4.3s)
+✔ [4925/4935] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast (1.8s)
+✔ [4926/4935] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec (1.1s)
+✔ [4927/4935] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket (1.3s)
+✔ [4928/4935] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host (1.1s)
+✔ [4929/4936] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit (1.4s)
+✔ [4930/4940] Built OAI.NumberTheory.Transcendence.Mobile.Good (3.2s)
+✔ [4931/4943] Built OAI.NumberTheory.Transcendence.Mobile.Steps (3.2s)
+✔ [4932/4943] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec (1.3s)
+✔ [4933/4943] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskWindow (1.2s)
+✔ [4934/4943] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarProject (1.7s)
+✔ [4935/4943] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final (1.4s)
+✔ [4936/4946] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Clip (2.7s)
+✔ [4937/4947] Built OAI.NumberTheory.Transcendence.Mobile.Transfer (3.9s)
+✔ [4938/4947] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarZipper (2.2s)
+✔ [4939/4951] Built OAI.NumberTheory.Transcendence.Shared.Batcher (3.2s)
+✔ [4940/4951] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic (2.4s)
+✔ [4941/4953] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReplace (2.8s)
+✔ [4942/4953] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore (1.2s)
+✔ [4943/4953] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic (2.4s)
+✔ [4944/4955] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLift (1.8s)
+✔ [4945/4957] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork (2.2s)
+✔ [4946/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound (2.3s)
+✔ [4947/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable (1.9s)
+✔ [4948/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReset (2.7s)
+✔ [4949/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs (2.3s)
+✔ [4950/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec (1.4s)
+✔ [4951/4958] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo (1.9s)
+✔ [4952/4964] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec (1.0s)
+✔ [4953/4964] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket (2.3s)
+✔ [4955/4967] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchNetwork (1.9s)
+✔ [4956/4967] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand (2.9s)
+✔ [4957/4967] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify (1.5s)
+✔ [4958/4971] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchDecoder (2.3s)
+✔ [4959/4971] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate (2.1s)
+✔ [4960/4976] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep (3.4s)
+✔ [4961/4976] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCut (2.4s)
+✔ [4962/4976] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge (1.6s)
+✔ [4963/4977] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLRealize (2.1s)
+✔ [4964/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon (2.1s)
+✔ [4965/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom (2.1s)
+✔ [4966/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLGrid (1.0s)
+✔ [4967/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchUncross (1.0s)
+✔ [4968/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchInitial (1.7s)
+✔ [4969/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBProfile (2.2s)
+✔ [4970/4981] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus (1.4s)
+✔ [4971/4982] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseASpeed (1.5s)
+✔ [4972/4984] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus (2.4s)
+✔ [4973/4984] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten (2.3s)
+✔ [4974/4987] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBSlabs (2.1s)
+✔ [4975/4987] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree (1.7s)
+✔ [4976/4988] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost (1.9s)
+✔ [4977/4988] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave (1.8s)
+✔ [4978/4988] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress (2.1s)
+✔ [4979/4990] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish (1.9s)
+✔ [4980/4990] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows (1.8s)
+✔ [4981/4990] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded (1.6s)
+✔ [4982/4991] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA (1.2s)
+✔ [4983/4991] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorDecision (1.4s)
+✔ [4984/4991] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock (1.4s)
+✔ [4985/4997] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorNumeric (1.3s)
+✔ [4986/4997] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput (2.1s)
+✔ [4987/4998] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound (1.5s)
+✔ [4988/4998] Built OAI.NumberTheory.Transcendence.Tensor.Layout (1.1s)
+✔ [4989/4998] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction (1.5s)
+✔ [4990/4998] Built OAI.NumberTheory.Transcendence.Tensor.Dual.SplitPower (1.9s)
+✔ [4991/5002] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Probe (2.3s)
+✔ [4995/5007] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorFast (1.7s)
+✔ [4996/5009] Built OAI.NumberTheory.Transcendence.Tensor.Price (2.5s)
+✔ [4997/5009] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorMeso (1.6s)
+✔ [4998/5011] Built OAI.NumberTheory.Transcendence.Tensor.Layout.Basic (1.2s)
+✔ [4999/5011] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Spec (1.9s)
+✔ [5000/5012] Built OAI.NumberTheory.Transcendence.Shared.PowerSpan (2.1s)
+✔ [5001/5012] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Separation (5.0s)
+✔ [5002/5012] Built OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions (1.9s)
+✔ [5003/5012] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Spec (2.4s)
+✔ [5004/5013] Built OAI.NumberTheory.Transcendence.Tensor.Dual.SplitPowerEval (2.8s)
+✔ [5005/5018] Built OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec (1.0s)
+✔ [5006/5022] Built OAI.NumberTheory.Transcendence.Tensor.Dual.LaurentSpec (2.1s)
+✔ [5007/5028] Built OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec (1.7s)
+✔ [5008/5028] Built OAI.NumberTheory.Transcendence.Tensor.Price.Basic (2.6s)
+✔ [5009/5031] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Table (2.5s)
+✔ [5010/5031] Built OAI.NumberTheory.Transcendence.Tensor.Dual.TorusInterpolation (2.4s)
+✔ [5011/5031] Built OAI.NumberTheory.Transcendence.Tensor.Price.Power (2.1s)
+✔ [5012/5031] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Routes (2.2s)
+✔ [5013/5031] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.GateAPI (4.5s)
+✔ [5014/5032] Built OAI.NumberTheory.Transcendence.Tensor.Robust.TablePush (2.3s)
+✔ [5015/5033] Built OAI.NumberTheory.Transcendence.Tensor.Dual.SplitPowerLocal (2.7s)
+✔ [5016/5033] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Labels (3.2s)
+✔ [5017/5033] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Principle (2.0s)
+✔ [5018/5033] Built OAI.NumberTheory.Transcendence.Tensor.Price.Sums (2.6s)
+✔ [5019/5033] Built OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifyPrice (2.7s)
+✔ [5020/5033] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs (2.2s)
+✔ [5021/5033] Built OAI.NumberTheory.Transcendence.Tensor.Dual.SplitPowerStep (2.4s)
+✔ [5022/5033] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Grid (2.4s)
+✔ [5023/5034] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice (1.8s)
+✔ [5024/5040] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Symmetric (2.0s)
+✔ [5025/5040] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation (2.8s)
+✔ [5026/5040] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Transfer (5.0s)
+✔ [5027/5046] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Multiplicity (3.8s)
+✔ [5029/5050] Built OAI.NumberTheory.Transcendence.Tensor.Price.Width (3.4s)
+✔ [5030/5050] Built OAI.NumberTheory.Transcendence.Shared.Compound (2.5s)
+✔ [5031/5050] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Object (2.0s)
+✔ [5033/5050] Built OAI.NumberTheory.Transcendence.Tensor.Robust.TargetPrice (1.9s)
+✔ [5034/5050] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.RawPrice (2.0s)
+✔ [5036/5052] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion (3.9s)
+✔ [5037/5052] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Simulation (2.9s)
+✔ [5038/5052] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Final (3.2s)
+✔ [5039/5052] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Lift (2.8s)
+✔ [5040/5052] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Sector (2.5s)
+✔ [5041/5054] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Energy (3.7s)
+✔ [5042/5054] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Trajectory (3.6s)
+✔ [5043/5054] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Wick (4.6s)
+✔ [5045/5055] Built OAI.NumberTheory.Transcendence.Tensor.Sensor.Core (3.1s)
+✔ [5046/5068] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize (2.4s)
+✔ [5073/5087] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws (3.4s)
+✔ [5075/5089] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Kernel (3.4s)
+✔ [5077/5089] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Extraction (2.7s)
+✔ [5078/5089] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Block (3.3s)
+✔ [5080/5089] Built OAI.NumberTheory.Transcendence.MixedTate.Kalman.Game (5.1s)
+✔ [5081/5090] Built OAI.NumberTheory.Transcendence.Curves.Localization.Defs (2.1s)
+✔ [5082/5090] Built OAI.NumberTheory.Transcendence.Shared.JetMat (1.8s)
+✔ [5083/5096] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Crossing (4.4s)
+✔ [5088/5096] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Rigidity (6.6s)
+✔ [5089/5098] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing (9.2s)
+✔ [5090/5098] Built OAI.NumberTheory.Transcendence.Curves.Integrals.Piecewise (4.3s)
+✔ [5091/5098] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison (3.5s)
+✔ [5092/5098] Built OAI.NumberTheory.Transcendence.Shared.TaylorSeries (4.5s)
+✔ [5093/5099] Built OAI.NumberTheory.Transcendence.Curves.Localization.Geometry (3.1s)
+✔ [5094/5100] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz (2.2s)
+✔ [5095/5100] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Spec (2.3s)
+✔ [5096/5104] Built OAI.NumberTheory.Transcendence.Curves.Localization.CarrierSpec (2.7s)
+✔ [5098/5107] Built OAI.NumberTheory.Transcendence.MumfordTate.M.RHRadial (2.5s)
+✔ [5099/5107] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Theorems (2.5s)
+✔ [5100/5109] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Space (2.6s)
+✔ [5101/5119] Built OAI.NumberTheory.Transcendence.Curves.RCost.Split (1.8s)
+✔ [5111/5126] Built OAI.NumberTheory.Transcendence.Shared.Liouville (2.6s)
+✔ [5114/5128] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Defs (2.4s)
+✔ [5117/5133] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Lift (2.1s)
+✔ [5120/5134] Built OAI.NumberTheory.Transcendence.MumfordTate.M.RHPV (3.1s)
+✔ [5121/5134] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Absolute (1.9s)
+✔ [5126/5134] Built OAI.NumberTheory.Transcendence.Curves.Scheme.ComponentSpec (1.8s)
+✔ [5127/5143] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Basic (3.7s)
+✔ [5131/5143] Built OAI.NumberTheory.Transcendence.Curves.Cover.Tame (3.8s)
+✔ [5132/5143] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Analytic (2.3s)
+✔ [5133/5143] Built OAI.NumberTheory.Transcendence.Curves.Cover.FrameDefs (4.5s)
+✔ [5134/5143] Built OAI.NumberTheory.Transcendence.Curves.Taylor.FiberMap (2.6s)
+✔ [5135/5143] Built OAI.NumberTheory.Transcendence.Deep.Gauss.Core (3.5s)
+✔ [5136/5143] Built OAI.NumberTheory.Transcendence.Curves.RCost.TracePoly (2.3s)
+✔ [5137/5143] Built OAI.NumberTheory.Transcendence.Curves.RCost.DetCost (2.4s)
+✔ [5138/5143] Built OAI.NumberTheory.Transcendence.Curves.Paths.Monodromy (4.4s)
+✔ [5139/5143] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Spectral (2.5s)
+✔ [5140/5151] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Transfer (3.3s)
+✔ [5145/5159] Built OAI.NumberTheory.Transcendence.Curves.Taylor.SpectralKit (2.2s)
+✔ [5149/5161] Built OAI.NumberTheory.Transcendence.MumfordTate.Laurent.Basic (4.6s)
+✔ [5150/5161] Built OAI.NumberTheory.Transcendence.Shared.FieldDerivation (3.0s)
+✔ [5152/5161] Built OAI.NumberTheory.Transcendence.Curves.PathTopology (2.6s)
+✔ [5154/5161] Built OAI.NumberTheory.Transcendence.MumfordTate.Laurent.Puiseux (3.5s)
+✔ [5155/5161] Built OAI.NumberTheory.Transcendence.Curves.Shrink (4.2s)
+✔ [5156/5164] Built OAI.NumberTheory.Transcendence.Curves.Paths.Sheets (14s)
+✔ [5157/5164] Built OAI.NumberTheory.Transcendence.Shared.MatOp (2.4s)
+✔ [5158/5166] Built OAI.NumberTheory.Transcendence.Curves.Cover.Branch (6.2s)
+✔ [5159/5166] Built OAI.NumberTheory.Transcendence.Curves.Patching (4.1s)
+✔ [5160/5167] Built OAI.NumberTheory.Transcendence.Shared.ProdSwap (2.1s)
+✔ [5161/5167] Built OAI.NumberTheory.Transcendence.Curves.Continuation.System (2.4s)
+✔ [5162/5167] Built OAI.NumberTheory.Transcendence.Curves.Taylor.WindowKit (3.7s)
+✔ [5163/5167] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Parameters (4.7s)
+✔ [5164/5169] Built OAI.NumberTheory.Transcendence.Curves.Connectivity (4.3s)
+✔ [5165/5175] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Model (2.8s)
+✔ [5166/5175] Built OAI.NumberTheory.Transcendence.Shared.InHull (2.7s)
+✔ [5167/5175] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Tau (2.6s)
+✔ [5168/5178] Built OAI.NumberTheory.Transcendence.Curves.Localization.Poly (4.8s)
+✔ [5169/5178] Built OAI.NumberTheory.Transcendence.Shared.TaylorShift (2.7s)
+✔ [5170/5178] Built OAI.NumberTheory.Transcendence.Shared.HullApprox (2.3s)
+✔ [5171/5180] Built OAI.NumberTheory.Transcendence.MumfordTate.L.TapeBounds (2.4s)
+✔ [5172/5180] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Payload (3.2s)
+✔ [5174/5181] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Accuracy (3.2s)
+✔ [5175/5181] Built OAI.NumberTheory.Transcendence.Shared.HullInverse (2.2s)
+✔ [5177/5189] Built OAI.NumberTheory.Transcendence.Shared.BlockHull (2.2s)
+✔ [5179/5190] Built OAI.NumberTheory.Transcendence.MumfordTate.L.MatSeries (3.4s)
+✔ [5181/5190] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Dominance (2.8s)
+✔ [5182/5190] Built OAI.NumberTheory.Transcendence.Shared.HullCauchy (2.5s)
+✔ [5183/5190] Built OAI.NumberTheory.Transcendence.MumfordTate.L.TapeRank (3.3s)
+✔ [5184/5195] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Localization (3.2s)
+✔ [5185/5198] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Matrix (2.8s)
+✔ [5186/5199] Built OAI.NumberTheory.Transcendence.Curves.Cover.Existence (5.2s)
+✔ [5187/5199] Built OAI.NumberTheory.Transcendence.Geo.QC.BaseChange (2.1s)
+✔ [5188/5199] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Passage (3.1s)
+✔ [5189/5199] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Cusp (2.8s)
+✔ [5190/5199] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Course (2.9s)
+✔ [5191/5199] Built OAI.NumberTheory.Transcendence.Geo.QC.BaseChangeExact (4.2s)
+✔ [5192/5210] Built OAI.NumberTheory.Transcendence.Curves.Localization.Carrier (6.5s)
+✔ [5199/5210] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Conclusion (2.7s)
+✔ [5200/5213] Built OAI.NumberTheory.Transcendence.LinearAlgebra.SpanMap (2.0s)
+✔ [5201/5225] Built OAI.NumberTheory.Transcendence.Curves.Localization.ModerateSpec (2.0s)
+✔ [5205/5225] Built OAI.NumberTheory.Transcendence.Geo.TopSite.Basic (1.1s)
+✔ [5206/5228] Built OAI.NumberTheory.Transcendence.Geo.TopSite.Reg (2.2s)
+✔ [5207/5230] Built OAI.NumberTheory.Transcendence.Curves.Localization.Schottky (4.6s)
+✔ [5208/5230] Built OAI.NumberTheory.Transcendence.Curves.Cover.Frame (5.8s)
+✔ [5209/5230] Built OAI.NumberTheory.Transcendence.Geo.TopSite.Local (2.2s)
+✔ [5210/5230] Built OAI.NumberTheory.Transcendence.Geo.Point.SFT (3.1s)
+✔ [5211/5230] Built OAI.NumberTheory.Transcendence.Geo.TopSite.Total (2.6s)
+✔ [5212/5230] Built OAI.NumberTheory.Transcendence.Curves.Localization.Uniformization (4.5s)
+✔ [5213/5230] Built OAI.NumberTheory.Transcendence.Curves.Localization.Cauchy (4.9s)
+✔ [5214/5230] Built OAI.NumberTheory.Transcendence.Geo.Point.Cart (4.7s)
+✔ [5215/5230] Built OAI.NumberTheory.Transcendence.Curves.Cover.Descent (6.7s)
+✔ [5216/5230] Built OAI.NumberTheory.Transcendence.Curves.Cover.Different (6.4s)
+✔ [5217/5230] Built OAI.NumberTheory.Transcendence.Deep.Lisse.TopPath (2.6s)
+✔ [5218/5230] Built OAI.NumberTheory.Transcendence.Geo.Point.Yoneda (3.3s)
+✔ [5219/5231] Built OAI.NumberTheory.Transcendence.Curves.Localization.Weight (4.3s)
+✔ [5220/5231] Built OAI.NumberTheory.Transcendence.Geo.Point.Aff (3.2s)
+✔ [5221/5231] Built OAI.NumberTheory.Transcendence.Curves.Paths.TopRealize (2.7s)
+✔ [5222/5231] Built OAI.NumberTheory.Transcendence.Curves.Cover.Perfect (4.1s)
+✔ [5223/5231] Built OAI.NumberTheory.Transcendence.Curves.Localization.Trim (3.9s)
+✔ [5224/5231] Built OAI.NumberTheory.Transcendence.Geo.Betti.Simplex (2.1s)
+✔ [5225/5247] Built OAI.NumberTheory.Transcendence.Geo.An.SolAff (2.2s)
+✔ [5233/5248] Built OAI.NumberTheory.Transcendence.Curves.Paths.Graph (3.1s)
+✔ [5235/5252] Built OAI.NumberTheory.Transcendence.Curves.Localization.Trace (7.5s)
+✔ [5239/5252] Built OAI.NumberTheory.Transcendence.Geo.Cx.Actions (3.5s)
+✔ [5240/5252] Built OAI.NumberTheory.Transcendence.Curves.Paths.Pieces (3.3s)
+✔ [5241/5254] Built OAI.NumberTheory.Transcendence.Curves.Localization.Packet (4.1s)
+✔ [5242/5256] Built OAI.NumberTheory.Transcendence.Geo.Cx.Pairing (4.2s)
+✔ [5243/5256] Built OAI.NumberTheory.Transcendence.Geo.Betti.Basic (3.9s)
+✔ [5244/5258] Built OAI.NumberTheory.Transcendence.Geo.Betti.Frame (3.9s)
+✔ [5245/5258] Built OAI.NumberTheory.Transcendence.Curves.Paths.Cuts (4.6s)
+✔ [5246/5258] Built OAI.NumberTheory.Transcendence.Geo.Cx.Shift (5.2s)
+✔ [5247/5259] Built OAI.NumberTheory.Transcendence.Geo.Simplicial.Shuffle (2.0s)
+✔ [5248/5259] Built OAI.NumberTheory.Transcendence.Geo.Cx.Ops (4.8s)
+✔ [5249/5259] Built OAI.NumberTheory.Transcendence.Geo.Betti.Test (3.8s)
+✔ [5250/5259] Built OAI.NumberTheory.Transcendence.Geo.Betti.Chain (2.7s)
+✔ [5251/5259] Built OAI.NumberTheory.Transcendence.MixedTate.Cell.Basic (6.1s)
+✔ [5252/5259] Built OAI.NumberTheory.Transcendence.Geo.Betti.Spaces (2.3s)
+✔ [5253/5262] Built OAI.NumberTheory.Transcendence.Geo.Cx.Exact (2.0s)
+✔ [5254/5262] Built OAI.NumberTheory.Transcendence.Geo.An.Arrow (2.4s)
+✔ [5255/5262] Built OAI.NumberTheory.Transcendence.Lefschetz.Space (1.7s)
+✔ [5256/5267] Built OAI.NumberTheory.Transcendence.Geo.Betti.Scalar (5.7s)
+✔ [5257/5267] Built OAI.NumberTheory.Transcendence.Lefschetz.An (3.3s)
+✔ [5258/5272] Built OAI.NumberTheory.Transcendence.Geo.Cx.Fiber (6.1s)
+✔ [5259/5272] Built OAI.NumberTheory.Transcendence.Lefschetz.HB (1.8s)
+✔ [5260/5272] Built OAI.NumberTheory.Transcendence.Geo.Betti.Prism (2.9s)
+✔ [5261/5274] Built OAI.NumberTheory.Transcendence.Geo.Betti.Relative (3.9s)
+✔ [5262/5274] Built OAI.NumberTheory.Transcendence.Geo.Betti.Point (2.6s)
+✔ [5263/5275] Built OAI.NumberTheory.Transcendence.MixedTate.Cell.Ops (7.9s)
+✔ [5264/5275] Built OAI.NumberTheory.Transcendence.Geo.Betti.PullH (2.2s)
+✔ [5265/5275] Built OAI.NumberTheory.Transcendence.Geo.Betti.Path (3.0s)
+✔ [5266/5284] Built OAI.NumberTheory.Transcendence.Geo.Betti.Subdivision (3.4s)
+✔ [5268/5284] Built OAI.NumberTheory.Transcendence.Geo.Betti.Turn (3.4s)
+✔ [5269/5284] Built OAI.NumberTheory.Transcendence.Geo.TopSite.Diagram (1.5s)
+✔ [5270/5287] Built OAI.NumberTheory.Transcendence.Geo.Topos.Assoc (2.3s)
+✔ [5271/5287] Built OAI.NumberTheory.Transcendence.Lefschetz.TopCart (1.8s)
+✔ [5272/5287] Built OAI.NumberTheory.Transcendence.MixedTate.Cell.Map (8.0s)
+✔ [5273/5287] Built OAI.NumberTheory.Transcendence.Geo.Topos.AssocCx (3.5s)
+✔ [5274/5289] Built OAI.NumberTheory.Transcendence.Curves.Paths.Spread (5.3s)
+✔ [5275/5292] Built OAI.NumberTheory.Transcendence.Curves.Paths.GalExists (6.1s)
+✔ [5276/5292] Built OAI.NumberTheory.Transcendence.Geo.Betti.Germ (3.9s)
+✔ [5277/5292] Built OAI.NumberTheory.Transcendence.MixedTate.Cell.CohNat (6.6s)
+✔ [5278/5293] Built OAI.NumberTheory.Transcendence.Curves.Paths.ArithmeticBridge (8.9s)
+✔ [5279/5293] Built OAI.NumberTheory.Transcendence.Curves.Paths.Riemann (6.7s)
+✔ [5280/5293] Built OAI.NumberTheory.Transcendence.Curves.RCost.SplitMap (1.7s)
+✔ [5281/5293] Built OAI.NumberTheory.Transcendence.Curves.RCost.SplitDiagonal (5.9s)
+✔ [5282/5293] Built OAI.NumberTheory.Transcendence.Geo.Betti.Interior (1.8s)
+✔ [5283/5293] Built OAI.NumberTheory.Transcendence.Lefschetz.HS (4.0s)
+✔ [5284/5294] Built OAI.NumberTheory.Transcendence.MixedTate.Cell.CohOps (7.2s)
+✔ [5285/5294] Built OAI.NumberTheory.Transcendence.Curves.Paths.FiniteLabels (6.2s)
+✔ [5286/5294] Built OAI.NumberTheory.Transcendence.Curves.Perfect (4.2s)
+✔ [5287/5294] Built OAI.NumberTheory.Transcendence.Geo.Betti.Units (2.4s)
+✔ [5288/5296] Built OAI.NumberTheory.Transcendence.Lefschetz.HSOps (3.1s)
+✔ [5289/5298] Built OAI.NumberTheory.Transcendence.Arith.Gauge.AbsoluteLaws (2.4s)
+✔ [5290/5298] Built OAI.NumberTheory.Transcendence.Geo.Betti.Wrapper (3.8s)
+✔ [5291/5304] Built OAI.NumberTheory.Transcendence.Curves.Paths.SheetBounds (4.7s)
+✔ [5292/5307] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Basic (3.9s)
+✔ [5293/5307] Built OAI.NumberTheory.Transcendence.Curves.Paths.VanishSpec (2.5s)
+✔ [5294/5307] Built OAI.NumberTheory.Transcendence.Curves.RCost.TraceSplit (2.4s)
+✔ [5295/5307] Built OAI.NumberTheory.Transcendence.Curves.RCost.LiftKit (2.1s)
+✔ [5296/5307] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Operations (3.6s)
+✔ [5297/5309] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Det (3.5s)
+✔ [5298/5309] Built OAI.NumberTheory.Transcendence.Curves.RCost.TaylorSplit (2.9s)
+✔ [5299/5309] Built OAI.NumberTheory.Transcendence.Curves.Paths.Affine (3.4s)
+✔ [5300/5309] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Pivot (3.7s)
+✔ [5301/5309] Built OAI.NumberTheory.Transcendence.Curves.Taylor.RationalGrowth (4.1s)
+✔ [5302/5314] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Exact (4.0s)
+✔ [5305/5317] Built OAI.NumberTheory.Transcendence.Curves.RCost.Wjets (3.3s)
+✔ [5307/5317] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Growth (3.5s)
+✔ [5308/5317] Built OAI.NumberTheory.Transcendence.Curves.Taylor.FiberField (4.2s)
+✔ [5309/5317] Built OAI.NumberTheory.Transcendence.Deep.N.Orthogonal (2.2s)
+✔ [5310/5322] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Disk (3.5s)
+✔ [5312/5324] Built OAI.NumberTheory.Transcendence.Curves.RCost.LocalJet (6.2s)
+✔ [5313/5324] Built OAI.NumberTheory.Transcendence.Deep.N.Trace (3.6s)
+✔ [5314/5327] Built OAI.NumberTheory.Transcendence.Deep.Gauss.Overfield (4.8s)
+✔ [5315/5327] Built OAI.NumberTheory.Transcendence.Curves.RCost.Division (6.3s)
+✔ [5316/5329] Built OAI.NumberTheory.Transcendence.Curves.RCost.Lift (3.3s)
+✔ [5317/5329] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.Budget (2.3s)
+✔ [5318/5329] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Change (2.0s)
+✔ [5319/5329] Built OAI.NumberTheory.Transcendence.Curves.Taylor.UltraLift (3.7s)
+✔ [5320/5329] Built OAI.NumberTheory.Transcendence.Deep.Gauss.Laurent (3.7s)
+✔ [5321/5330] Built OAI.NumberTheory.Transcendence.Curves.Taylor.WindowProof (4.2s)
+✔ [5322/5330] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Echelon (3.0s)
+✔ [5323/5330] Built OAI.NumberTheory.Transcendence.Curves.Taylor.UltraDisk (3.9s)
+✔ [5324/5333] Built OAI.NumberTheory.Transcendence.Drive.Algebra (3.9s)
+✔ [5325/5334] Built OAI.NumberTheory.Transcendence.Curves.Taylor.SpectralProof (4.2s)
+✔ [5326/5336] Built OAI.NumberTheory.Transcendence.MatrixApprox.Height (3.7s)
+✔ [5327/5336] Built OAI.NumberTheory.Transcendence.Curves.RCost.Height (19s)
+✔ [5328/5336] Built OAI.NumberTheory.Transcendence.Drive.Spectator (2.2s)
+✔ [5329/5339] Built OAI.NumberTheory.Transcendence.Shared.ProdRightComm (594ms)
+✔ [5330/5340] Built OAI.NumberTheory.Transcendence.Groups.Group.Relations (2.3s)
+✔ [5331/5340] Built OAI.NumberTheory.Transcendence.Curves.Taylor.Economy (14s)
+✔ [5332/5340] Built OAI.NumberTheory.Transcendence.Drive.Engine (4.0s)
+✔ [5333/5340] Built OAI.NumberTheory.Transcendence.Curves.Integrals.FormalHol (2.0s)
+✔ [5334/5340] Built OAI.NumberTheory.Transcendence.Arc.Defs (3.7s)
+✔ [5335/5345] Built OAI.NumberTheory.Transcendence.Drive.Scale (2.9s)
+✔ [5336/5348] Built OAI.NumberTheory.Transcendence.Arc.Route (3.5s)
+✔ [5338/5348] Built OAI.NumberTheory.Transcendence.Shared.AnalyticMatrix (2.3s)
+✔ [5339/5348] Built OAI.NumberTheory.Transcendence.Curves.Taylor.TransferProof (8.0s)
+✔ [5340/5353] Built OAI.NumberTheory.Transcendence.Drive.Closure (5.4s)
+✔ [5341/5354] Built OAI.NumberTheory.Transcendence.Proofs.CurvePeriodFoundations (2.3s)
+✔ [5342/5354] Built OAI.NumberTheory.Transcendence.Arith.AlgHeight.PowerSeries (3.7s)
+✔ [5343/5354] Built OAI.NumberTheory.Transcendence.MatrixApprox.RankErr (1.0s)
+✔ [5344/5356] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Tracing (2.8s)
+✔ [5345/5356] Built OAI.NumberTheory.Transcendence.Curves.Integrals.FormalHeight (2.9s)
+✔ [5346/5356] Built OAI.NumberTheory.Transcendence.Curves.Taylor.TransferChart (3.5s)
+✔ [5347/5357] Built OAI.NumberTheory.Transcendence.MatrixApprox.Route (2.2s)
+✔ [5348/5357] Built OAI.NumberTheory.Transcendence.Shared.JetMatHeight (2.0s)
+✔ [5349/5367] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Cut (2.3s)
+✔ [5351/5369] Built OAI.NumberTheory.Transcendence.Curves.Taylor.JetHeight (3.4s)
+✔ [5353/5372] Built OAI.NumberTheory.Transcendence.Curves.Continuation.Display (3.3s)
+✔ [5355/5372] Built OAI.NumberTheory.Transcendence.Shared.Matrix.UnitriangularGrowth (2.4s)
+✔ [5356/5372] Built OAI.NumberTheory.Transcendence.Arc.Arithmetic (4.1s)
+✔ [5357/5372] Built OAI.NumberTheory.Transcendence.Shared.PowBound (1.8s)
+✔ [5358/5372] Built OAI.NumberTheory.Transcendence.Curves.Integrals.HolMat (4.4s)
+✔ [5359/5372] Built OAI.NumberTheory.Transcendence.Arc.Card (2.5s)
+✔ [5360/5378] Built OAI.NumberTheory.Transcendence.Arc.Preparation (3.7s)
+✔ [5361/5383] Built OAI.NumberTheory.Transcendence.Arc.RouteHol (4.1s)
+✔ [5362/5383] Built OAI.NumberTheory.Transcendence.Shared.AGL.Tile (4.4s)
+✔ [5363/5384] Built OAI.NumberTheory.Transcendence.Arc.Cyclic (2.9s)
+✔ [5364/5384] Built OAI.NumberTheory.Transcendence.Arc.RouteLabels (4.2s)
+✔ [5365/5384] Built OAI.NumberTheory.Transcendence.Exponential.Headline (1.8s)
+✔ [5366/5386] Built OAI.NumberTheory.Transcendence.Drive.Deploy (3.6s)
+✔ [5367/5386] Built OAI.NumberTheory.Transcendence.Drive.Erase (2.8s)
+✔ [5368/5386] Built OAI.NumberTheory.Transcendence.Exponential.Numerical.OverLog (2.0s)
+✔ [5369/5388] Built OAI.NumberTheory.Transcendence.Arc.RouteScene (6.5s)
+✔ [5370/5388] Built OAI.NumberTheory.Transcendence.Shared.PrimeLogs (2.1s)
+✔ [5371/5391] Built OAI.NumberTheory.Transcendence.Drive.Fixed (3.3s)
+✔ [5373/5391] Built OAI.NumberTheory.Transcendence.Drive.Step (4.1s)
+✔ [5374/5391] Built OAI.NumberTheory.Transcendence.Shared.TatePi (2.6s)
+✔ [5375/5393] Built OAI.NumberTheory.Transcendence.Fields.Option (2.1s)
+✔ [5376/5393] Built OAI.NumberTheory.Transcendence.Drive.Primitive (5.1s)
+✔ [5377/5393] Built OAI.NumberTheory.Transcendence.Fields.Pair (3.0s)
+✔ [5378/5397] Built OAI.NumberTheory.Transcendence.Exponential.Numerical.Independence (2.8s)
+✔ [5379/5400] Built OAI.NumberTheory.Transcendence.Arith.Scale.Defs (3.1s)
+✔ [5380/5400] Built OAI.NumberTheory.Transcendence.Shared.LogCard (1.9s)
+✔ [5381/5400] Built OAI.NumberTheory.Transcendence.Exponential.BasicExclusion (2.4s)
+✔ [5382/5400] Built OAI.NumberTheory.Transcendence.Exponential.CharObstruction (3.3s)
+✔ [5383/5403] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Witness (2.7s)
+✔ [5384/5404] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Mask (2.4s)
+✔ [5385/5404] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Cancel (2.0s)
+✔ [5386/5404] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Clean (2.1s)
+✔ [5387/5405] Built OAI.NumberTheory.Transcendence.Groups.Affine.Regular (3.4s)
+✔ [5388/5408] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Spec (2.7s)
+✔ [5389/5408] Built OAI.NumberTheory.Transcendence.Groups.Group.Regular (2.3s)
+✔ [5390/5408] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.EquivariantDerivation (5.3s)
+✔ [5392/5411] Built OAI.NumberTheory.Transcendence.Groups.Affine.Coordinates (9.0s)
+✔ [5393/5411] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Interpolation (5.2s)
+✔ [5394/5411] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Basic (1.7s)
+✔ [5395/5412] Built OAI.NumberTheory.Transcendence.Groups.Affine.Basic (3.7s)
+✔ [5396/5412] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Valid (1.6s)
+✔ [5397/5414] Built OAI.NumberTheory.Transcendence.Groups.RSys.RegularBlock (1.8s)
+✔ [5398/5414] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Defs (2.7s)
+✔ [5399/5420] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Character (7.4s)
+✔ [5400/5420] Built OAI.NumberTheory.Transcendence.Groups.Affine.Topology (3.8s)
+✔ [5401/5420] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Spec (2.8s)
+✔ [5402/5422] Built OAI.NumberTheory.Transcendence.Exponential.LogScaled (2.3s)
+✔ [5403/5422] Built OAI.NumberTheory.Transcendence.Groups.Affine.Units (2.0s)
+✔ [5404/5422] Built OAI.NumberTheory.Transcendence.Groups.Group.Basic (2.8s)
+✔ [5405/5423] Built OAI.NumberTheory.Transcendence.Exponential.ME.Columns (2.0s)
+✔ [5406/5424] Built OAI.NumberTheory.Transcendence.Exponential.ME.Rank (2.0s)
+✔ [5407/5426] Built OAI.NumberTheory.Transcendence.Shared.TateAlgebra (75s)
+✔ [5408/5426] Built OAI.NumberTheory.Transcendence.Groups.Affine.Null (4.9s)
+✔ [5409/5428] Built OAI.NumberTheory.Transcendence.Exponential.ME.Spec (2.7s)
+✔ [5410/5428] Built OAI.NumberTheory.Transcendence.Exponential.ME.Fourier (3.3s)
+✔ [5411/5428] Built OAI.NumberTheory.Transcendence.Shared.TateJet (3.0s)
+✔ [5412/5430] Built OAI.NumberTheory.Transcendence.Exponential.Kummer.Group (3.6s)
+✔ [5413/5430] Built OAI.NumberTheory.Transcendence.Shared.ConjugateSiegel (3.4s)
+✔ [5414/5430] Built OAI.NumberTheory.Transcendence.Exponential.Kummer.Spec (2.3s)
+✔ [5415/5430] Built OAI.NumberTheory.Transcendence.Exponential.ME.Arc (4.4s)
+✔ [5416/5432] Built OAI.NumberTheory.Transcendence.Exponential.Transport.LoopDress (4.4s)
+✔ [5417/5434] Built OAI.NumberTheory.Transcendence.Groups.Motion.Defs (2.0s)
+✔ [5418/5434] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Packet (1.8s)
+✔ [5419/5435] Built OAI.NumberTheory.Transcendence.Arc.SlotGate (3.5s)
+✔ [5420/5436] Built OAI.NumberTheory.Transcendence.Exponential.ME.Transfer (5.4s)
+✔ [5421/5436] Built OAI.NumberTheory.Transcendence.Exponential.PathCharacterObstruction (2.2s)
+✔ [5422/5437] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Spec (2.2s)
+✔ [5423/5437] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Local (4.7s)
+✔ [5424/5437] Built OAI.NumberTheory.Transcendence.Arc.Scene (3.9s)
+✔ [5425/5437] Built OAI.NumberTheory.Transcendence.Exponential.Readout.Defs (2.2s)
+✔ [5426/5437] Built OAI.NumberTheory.Transcendence.Tensor.Dual.TransferSpec (2.2s)
+✔ [5427/5440] Built OAI.NumberTheory.Transcendence.Exponential.ME.Source (4.3s)
+✔ [5428/5440] Built OAI.NumberTheory.Transcendence.Arc.Short (3.1s)
+✔ [5429/5440] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Global (4.3s)
+✔ [5430/5443] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Scene (4.5s)
+✔ [5431/5446] Built OAI.NumberTheory.Transcendence.Exponential.Braid.View (2.0s)
+✔ [5432/5446] Built OAI.NumberTheory.Transcendence.Arc.Available (4.0s)
+✔ [5433/5446] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Slip (2.8s)
+✔ [5434/5446] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Numeric (5.1s)
+✔ [5435/5446] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Packet (3.2s)
+✔ [5436/5449] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Run (4.4s)
+✔ [5437/5449] Built OAI.NumberTheory.Transcendence.Arc.RouteAvailable (3.0s)
+✔ [5438/5452] Built OAI.NumberTheory.Transcendence.Groups.Moment (3.1s)
+✔ [5439/5452] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Channel (3.7s)
+✔ [5440/5452] Built OAI.NumberTheory.Transcendence.Groups.Affine.Rational (5.0s)
+✔ [5442/5455] Built OAI.NumberTheory.Transcendence.Groups.Group.Coordinates (1.8s)
+✔ [5443/5455] Built OAI.NumberTheory.Transcendence.Drive.Path (5.0s)
+✔ [5444/5455] Built OAI.NumberTheory.Transcendence.Groups.Group.Localization (1.7s)
+✔ [5445/5455] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Product (3.9s)
+✔ [5446/5457] Built OAI.NumberTheory.Transcendence.Proofs.ZetaAndExponentials (2.2s)
+✔ [5447/5457] Built OAI.NumberTheory.Transcendence.Shared.PadicSpread (3.4s)
+✔ [5448/5457] Built OAI.NumberTheory.Transcendence.Groups.Group.Equations (2.3s)
+✔ [5450/5460] Built OAI.NumberTheory.Transcendence.Proofs.HoffmanBasis (2.4s)
+✔ [5451/5461] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Sample (3.6s)
+✔ [5452/5461] Built OAI.NumberTheory.Transcendence.Groups.Motion.Basic (2.6s)
+✔ [5453/5461] Built OAI.NumberTheory.Transcendence.Shared.Smooth (2.9s)
+✔ [5454/5461] Built OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis (2.6s)
+✔ [5455/5461] Built OAI.NumberTheory.Transcendence.Groups.Group.Rational (2.7s)
+✔ [5456/5461] Built OAI.NumberTheory.Transcendence.Exponential.Braid.Obstruction (3.2s)
+✔ [5457/5468] Built OAI.NumberTheory.Transcendence.Groups.Affine.Descent (3.7s)
+✔ [5459/5470] Built OAI.NumberTheory.Transcendence.Groups.Motion.Power (4.4s)
+✔ [5460/5473] Built OAI.NumberTheory.Transcendence.Groups.Group.Image (3.2s)
+✔ [5461/5474] Built OAI.NumberTheory.Transcendence.Shared.ExpScale (2.9s)
+✔ [5462/5474] Built OAI.NumberTheory.Transcendence.Exponential.Lens.Basic (6.9s)
+✔ [5463/5474] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Code (5.4s)
+✔ [5464/5476] Built OAI.NumberTheory.Transcendence.Groups.Group.Descent (8.0s)
+✔ [5465/5476] Built OAI.NumberTheory.Transcendence.Shared.HeightScale (3.4s)
+✔ [5466/5476] Built OAI.NumberTheory.Transcendence.Arith.Scale.Basic (5.9s)
+✔ [5467/5478] Built OAI.NumberTheory.Transcendence.Exponential.Lens.Generate (4.8s)
+✔ [5468/5478] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Amp (4.2s)
+✔ [5469/5480] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Schedule (4.1s)
+✔ [5470/5480] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Probes (3.5s)
+✔ [5471/5480] Built OAI.NumberTheory.Transcendence.Exponential.Lens.Residual (3.0s)
+✔ [5472/5480] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Light (5.2s)
+✔ [5473/5486] Built OAI.NumberTheory.Transcendence.Groups.RSys.Sandwich (1.0s)
+✔ [5475/5486] Built OAI.NumberTheory.Transcendence.Arith.Scale.Portable (11s)
+✔ [5476/5486] Built OAI.NumberTheory.Transcendence.Deep.PBC.Kummer (2.4s)
+✔ [5477/5486] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Sampling (3.4s)
+✔ [5478/5494] Built OAI.NumberTheory.Transcendence.Deep.PBC.AIC (2.9s)
+✔ [5479/5494] Built OAI.NumberTheory.Transcendence.Arith.Scale.Light (4.3s)
+✔ [5480/5494] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Contradiction (4.0s)
+✔ [5481/5494] Built OAI.NumberTheory.Transcendence.MatrixApprox.Taylor (2.0s)
+✔ [5482/5495] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Ported (2.5s)
+✔ [5483/5496] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.CharacterInputs (2.7s)
+✔ [5484/5496] Built OAI.NumberTheory.Transcendence.Exponential.Displacement.Path (3.1s)
+✔ [5485/5496] Built OAI.NumberTheory.Transcendence.Groups.Affine.Independence (2.1s)
+✔ [5486/5499] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Kernel (4.1s)
+✔ [5487/5499] Built OAI.NumberTheory.Transcendence.Arith.Scale.Quotient (8.5s)
+✔ [5488/5500] Built OAI.NumberTheory.Transcendence.Shared.LogSpan (2.2s)
+✔ [5489/5500] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.KernelHeight (2.8s)
+✔ [5490/5503] Built OAI.NumberTheory.Transcendence.Arith.Scale.Algebraic (3.3s)
+✔ [5491/5503] Built OAI.NumberTheory.Transcendence.Fields.Kaehler (4.6s)
+✔ [5492/5503] Built OAI.NumberTheory.Transcendence.Exponential.Kummer.Motion (3.8s)
+✔ [5493/5503] Built OAI.NumberTheory.Transcendence.Exponential.Exclude (2.8s)
+✔ [5494/5503] Built OAI.NumberTheory.Transcendence.Fields.Linear (1.7s)
+✔ [5495/5503] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Scales (3.0s)
+✔ [5496/5503] Built OAI.NumberTheory.Transcendence.Groups.RSys.BlockMap (2.4s)
+✔ [5497/5507] Built OAI.NumberTheory.Transcendence.Exponential.Kummer.Numerical (3.4s)
+✔ [5498/5509] Built OAI.NumberTheory.Transcendence.Groups.RSys.ISum (2.0s)
+✔ [5499/5509] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Gates (4.2s)
+✔ [5500/5509] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Triangular (1.7s)
+✔ [5501/5513] Built OAI.NumberTheory.Transcendence.Shared.Grid.Disk (2.2s)
+✔ [5502/5513] Built OAI.NumberTheory.Transcendence.Exponential.Kummer.PathSystem (2.0s)
+✔ [5503/5528] Built OAI.NumberTheory.Transcendence.Shared.Grid.Carry (1.4s)
+✔ [5509/5529] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Stitch (3.5s)
+✔ [5510/5533] Built OAI.NumberTheory.Transcendence.MatrixApprox.DFT (2.7s)
+✔ [5514/5533] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Sum (7.3s)
+✔ [5515/5548] Built OAI.NumberTheory.Transcendence.Exponential.Instructions.Obstruction (4.2s)
+✔ [5621/5646] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Completion (5.2s)
+✔ [5623/5647] Built OAI.NumberTheory.Transcendence.Exponential.ME.Hermite (2.0s)
+✔ [5624/5647] Built OAI.NumberTheory.Transcendence.Exponential.ME.Ramanujan (3.8s)
+✔ [5625/5649] Built OAI.NumberTheory.Transcendence.Exponential.ME.Lindemann (9.8s)
+✔ [5626/5649] Built OAI.NumberTheory.Transcendence.Exponential.Numerical.Descend (2.2s)
+✔ [5627/5651] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Weyl (5.6s)
+✔ [5630/5651] Built OAI.NumberTheory.Transcendence.Exponential.ME.Order (3.5s)
+✔ [5631/5651] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Budget (3.7s)
+✔ [5632/5653] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Tile (3.5s)
+✔ [5634/5653] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Grid (2.7s)
+✔ [5635/5654] Built OAI.NumberTheory.Transcendence.Exponential.ME.Estimates (8.3s)
+✔ [5636/5654] Built OAI.NumberTheory.Transcendence.Exponential.ME.Wronskian (3.4s)
+✔ [5637/5659] Built OAI.NumberTheory.Transcendence.Exponential.Probe.Primes (3.5s)
+✔ [5638/5659] Built OAI.NumberTheory.Transcendence.Exponential.ME.Test (5.1s)
+✔ [5639/5660] Built OAI.NumberTheory.Transcendence.Exponential.Readout.Decoder (4.1s)
+✔ [5640/5662] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Config (3.4s)
+✔ [5641/5662] Built OAI.NumberTheory.Transcendence.Proofs.LogarithmIndependence (2.9s)
+✔ [5642/5662] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Transfer (3.8s)
+✔ [5643/5662] Built OAI.NumberTheory.Transcendence.Exponential.ME.Dimension (3.5s)
+✔ [5644/5662] Built OAI.NumberTheory.Transcendence.Exponential.Readout.Final (6.1s)
+✔ [5645/5662] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Signals (6.0s)
+✔ [5646/5662] Built OAI.NumberTheory.Transcendence.Exponential.ME.RankProof (3.4s)
+✔ [5648/5668] Built ResiduePairs (13s)
+✔ [5649/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Sense (4.2s)
+✔ [5650/5668] Built Prices (11s)
+✔ [5651/5668] Built OAI.NumberTheory.Transcendence.PadicLogarithms.Regulators (4.4s)
+✔ [5652/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Letters (5.5s)
+✔ [5653/5668] Built OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence (3.9s)
+✔ [5654/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Save (4.3s)
+✔ [5655/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Drive (4.0s)
+✔ [5656/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Raw (4.4s)
+✔ [5657/5668] Built LocalLogs (17s)
+✔ [5658/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Build (6.5s)
+✔ [5659/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Issue (5.9s)
+✔ [5660/5668] Built OAI.NumberTheory.Transcendence.Exponential.Lift.Close (5.1s)
+✔ [5661/5668] Built OAI.NumberTheory.Transcendence.Proofs.ExponentialAndLogarithmIndependence (2.7s)
+✔ [5662/5668] Built OAI.NumberTheory.Transcendence.Proofs.EulerPi (2.4s)
+✔ [5663/5668] Built OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods (2.6s)
+✔ [5664/5668] Built Closed (23s)
+✔ [5665/5668] Built Extended (19s)
+✔ [5666/5668] Built Transport (25s)
+ℹ [5667/5668] Built RegulatorTarget (23s)
+info: RegulatorTarget.lean:9:0: def RegulatorRelations.LogarithmTheorem : Prop :=
+∀ (ι : Type) (ℓ : ι → ℂ),
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+info: RegulatorTarget.lean:10:0: def RegulatorRelations.Contains : IntermediateField ℚ ℂ → (K : Type) → [Field K] → Prop :=
+fun L K [Field K] => ∀ (φ : K →+* ℂ) (x : K), φ x ∈ L
+info: RegulatorTarget.lean:11:0: def RegulatorRelations.mon : {ι : Type} →
+  [Fintype ι] → (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → ℝ :=
+fun {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  Real.pi ^ m.1 * ∏ i, NumberField.Units.regulator (F i) ^ m.2 i
+info: RegulatorTarget.lean:12:0: def RegulatorRelations.distinctRatios : {ι J : Type} →
+  [Fintype ι] →
+    (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → (J → Exponents ι) → Prop :=
+fun {ι J} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  ∀ (j k : J) (q : ℚ), mon F (m j) = ↑q * mon F (m k) → j = k
+info: RegulatorTarget.lean:13:0: def RegulatorRelations.fixedCount : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → (↥L →+* ℂ) → ℕ :=
+fun L K [Field K] [NumberField K] h σ => {φ | moveEmb L K h σ φ = φ}.card
+info: RegulatorTarget.lean:14:0: def RegulatorRelations.counts : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) →
+        [inst : (i : ι) → Field (F i)] →
+          [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → Exponents ι → Option (↥L →+* ℂ) → ℚ :=
+fun L {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m x =>
+  match x with
+  | none => ↑m.1
+  | some τ => ∑ i, ↑(m.2 i) * ((↑(fixedCount L (F i) ⋯ τ) + ↑(fixedCount L (F i) ⋯ (bar (↥L) τ))) / 2 - 1)
+info: RegulatorTarget.lean:15:0: def RegulatorRelations.combine : {ι J : Type} → [Fintype J] → (J → Exponents ι) → (J →₀ ℕ) → Exponents ι :=
+fun {ι J} [Fintype J] m d => (∑ j, (m j).1 * d j, fun i => ∑ j, (m j).2 i * d j)
+info: RegulatorTarget.lean:16:0: def RegulatorRelations.normalizer : {ι : Type} → [Fintype ι] → (ι → ℚ) → Exponents ι → ℚ :=
+fun {ι} [Fintype ι] r m => ∏ i, r i ^ m.2 i
+info: RegulatorTarget.lean:17:0: def RegulatorRelations.residueRow : {ι : Type} →
+  (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → ι → Exponents ι :=
+fun {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] i =>
+  (NumberField.InfinitePlace.nrComplexPlaces (F i), Pi.single i 1)
+info: RegulatorTarget.lean:18:0: def RegulatorRelations.Permutations.character : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → Gal(↥L/ℚ) → ℚ :=
+fun L K [Field K] [NumberField K] h g => ↑(fixedCount L K h (Permutations.promote L g))
+info: RegulatorTarget.lean:19:0: def RegulatorRelations.Permutations.augmentation : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    (F : ι → Type) →
+      [inst : (i : ι) → Field (F i)] →
+        [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → ι → Gal(↥L/ℚ) → ℚ :=
+fun L {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e i g => Permutations.character L (F i) ⋯ g - 1
+info: RegulatorTarget.lean:20:0: OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms.{u} (ι : Type u) (ℓ : ι → ℂ) :
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+info: RegulatorTarget.lean:21:0: NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :
+  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))
+    (nhds ↑(NumberField.dedekindZeta_residue K))
+info: RegulatorTarget.lean:22:0: RegulatorRelations.commonField {ι : Type} [Finite ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] : ∃ E, Nonempty (NumberField ↥E) ∧ ∀ (i : ι), Contains E (F i)
+info: RegulatorTarget.lean:23:0: RegulatorRelations.common_normalization (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (h : ∀ (i : ι), Contains L (F i)) :
+  ∃ r, compatible L F h r
+info: RegulatorTarget.lean:24:0: RegulatorRelations.quotient_rational (L : IntermediateField ℚ ℂ) {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [NumberField ↥L]
+  {m n : Exponents ι} (he : counts L F e m = counts L F e n) : ∃ r, mon F m = ↑r * mon F n
+info: RegulatorTarget.lean:25:0: RegulatorRelations.residue_scale (K : Type) [Field K] [NumberField K] :
+  ∃ a,
+    a ≠ 0 ∧
+      ↑(NumberField.dedekindZeta_residue K) =
+        ↑a * (↑Real.pi ^ NumberField.InfinitePlace.nrComplexPlaces K * ↑(NumberField.Units.regulator K))
+info: RegulatorTarget.lean:26:0: RegulatorRelations.trace_count (L : IntermediateField ℚ ℂ) (K : Type) [Field K] [NumberField K] (h : Contains L K)
+  (σ : ↥L →+* ℂ) : traceQ L K h σ = (↑(fixedCount L K h σ) + ↑(fixedCount L K h (bar (↥L) σ))) / 2 - 1
+info: RegulatorTarget.lean:28:0: def RegulatorRelations.PrimeLog.logp : Nat.Primes → ℝ :=
+fun p => Real.log ↑↑p
+info: RegulatorTarget.lean:29:0: def RegulatorRelations.PrimeLog.product : (S : Finset Nat.Primes) → (↥S → ℕ) → ℝ :=
+fun S a => ∏ p, PrimeLog.logp ↑p ^ a p
+info: RegulatorTarget.lean:30:0: def RegulatorRelations.PrimeLog.total : (S : Finset Nat.Primes) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → (↥S → ℕ) → ℂ :=
+fun S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m a =>
+  ↑(mon F m) * ↑(PrimeLog.product S a)
+info: RegulatorTarget.lean:31:0: def RegulatorRelations.PrimeLog.combineP : (S : Finset Nat.Primes) →
+  {J : Type} → [Fintype J] → (J → ↥S → ℕ) → (J →₀ ℕ) → ↥S → ℕ :=
+fun S {J} [Fintype J] a d p => ∑ j, a j p * d j
+info: RegulatorTarget.lean:32:0: def RegulatorRelations.PrimeLog.joint : (L : IntermediateField ℚ ℂ) →
+  (S : Finset Nat.Primes) →
+    {ι : Type} →
+      [Fintype ι] →
+        (F : ι → Type) →
+          [inst : (i : ι) → Field (F i)] →
+            [∀ (i : ι), NumberField (F i)] →
+              (∀ (i : ι), Contains L (F i)) → Exponents ι → (↥S → ℕ) → (Option (↥L →+* ℂ) → ℚ) × (↥S → ℚ) :=
+fun L S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m a =>
+  (counts L F e m, fun p => ↑(a p))
+info: RegulatorTarget.lean:33:0: def RegulatorRelations.LocalLogs.localEntry : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        (K : Type) →
+          [inst_1 : Field K] → Contains L K → (NumberField.RingOfIntegers K)ˣ → NumberField.InfinitePlace K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] h u w =>
+  ↑w.mult * (j ((algebraMap (NumberField.RingOfIntegers ↥L) ↥L) ↑(sqUnit L K h w u))).log / 2
+info: RegulatorTarget.lean:34:0: def RegulatorRelations.LocalLogs.localReg : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) → (K : Type) → [inst_1 : Field K] → [NumberField K] → Contains L K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] [NumberField K] h =>
+  if 0 ≤ (matrix K LinearMap.id).det then (LocalLogs.localMatrix L p j K h).det
+  else -(LocalLogs.localMatrix L p j K h).det
+info: RegulatorTarget.lean:35:0: def RegulatorRelations.LocalLogs.localMon : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        {ι : Type} →
+          [Fintype ι] →
+            (F : ι → Type) →
+              [inst_2 : (i : ι) → Field (F i)] →
+                [∀ (i : ι), NumberField (F i)] →
+                  (∀ (i : ι), Contains L (F i)) → (T : Finset Nat.Primes) → (ι → ℕ) → (↥T → ℕ) → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e T m d =>
+  (∏ i, LocalLogs.localReg L p j (F i) ⋯ ^ m i) * ∏ q, (↑↑↑q).log ^ d q
+info: RegulatorTarget.lean:36:0: OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms (p : ℕ) [Fact (Nat.Prime p)] (ι : Type)
+  (a : ι → ℂ_[p]) :
+  (∀ (i : ι), a i ≠ 0) →
+    (∀ (i : ι), IsAlgebraic ℚ (a i)) →
+      LinearIndependent ℚ (PadicComplex.log ∘ a) →
+        AlgebraicIndependent (↥(OAI.NumberTheory.Transcendence.PadicLogarithms.cpAlg p)) (PadicComplex.log ∘ a)
+info: RegulatorTarget.lean:37:0: PadicComplex.log_eq_zero {p : ℕ} [hp : Fact (Nat.Prime p)] {x : ℂ_[p]} (hx : x ≠ 0) :
+  x.log = 0 ↔ ∃ m, 0 < m ∧ ∃ z, x ^ m = ↑p ^ z
+info: RegulatorTarget.lean:38:0: RegulatorRelations.Result.logarithms : LogarithmTheorem
+info: RegulatorTarget.lean:39:0: RegulatorRelations.Result.ratios (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m n : Exponents ι) :
+  (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ counts L F e m = counts L F e n
+info: RegulatorTarget.lean:40:0: RegulatorRelations.Result.algebraic_iff_rational {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m n : Exponents ι) : (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ ∃ r, mon F m = ↑r * mon F n
+info: RegulatorTarget.lean:41:0: RegulatorRelations.Result.independent {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m : J → Exponents ι) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F m
+info: RegulatorTarget.lean:42:0: RegulatorRelations.Result.linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m : J → Exponents ι)
+  (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    Function.Injective fun j => counts L F e (m j)
+info: RegulatorTarget.lean:43:0: RegulatorRelations.Result.rank (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype J]
+  (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    LinearIndependent ℚ fun j => counts L F e (m j)
+info: RegulatorTarget.lean:44:0: RegulatorRelations.Result.algebraic {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] [Fintype J] (m : J → Exponents ι) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F (combine m)
+info: RegulatorTarget.lean:45:0: RegulatorRelations.Result.regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+info: RegulatorTarget.lean:46:0: RegulatorRelations.Result.residues (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+info: RegulatorTarget.lean:47:0: RegulatorRelations.Result.residue_from_limit (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (v : ι → ℂ)
+  (hv :
+    ∀ (i : ι),
+      Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta (F i) ↑s) (nhdsWithin 1 (Set.Ioi 1)) (nhds (v i))) :
+  AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) v ↔ LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+info: RegulatorTarget.lean:48:0: RegulatorRelations.Result.polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ {J : Type} [inst : Fintype J] (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ))
+        (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * ↑(mon F (m j))) p = 0 ↔
+          ∀ a ∈ p.support,
+            ∑ d ∈ p.support with counts L F e (combine m d) = counts L F e (combine m a),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+info: RegulatorTarget.lean:49:0: RegulatorRelations.Result.real_family (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Normal ℚ ↥L]
+  (hr : ∀ (i : ι), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ (Permutations.augmentation L F e)
+info: RegulatorTarget.lean:50:0: RegulatorRelations.Result.real_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] [Normal ℚ ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hr : ∀ (i : Bool), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (B i))) ↔
+    Permutations.character L (B false) ⋯ ≠ Permutations.character L (B true) ⋯
+info: RegulatorTarget.lean:51:0: RegulatorRelations.Result.with_primes (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  [Fintype J] (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    LinearIndependent ℚ fun j => PrimeLog.joint L S F e (m j) (a j)
+info: RegulatorTarget.lean:52:0: RegulatorRelations.Result.prime_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    Function.Injective fun j => PrimeLog.joint L S F e (m j) (a j)
+info: RegulatorTarget.lean:53:0: RegulatorRelations.Result.prime_polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J → Exponents ι) (a : J → ↥T → ℕ)
+        (u : J → ↥(algebraicClosure ℚ ℂ)) (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * PrimeLog.total T F (m j) (a j)) p = 0 ↔
+          ∀ b ∈ p.support,
+            ∑ d ∈ p.support with
+                PrimeLog.joint L T F e (combine m d) (PrimeLog.combineP T a d) =
+                  PrimeLog.joint L T F e (combine m b) (PrimeLog.combineP T a b),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+info: RegulatorTarget.lean:54:0: RegulatorRelations.Result.distinguished_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes)
+  {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)]
+  (e : ∀ (i : ι), Contains L (F i)) (m : Bool → Exponents ι) (a : Bool → ↥S → ℕ) (u : Bool → ↥(algebraicClosure ℚ ℂ))
+  (hu : ∀ (j : Bool), u j ≠ 0) (p : ↥S) (hp : ∀ (j : Bool), a j p = 1) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    ¬(counts L F e (m false) = counts L F e (m true) ∧ a false = a true)
+info: RegulatorTarget.lean:55:0: RegulatorRelations.Result.residue_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i)) [Normal ℚ ↥L]
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    counts L B d (residueRow B false) ≠ counts L B d (residueRow B true)
+info: RegulatorTarget.lean:56:0: RegulatorRelations.Result.pair_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) [Normal ℚ ↥L] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    LinearIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))
+info: RegulatorTarget.lean:57:0: RegulatorRelations.Result.transport (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) (ht : p ∉ T)
+  (P : MvPolynomial (ι ⊕ ↥T) ↥(algebraicClosure ℚ ℂ)) :
+  (MvPolynomial.aeval (Sum.elim (fun i => ↑(NumberField.Units.regulator (F i))) fun q => ↑(PrimeLog.logp ↑q))) P = 0 ↔
+    (MvPolynomial.aeval (Sum.elim (fun i => LocalLogs.localReg L p j (F i) ⋯) fun q => (↑↑↑q).log)) P = 0
+info: RegulatorTarget.lean:58:0: RegulatorRelations.Result.local_regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+info: RegulatorTarget.lean:59:0: RegulatorRelations.Result.local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) [Fintype ι] [Fintype J]
+  (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    LinearIndependent ℚ fun k => PrimeLog.joint L T F e (0, m k) (a k)
+info: RegulatorTarget.lean:60:0: RegulatorRelations.Result.local_linear_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes)
+  [Fintype ι] (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    Function.Injective fun k => PrimeLog.joint L T F e (0, m k) (a k)
+info: RegulatorTarget.lean:61:0: RegulatorRelations.Result.nonzero_at_every_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :
+  LocalLogs.localReg L p j K h ≠ 0
+info: RegulatorTarget.lean:62:0: RegulatorRelations.Result.rational_local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ℚ fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+info: RegulatorTarget.lean:63:0: RegulatorRelations.Result.real_entry (L : IntermediateField ℚ ℂ) (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] (h : Contains L K) (u : (NumberField.RingOfIntegers K)ˣ)
+  (w : NumberField.InfinitePlace K) (hr : w.IsReal) :
+  LocalLogs.localEntry L p j K h u w =
+    (j ((into L K h w.embedding) ((algebraMap (NumberField.RingOfIntegers K) K) ↑u))).log
+info: RegulatorTarget.lean:64:0: RegulatorRelations.Result.exists_embedding (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] : Nonempty (↥L →+* ℂ_[↑p])
+info: RegulatorTarget.lean:66:0: 'OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: RegulatorTarget.lean:67:0: 'NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:68:0: 'OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: RegulatorTarget.lean:69:0: 'PadicComplex.log_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:70:0: 'RegulatorRelations.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:71:0: 'RegulatorRelations.specialize_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:72:0: 'RegulatorRelations.positive_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:73:0: 'RegulatorRelations.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:74:0: 'RegulatorRelations.lift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:75:0: 'RegulatorRelations.commonField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:76:0: 'RegulatorRelations.reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:77:0: 'RegulatorRelations.det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:78:0: 'RegulatorRelations.sqUnit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:79:0: 'RegulatorRelations.exp_log_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:80:0: 'RegulatorRelations.exp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:81:0: 'RegulatorRelations.lift_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:82:0: 'RegulatorRelations.col_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:83:0: 'RegulatorRelations.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:84:0: 'RegulatorRelations.raw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:85:0: 'RegulatorRelations.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:86:0: 'RegulatorRelations.turn_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:87:0: 'RegulatorRelations.linked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:88:0: 'RegulatorRelations.linked_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:89:0: 'RegulatorRelations.linked_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:90:0: 'RegulatorRelations.linked_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:91:0: 'RegulatorRelations.interpolate_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:92:0: 'RegulatorRelations.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:93:0: 'RegulatorRelations.match_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:94:0: 'RegulatorRelations.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:95:0: 'RegulatorRelations.signedReg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:96:0: 'RegulatorRelations.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:97:0: 'RegulatorRelations.sub_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:98:0: 'RegulatorRelations.sub_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:99:0: 'RegulatorRelations.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:100:0: 'RegulatorRelations.linked_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:101:0: 'RegulatorRelations.transfer_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:102:0: 'RegulatorRelations.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:103:0: 'RegulatorRelations.rationalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:104:0: 'RegulatorRelations.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:105:0: 'RegulatorRelations.equal_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:106:0: 'RegulatorRelations.independence_implies_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:107:0: 'RegulatorRelations.ratios_imply_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:108:0: 'RegulatorRelations.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:109:0: 'RegulatorRelations.monomial_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:110:0: 'RegulatorRelations.powers_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:111:0: 'RegulatorRelations.power_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:112:0: 'RegulatorRelations.algebraic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:113:0: 'RegulatorRelations.algebraic_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:114:0: 'RegulatorRelations.root_discr_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:115:0: 'RegulatorRelations.residue_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:116:0: 'RegulatorRelations.scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:117:0: 'RegulatorRelations.residue_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:118:0: 'RegulatorRelations.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:119:0: 'RegulatorRelations.character_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:120:0: 'RegulatorRelations.same_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:121:0: 'RegulatorRelations.split_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:122:0: 'RegulatorRelations.rational_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:123:0: 'RegulatorRelations.polynomial_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:124:0: 'RegulatorRelations.equal_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:125:0: 'RegulatorRelations.test_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:126:0: 'RegulatorRelations.value_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:127:0: 'RegulatorRelations.probe_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:128:0: 'RegulatorRelations.probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:129:0: 'RegulatorRelations.probe_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:130:0: 'RegulatorRelations.left_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:131:0: 'RegulatorRelations.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:132:0: 'RegulatorRelations.derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:133:0: 'RegulatorRelations.weight_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:134:0: 'RegulatorRelations.cancel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:135:0: 'RegulatorRelations.has_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:136:0: 'RegulatorRelations.has_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:137:0: 'RegulatorRelations.weight_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:138:0: 'RegulatorRelations.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:139:0: 'RegulatorRelations.equal_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:140:0: 'RegulatorRelations.finite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:141:0: 'RegulatorRelations.finite_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:142:0: 'RegulatorRelations.finite_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:143:0: 'RegulatorRelations.finite_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:144:0: 'RegulatorRelations.rationalRaw_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:145:0: 'RegulatorRelations.traceQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:146:0: 'RegulatorRelations.vector_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:147:0: 'RegulatorRelations.vector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:148:0: 'RegulatorRelations.vector_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:149:0: 'RegulatorRelations.nat_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:150:0: 'RegulatorRelations.linear_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:151:0: 'RegulatorRelations.rational_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:152:0: 'RegulatorRelations.algebraic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:153:0: 'RegulatorRelations.residue_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:154:0: 'RegulatorRelations.regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:155:0: 'RegulatorRelations.polynomial_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:156:0: 'RegulatorRelations.common_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:157:0: 'RegulatorRelations.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:158:0: 'RegulatorRelations.calibrated_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:159:0: 'RegulatorRelations.twice_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:160:0: 'RegulatorRelations.summed_over_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:161:0: 'RegulatorRelations.move_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:162:0: 'RegulatorRelations.hit_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:163:0: 'RegulatorRelations.atPlace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:164:0: 'RegulatorRelations.raw_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:165:0: 'RegulatorRelations.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:166:0: 'RegulatorRelations.vector_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:167:0: 'RegulatorRelations.quotient_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:168:0: 'RegulatorRelations.quotient_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:169:0: 'RegulatorRelations.counts_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:170:0: 'RegulatorRelations.scaled_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:171:0: 'RegulatorRelations.scaled_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:172:0: 'RegulatorRelations.scaled_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:173:0: 'RegulatorRelations.residue_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:174:0: 'RegulatorRelations.Permutations.promote_transit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:175:0: 'RegulatorRelations.Permutations.promote_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:176:0: 'RegulatorRelations.Permutations.turn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:177:0: 'RegulatorRelations.Permutations.turn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:178:0: 'RegulatorRelations.Permutations.turn_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:179:0: 'RegulatorRelations.Permutations.turn_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:180:0: 'RegulatorRelations.Permutations.character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:181:0: 'RegulatorRelations.Permutations.character_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:182:0: 'RegulatorRelations.Permutations.annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:183:0: 'RegulatorRelations.Permutations.character_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:184:0: 'RegulatorRelations.Permutations.derangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:185:0: 'RegulatorRelations.Permutations.counts_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:186:0: 'RegulatorRelations.Permutations.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:187:0: 'RegulatorRelations.Permutations.character_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:188:0: 'RegulatorRelations.Permutations.character_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:189:0: 'RegulatorRelations.Permutations.character_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:190:0: 'RegulatorRelations.Permutations.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:191:0: 'RegulatorRelations.Permutations.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:192:0: 'RegulatorRelations.Result.logarithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:193:0: 'RegulatorRelations.Result.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:194:0: 'RegulatorRelations.Result.algebraic_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:195:0: 'RegulatorRelations.Result.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:196:0: 'RegulatorRelations.Result.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:197:0: 'RegulatorRelations.Result.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:198:0: 'RegulatorRelations.Result.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:199:0: 'RegulatorRelations.Result.regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:200:0: 'RegulatorRelations.Result.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:201:0: 'RegulatorRelations.Result.residue_from_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:202:0: 'RegulatorRelations.Result.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:203:0: 'RegulatorRelations.Result.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:204:0: 'RegulatorRelations.Result.real_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:205:0: 'RegulatorRelations.Permutations.character_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:206:0: 'RegulatorRelations.Permutations.residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:207:0: 'RegulatorRelations.Permutations.residue_counts_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:208:0: 'RegulatorRelations.Permutations.equal_residue_of_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:209:0: 'RegulatorRelations.Permutations.witness_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:210:0: 'RegulatorRelations.Permutations.residue_pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:211:0: 'RegulatorRelations.Permutations.residue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:212:0: 'RegulatorRelations.PrimeLog.exists_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:213:0: 'RegulatorRelations.PrimeLog.cost_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:214:0: 'RegulatorRelations.PrimeLog.logp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:215:0: 'RegulatorRelations.PrimeLog.logp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:216:0: 'RegulatorRelations.PrimeLog.cost_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:217:0: 'RegulatorRelations.PrimeLog.twist_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:218:0: 'RegulatorRelations.PrimeLog.twist_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:219:0: 'RegulatorRelations.PrimeLog.twist_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:220:0: 'RegulatorRelations.PrimeLog.product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:221:0: 'RegulatorRelations.PrimeLog.mult_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:222:0: 'RegulatorRelations.PrimeLog.twist_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:223:0: 'RegulatorRelations.PrimeLog.linked_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:224:0: 'RegulatorRelations.PrimeLog.separated_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:225:0: 'RegulatorRelations.PrimeLog.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:226:0: 'RegulatorRelations.PrimeLog.joint_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:227:0: 'RegulatorRelations.PrimeLog.power_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:228:0: 'RegulatorRelations.PrimeLog.joint_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:229:0: 'RegulatorRelations.PrimeLog.joint_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:230:0: 'RegulatorRelations.PrimeLog.joint_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:231:0: 'RegulatorRelations.PrimeLog.joint_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:232:0: 'RegulatorRelations.PrimeLog.multiplied_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:233:0: 'RegulatorRelations.PrimeLog.multiplied_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:234:0: 'RegulatorRelations.PrimeLog.one_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:235:0: 'RegulatorRelations.Result.with_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:236:0: 'RegulatorRelations.Result.prime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:237:0: 'RegulatorRelations.Result.prime_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:238:0: 'RegulatorRelations.Result.distinguished_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:239:0: 'RegulatorRelations.Result.residue_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:240:0: 'RegulatorRelations.Result.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:241:0: 'RegulatorRelations.LocalLogs.exists_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:242:0: 'RegulatorRelations.LocalLogs.toLocal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:243:0: 'RegulatorRelations.LocalLogs.trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:244:0: 'RegulatorRelations.LocalLogs.clear_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:245:0: 'RegulatorRelations.LocalLogs.span_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:246:0: 'RegulatorRelations.LocalLogs.map_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:247:0: 'RegulatorRelations.LocalLogs.padic_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:248:0: 'RegulatorRelations.LocalLogs.complex_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:249:0: 'RegulatorRelations.LocalLogs.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:250:0: 'RegulatorRelations.LocalLogs.entry_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:251:0: 'RegulatorRelations.LocalLogs.entry_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:252:0: 'RegulatorRelations.LocalLogs.sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:253:0: 'RegulatorRelations.LocalLogs.prod_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:254:0: 'RegulatorRelations.LocalLogs.det_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:255:0: 'RegulatorRelations.LocalLogs.neg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:256:0: 'RegulatorRelations.LocalLogs.reg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:257:0: 'RegulatorRelations.LocalLogs.prime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:258:0: 'RegulatorRelations.LocalLogs.poly_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:259:0: 'RegulatorRelations.LocalLogs.regulator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:260:0: 'RegulatorRelations.LocalLogs.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:261:0: 'RegulatorRelations.LocalLogs.poly_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:262:0: 'RegulatorRelations.LocalLogs.local_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:263:0: 'RegulatorRelations.LocalLogs.local_regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:264:0: 'RegulatorRelations.LocalLogs.all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:265:0: 'RegulatorRelations.LocalLogs.local_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:266:0: 'RegulatorRelations.LocalLogs.local_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:267:0: 'RegulatorRelations.Result.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:268:0: 'RegulatorRelations.Result.local_regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:269:0: 'RegulatorRelations.Result.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:270:0: 'RegulatorRelations.Result.local_linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:271:0: 'RegulatorRelations.Result.nonzero_at_every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:272:0: 'RegulatorRelations.Result.rational_local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:273:0: 'RegulatorRelations.Result.real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegulatorTarget.lean:274:0: 'RegulatorRelations.Result.exists_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5668 jobs).
+def RegulatorRelations.LogarithmTheorem : Prop :=
+∀ (ι : Type) (ℓ : ι → ℂ),
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+def RegulatorRelations.Contains : IntermediateField ℚ ℂ → (K : Type) → [Field K] → Prop :=
+fun L K [Field K] => ∀ (φ : K →+* ℂ) (x : K), φ x ∈ L
+def RegulatorRelations.mon : {ι : Type} →
+  [Fintype ι] → (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → ℝ :=
+fun {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  Real.pi ^ m.1 * ∏ i, NumberField.Units.regulator (F i) ^ m.2 i
+def RegulatorRelations.distinctRatios : {ι J : Type} →
+  [Fintype ι] →
+    (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → (J → Exponents ι) → Prop :=
+fun {ι J} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  ∀ (j k : J) (q : ℚ), mon F (m j) = ↑q * mon F (m k) → j = k
+def RegulatorRelations.fixedCount : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → (↥L →+* ℂ) → ℕ :=
+fun L K [Field K] [NumberField K] h σ => {φ | moveEmb L K h σ φ = φ}.card
+def RegulatorRelations.counts : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) →
+        [inst : (i : ι) → Field (F i)] →
+          [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → Exponents ι → Option (↥L →+* ℂ) → ℚ :=
+fun L {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m x =>
+  match x with
+  | none => ↑m.1
+  | some τ => ∑ i, ↑(m.2 i) * ((↑(fixedCount L (F i) ⋯ τ) + ↑(fixedCount L (F i) ⋯ (bar (↥L) τ))) / 2 - 1)
+def RegulatorRelations.combine : {ι J : Type} → [Fintype J] → (J → Exponents ι) → (J →₀ ℕ) → Exponents ι :=
+fun {ι J} [Fintype J] m d => (∑ j, (m j).1 * d j, fun i => ∑ j, (m j).2 i * d j)
+def RegulatorRelations.normalizer : {ι : Type} → [Fintype ι] → (ι → ℚ) → Exponents ι → ℚ :=
+fun {ι} [Fintype ι] r m => ∏ i, r i ^ m.2 i
+def RegulatorRelations.residueRow : {ι : Type} →
+  (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → ι → Exponents ι :=
+fun {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] i =>
+  (NumberField.InfinitePlace.nrComplexPlaces (F i), Pi.single i 1)
+def RegulatorRelations.Permutations.character : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → Gal(↥L/ℚ) → ℚ :=
+fun L K [Field K] [NumberField K] h g => ↑(fixedCount L K h (Permutations.promote L g))
+def RegulatorRelations.Permutations.augmentation : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    (F : ι → Type) →
+      [inst : (i : ι) → Field (F i)] →
+        [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → ι → Gal(↥L/ℚ) → ℚ :=
+fun L {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e i g => Permutations.character L (F i) ⋯ g - 1
+OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms.{u} (ι : Type u) (ℓ : ι → ℂ) :
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :
+  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))
+    (nhds ↑(NumberField.dedekindZeta_residue K))
+RegulatorRelations.commonField {ι : Type} [Finite ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] : ∃ E, Nonempty (NumberField ↥E) ∧ ∀ (i : ι), Contains E (F i)
+RegulatorRelations.common_normalization (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (h : ∀ (i : ι), Contains L (F i)) :
+  ∃ r, compatible L F h r
+RegulatorRelations.quotient_rational (L : IntermediateField ℚ ℂ) {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [NumberField ↥L]
+  {m n : Exponents ι} (he : counts L F e m = counts L F e n) : ∃ r, mon F m = ↑r * mon F n
+RegulatorRelations.residue_scale (K : Type) [Field K] [NumberField K] :
+  ∃ a,
+    a ≠ 0 ∧
+      ↑(NumberField.dedekindZeta_residue K) =
+        ↑a * (↑Real.pi ^ NumberField.InfinitePlace.nrComplexPlaces K * ↑(NumberField.Units.regulator K))
+RegulatorRelations.trace_count (L : IntermediateField ℚ ℂ) (K : Type) [Field K] [NumberField K] (h : Contains L K)
+  (σ : ↥L →+* ℂ) : traceQ L K h σ = (↑(fixedCount L K h σ) + ↑(fixedCount L K h (bar (↥L) σ))) / 2 - 1
+def RegulatorRelations.PrimeLog.logp : Nat.Primes → ℝ :=
+fun p => Real.log ↑↑p
+def RegulatorRelations.PrimeLog.product : (S : Finset Nat.Primes) → (↥S → ℕ) → ℝ :=
+fun S a => ∏ p, PrimeLog.logp ↑p ^ a p
+def RegulatorRelations.PrimeLog.total : (S : Finset Nat.Primes) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → (↥S → ℕ) → ℂ :=
+fun S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m a =>
+  ↑(mon F m) * ↑(PrimeLog.product S a)
+def RegulatorRelations.PrimeLog.combineP : (S : Finset Nat.Primes) →
+  {J : Type} → [Fintype J] → (J → ↥S → ℕ) → (J →₀ ℕ) → ↥S → ℕ :=
+fun S {J} [Fintype J] a d p => ∑ j, a j p * d j
+def RegulatorRelations.PrimeLog.joint : (L : IntermediateField ℚ ℂ) →
+  (S : Finset Nat.Primes) →
+    {ι : Type} →
+      [Fintype ι] →
+        (F : ι → Type) →
+          [inst : (i : ι) → Field (F i)] →
+            [∀ (i : ι), NumberField (F i)] →
+              (∀ (i : ι), Contains L (F i)) → Exponents ι → (↥S → ℕ) → (Option (↥L →+* ℂ) → ℚ) × (↥S → ℚ) :=
+fun L S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m a =>
+  (counts L F e m, fun p => ↑(a p))
+def RegulatorRelations.LocalLogs.localEntry : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        (K : Type) →
+          [inst_1 : Field K] → Contains L K → (NumberField.RingOfIntegers K)ˣ → NumberField.InfinitePlace K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] h u w =>
+  ↑w.mult * (j ((algebraMap (NumberField.RingOfIntegers ↥L) ↥L) ↑(sqUnit L K h w u))).log / 2
+def RegulatorRelations.LocalLogs.localReg : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) → (K : Type) → [inst_1 : Field K] → [NumberField K] → Contains L K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] [NumberField K] h =>
+  if 0 ≤ (matrix K LinearMap.id).det then (LocalLogs.localMatrix L p j K h).det
+  else -(LocalLogs.localMatrix L p j K h).det
+def RegulatorRelations.LocalLogs.localMon : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        {ι : Type} →
+          [Fintype ι] →
+            (F : ι → Type) →
+              [inst_2 : (i : ι) → Field (F i)] →
+                [∀ (i : ι), NumberField (F i)] →
+                  (∀ (i : ι), Contains L (F i)) → (T : Finset Nat.Primes) → (ι → ℕ) → (↥T → ℕ) → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e T m d =>
+  (∏ i, LocalLogs.localReg L p j (F i) ⋯ ^ m i) * ∏ q, (↑↑↑q).log ^ d q
+OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms (p : ℕ) [Fact (Nat.Prime p)] (ι : Type)
+  (a : ι → ℂ_[p]) :
+  (∀ (i : ι), a i ≠ 0) →
+    (∀ (i : ι), IsAlgebraic ℚ (a i)) →
+      LinearIndependent ℚ (PadicComplex.log ∘ a) →
+        AlgebraicIndependent (↥(OAI.NumberTheory.Transcendence.PadicLogarithms.cpAlg p)) (PadicComplex.log ∘ a)
+PadicComplex.log_eq_zero {p : ℕ} [hp : Fact (Nat.Prime p)] {x : ℂ_[p]} (hx : x ≠ 0) :
+  x.log = 0 ↔ ∃ m, 0 < m ∧ ∃ z, x ^ m = ↑p ^ z
+RegulatorRelations.Result.logarithms : LogarithmTheorem
+RegulatorRelations.Result.ratios (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m n : Exponents ι) :
+  (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ counts L F e m = counts L F e n
+RegulatorRelations.Result.algebraic_iff_rational {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m n : Exponents ι) : (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ ∃ r, mon F m = ↑r * mon F n
+RegulatorRelations.Result.independent {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m : J → Exponents ι) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F m
+RegulatorRelations.Result.linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m : J → Exponents ι)
+  (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    Function.Injective fun j => counts L F e (m j)
+RegulatorRelations.Result.rank (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype J]
+  (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    LinearIndependent ℚ fun j => counts L F e (m j)
+RegulatorRelations.Result.algebraic {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] [Fintype J] (m : J → Exponents ι) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F (combine m)
+RegulatorRelations.Result.regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.residues (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+RegulatorRelations.Result.residue_from_limit (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (v : ι → ℂ)
+  (hv :
+    ∀ (i : ι),
+      Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta (F i) ↑s) (nhdsWithin 1 (Set.Ioi 1)) (nhds (v i))) :
+  AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) v ↔ LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+RegulatorRelations.Result.polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ {J : Type} [inst : Fintype J] (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ))
+        (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * ↑(mon F (m j))) p = 0 ↔
+          ∀ a ∈ p.support,
+            ∑ d ∈ p.support with counts L F e (combine m d) = counts L F e (combine m a),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+RegulatorRelations.Result.real_family (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Normal ℚ ↥L]
+  (hr : ∀ (i : ι), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ (Permutations.augmentation L F e)
+RegulatorRelations.Result.real_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] [Normal ℚ ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hr : ∀ (i : Bool), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (B i))) ↔
+    Permutations.character L (B false) ⋯ ≠ Permutations.character L (B true) ⋯
+RegulatorRelations.Result.with_primes (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  [Fintype J] (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    LinearIndependent ℚ fun j => PrimeLog.joint L S F e (m j) (a j)
+RegulatorRelations.Result.prime_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    Function.Injective fun j => PrimeLog.joint L S F e (m j) (a j)
+RegulatorRelations.Result.prime_polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J → Exponents ι) (a : J → ↥T → ℕ)
+        (u : J → ↥(algebraicClosure ℚ ℂ)) (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * PrimeLog.total T F (m j) (a j)) p = 0 ↔
+          ∀ b ∈ p.support,
+            ∑ d ∈ p.support with
+                PrimeLog.joint L T F e (combine m d) (PrimeLog.combineP T a d) =
+                  PrimeLog.joint L T F e (combine m b) (PrimeLog.combineP T a b),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+RegulatorRelations.Result.distinguished_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes)
+  {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)]
+  (e : ∀ (i : ι), Contains L (F i)) (m : Bool → Exponents ι) (a : Bool → ↥S → ℕ) (u : Bool → ↥(algebraicClosure ℚ ℂ))
+  (hu : ∀ (j : Bool), u j ≠ 0) (p : ↥S) (hp : ∀ (j : Bool), a j p = 1) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    ¬(counts L F e (m false) = counts L F e (m true) ∧ a false = a true)
+RegulatorRelations.Result.residue_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i)) [Normal ℚ ↥L]
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    counts L B d (residueRow B false) ≠ counts L B d (residueRow B true)
+RegulatorRelations.Result.pair_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) [Normal ℚ ↥L] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    LinearIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))
+RegulatorRelations.Result.transport (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) (ht : p ∉ T)
+  (P : MvPolynomial (ι ⊕ ↥T) ↥(algebraicClosure ℚ ℂ)) :
+  (MvPolynomial.aeval (Sum.elim (fun i => ↑(NumberField.Units.regulator (F i))) fun q => ↑(PrimeLog.logp ↑q))) P = 0 ↔
+    (MvPolynomial.aeval (Sum.elim (fun i => LocalLogs.localReg L p j (F i) ⋯) fun q => (↑↑↑q).log)) P = 0
+RegulatorRelations.Result.local_regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) [Fintype ι] [Fintype J]
+  (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    LinearIndependent ℚ fun k => PrimeLog.joint L T F e (0, m k) (a k)
+RegulatorRelations.Result.local_linear_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes)
+  [Fintype ι] (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    Function.Injective fun k => PrimeLog.joint L T F e (0, m k) (a k)
+RegulatorRelations.Result.nonzero_at_every_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :
+  LocalLogs.localReg L p j K h ≠ 0
+RegulatorRelations.Result.rational_local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ℚ fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.real_entry (L : IntermediateField ℚ ℂ) (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] (h : Contains L K) (u : (NumberField.RingOfIntegers K)ˣ)
+  (w : NumberField.InfinitePlace K) (hr : w.IsReal) :
+  LocalLogs.localEntry L p j K h u w =
+    (j ((into L K h w.embedding) ((algebraMap (NumberField.RingOfIntegers K) K) ↑u))).log
+RegulatorRelations.Result.exists_embedding (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] : Nonempty (↥L →+* ℂ_[↑p])
+'OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PadicComplex.log_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.specialize_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.positive_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.commonField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sqUnit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.exp_log_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.exp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.col_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.raw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.turn_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.interpolate_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.match_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.signedReg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sub_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sub_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.transfer_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rationalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.independence_implies_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.ratios_imply_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.monomial_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.powers_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.power_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.root_discr_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.character_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.same_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.split_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.polynomial_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.test_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.value_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.left_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.weight_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.cancel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.has_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.has_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.weight_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rationalRaw_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.traceQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.nat_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linear_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.polynomial_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.common_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.calibrated_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.twice_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.summed_over_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.move_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.hit_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.atPlace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.raw_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.quotient_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.quotient_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.counts_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.promote_transit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.promote_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.derangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.counts_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.logarithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.algebraic_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residue_from_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_counts_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.equal_residue_of_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.witness_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.exists_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.cost_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.logp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.logp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.cost_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.mult_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.linked_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.separated_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.power_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.multiplied_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.multiplied_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.one_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.with_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.prime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.prime_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.distinguished_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residue_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.exists_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.toLocal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.clear_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.span_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.map_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.padic_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.complex_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.entry_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.entry_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.prod_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.det_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.neg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.reg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.prime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.poly_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.regulator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.poly_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.nonzero_at_every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.rational_local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.exists_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local hashes, five negative controls, 859 upstream modules and 583 direct Mathlib imports passed.
+Pinned mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Pinned plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+Pinned LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+Pinned importGraph e928b72544873815af278d38681b31c0293588e3
+Pinned proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+Pinned aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+Pinned Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Pinned batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Pinned Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+205 local and 4 upstream declarations checked. ['Classical.choice', 'Quot.sound', 'propext']
+Extra axiom control rejected.
+replaying RegulatorTarget with --fresh
+Fresh kernel replay passed for the target with all its imports.
+18fd87ab378673aa3847610b1d89759a9de14c1ae7e2ca0c75653f8284503ad6  Closed.lean
+33cc8326147200508fc41e0a235c3f455d852a7fb0d9a2fb4477d29cc9ec30bf  Extended.lean
+347ddac05b4dc912583017facf0c413cd172f93eef88d7ef7f1c975132bd7613  Fields.lean
+764ca0a0170078f525df4e49dae19c84e2ed783cbe58aced5d622f2eb9a4436b  FixedCounts.lean
+11b58615794cb845bd739068a0105553073b15eda537ea7e522674dd9753f3a9  LocalLogs.lean
+9a699ffd04de59390ab76da4eaf785284c411052ca9da9422a619f1021b31381  Prices.lean
+cdbf403b3710c6934212d01d824c566983c48ef2bc00f68259cc0fa32acd7014  RegulatorTarget.lean
+6216bcf450e81c62da80386d698b04ba98721f31c40d30710d27aa3d74c5a458  Regulators.lean
+c1086bcfdbbb94f4af5d1a193377c523b87e4921994dea097d9c5ef8f4775098  ResiduePairs.lean
+e87a1e2a530470564f7a189838edc6ee5983acdd555ac0645a2b7829cb85ecd2  Scaled.lean
+3519d14ff7facc76d86b536f085a666ca81afef6fd6409eb366c8fe99fbe15ce  Transport.lean
+9d4a51fea1a7eeea676537ff7555a40b45cd2a3aa004c848f889b46912d8d8d2  Upstream.sha256
+d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b  lean-toolchain
+e24795978911a0ff922a11fd56378f31d8414a1752f7eacae53ecfeb12424640  lake-manifest.json
+ec0043ab588acbb22ea6cd7cc9ff989011d76f18e54ba03a1e908bf70f171836  lakefile.toml

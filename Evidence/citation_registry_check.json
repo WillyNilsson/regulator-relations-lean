@@ -1,0 +1,147 @@
+[
+  {
+    "doi": "10.4064/aa98-2-3",
+    "retrieved": true,
+    "title": [
+      "Brauer\u2013Kuroda relations for S-class numbers"
+    ],
+    "author": [
+      {
+        "given": "Bart",
+        "family": "de Smit",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Acta Arithmetica"
+    ],
+    "volume": "98",
+    "page": "133-146",
+    "published": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.4064/aa98-2-3"
+  },
+  {
+    "doi": "10.4153/CJM-2010-078-9",
+    "retrieved": true,
+    "title": [
+      "Transcendental Nature of Special Values of <i>L</i>-Functions"
+    ],
+    "author": [
+      {
+        "given": "Sanoli",
+        "family": "Gun",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Ram Murty",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Purusottam",
+        "family": "Rath",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Canadian Journal of Mathematics"
+    ],
+    "volume": "63",
+    "page": "136-152",
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          2,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.4153/cjm-2010-078-9"
+  },
+  {
+    "doi": "10.1016/0022-314X(77)90070-1",
+    "retrieved": true,
+    "title": [
+      "On the equation \u03b6k(s) = \u03b6k\u2032(s)"
+    ],
+    "author": [
+      {
+        "given": "Robert",
+        "family": "Perlis",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of Number Theory"
+    ],
+    "volume": "9",
+    "page": "342-360",
+    "published": {
+      "date-parts": [
+        [
+          1977,
+          8
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/0022-314x(77)90070-1"
+  },
+  {
+    "doi": "10.1016/0001-8708(75)90087-0",
+    "retrieved": false,
+    "error": "HTTP Error 429: Too Many Requests",
+    "secondary_primary_citation": {
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/transcendental-nature-of-special-values-of-lfunctions/026AEB7821E594530EDC0BCFABCBFEA5",
+      "reference": 14,
+      "title": "L-functions at s = 1. II. Artin L-functions with rational characters",
+      "journal": "Advances in Mathematics",
+      "volume": "17",
+      "number": "1",
+      "pages": "60-92",
+      "year": 1975,
+      "note": "This is a reference in the directly relevant primary research article, not a successful registry lookup."
+    }
+  }
+]

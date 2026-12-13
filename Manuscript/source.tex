@@ -1,0 +1,489 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[unicode,colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\C}{\mathbb C}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\supp}{supp}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\N}{\mathbb N}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\diam}{\operatorname{diam}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{.23em}
+\author{Willy Nilsson\quad{\small(project direction)}\\[3pt]\small Technical work and manuscript by ChatGPT/Codex}
+\date{13 December 2026 \quad $\cdot$ \quad Private manuscript 1.2}
+
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\A}{\overline{\Q}}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Gr}{\mathcal G}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\mone}{\mathbf 1}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\title{All polynomial relations among number field regulators\\[-1pt]
+\large Fixed points, zeta residues and logarithms of primes}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $G$ be the Galois group of a common normal closure, let $c$ denote complex conjugation and let $\chi_K$ count fixed embeddings of $K$. Attach to its Dirichlet regulator the function
+\[
+           g\longmapsto \tfrac12\bigl(\chi_K(g)+\chi_K(cg)\bigr)-1 .
+\]
+We prove directly that equal rows of regulator monomials give rational quotients and one common rational normalization. Using OpenAI’s theorem on complex logarithms of algebraic numbers, we prove the converse. The transcendence degree is the rational rank of the rows, and the full ideal of relations becomes binomial after normalization. Independent coordinates account for $\pi$ and prime logarithms. A zeta residue adds the number of complex places to the $\pi$ coordinate.
+
+For two fields of degree at least two with a real place each, regulator dependence is equivalent to arithmetic equivalence. In every signature, dependence of a pair of residues is equivalent to their linear dependence. We also obtain a joint criterion for Artin orbit products. With OpenAI’s $p$-adic logarithm theorem the same relations hold for oriented local determinants. Lean verifies the monomial criteria, pair tests and transport using the imported proofs. The tensor formula and Artin applications are written arguments.
+\end{abstract}
+
+\section{The question}
+
+A biquadratic totally real field and its three quadratic subfields give four regulators. Each pair is algebraically independent, yet the product of the three quadratic regulators is a rational multiple of the fourth. In a nonreal normal closure even the list of ordinary permutation characters can give the wrong rank. We seek a criterion that sees both phenomena and identifies the coefficients in mixed polynomial relations.
+
+Let $K_1,\ldots,K_s$ be number fields, with repetitions allowed. Choose a finite Galois extension $L\subset\C$ containing their normal closures. Put $G=\Gal(L/\Q)$ and let $c$ be complex conjugation on $L$. For $K$ on the list let $X_K$ be the set of embeddings of $K$ into $L$, and put
+\begin{equation}\label{row}
+ \chi_K(g)=\# X_K^g,\qquad
+ b_K(g)=\frac{\chi_K(g)+\chi_K(cg)}{2}-1 .
+\end{equation}
+The second function need not be a class function. Write $n_K=[K:\Q]$, and let $r_1(K)$ and $r_2(K)$ count the real places and conjugate pairs of complex places. Then
+\[
+ b_K(1)=r_1(K)+r_2(K)-1 .
+\]
+We normalize $R_K$ by using $\log|\sigma u|$ at real places and $2\log|\sigma u|$ at complex places, deleting one place. An empty determinant is one. The field of coefficients throughout is $\A\subset\C$.
+\newpage
+
+\begin{theorem}[Monomial criterion, using $\mathrm{(Log)}$ for independence]\label{main}
+Fix a finite set $P$ of rational primes. To
+\[
+ M=\pi^a\prod_i R_{K_i}^{m_i}\prod_{p\in P}(\log p)^{d_p}
+ \qquad(a,m_i,d_p\in\N,\ \ 0\in\N)
+\]
+assign the row
+\[
+ w(M)=\left(a,\ \sum_i m_i b_{K_i},\ (d_p)_{p\in P}\right)
+   \in\Q\oplus\Q^G\oplus\Q^P .
+\]
+For any finite list of such monomials $M_j$ and nonzero $u_j\in\A$ the following statements hold.
+\begin{enumerate}
+\item $M_j/M_k$ is algebraic if and only if it is rational, precisely when the two rows agree.
+\item The $u_jM_j$ are linearly independent over $\A$ if and only if the rows are pairwise distinct.
+\item The $u_jM_j$ are algebraically independent over $\A$ if and only if the rows are linearly independent over $\Q$. Their transcendence degree is the rank of the rows.
+\end{enumerate}
+There exist $q_i\in\Q_{>0}$ depending only on the list of fields, valid simultaneously for every choice of $P$ and all exponents, such that for equal rows
+\begin{equation}\label{calibrate}
+     M_j/M_k=q(M_j)/q(M_k),\qquad q(M)=\prod_i q_i^{m_i}.
+\end{equation}
+The normalization and the implication from equal rows to \eqref{calibrate} are independent of $\mathrm{(Log)}$. Thus row dependence gives algebraic dependence, and the row rank is an upper bound for the transcendence degree without this input.
+\end{theorem}
+
+Thus two regulators may stand in a genuinely nonlinear relation. The test for a pair of rows is proportionality, whereas the test for an algebraic quotient is equality. For negative exponents one clears denominators. A common shift of the exponents suffices for testing linear independence. For algebraic independence one first expands the proposed polynomial and then clears the denominators of the resulting Laurent polynomial.
+
+\begin{corollary}[The relation ideal]\label{poly}
+Set $Y_j=u_j M_j$ and $t_j=u_j q(M_j)$. For every $F=\sum_\alpha f_\alpha X^\alpha\in\A[X_1,\ldots,X_l]$ we have
+\begin{equation}\label{polyformula}
+ F(Y)=0\quad\Longleftrightarrow\quad
+ \sum_{\alpha:\,\sum_j\alpha_j w(M_j)=w}f_\alpha \prod_j t_j^{\alpha_j}=0
+ \quad\text{for each row }w .
+\end{equation}
+In coordinates $Z_j=X_j/t_j$ the ideal of relations is generated by
+$Z^\alpha-Z^\beta$ with $\sum_j(\alpha_j-\beta_j)w(M_j)=0$.
+The displayed binomials always vanish, and the right side of \eqref{polyformula} always suffices. Exhaustion of the ideal uses $\mathrm{(Log)}$.
+\end{corollary}
+
+\begin{proof}
+After rescaling, equal rows give equal values by \eqref{calibrate}. Representatives of distinct rows are linearly independent by Theorem~\ref{main}. In each group subtract a multiple of one fixed monomial from every other term. This gives the asserted generators.
+\end{proof}
+
+For the residue $\kappa_K=\Res_{s=1}\zeta_K(s)$, the analytic class number formula reads
+\begin{equation}\label{acnf}
+ \kappa_K=u_K \pi^{r_2(K)}R_K,\qquad
+ u_K=\frac{2^{r_1(K)+r_2(K)}h_K}
+            {|\mu(K)|\sqrt{|D_K|}}\in\A^\times ,
+\end{equation}
+where $h_K$ is the class number, $D_K$ the discriminant and $\mu(K)$ the roots of unity. Hence the residue has row $(r_2(K),b_K,0)$ and scale $u_K$. The distinction between rational and algebraic constants in the first assertion of Theorem~\ref{main} matters here. For example, among imaginary quadratic fields the residue ratios can involve square roots.
+
+\begin{theorem}[Two fields, using $\mathrm{(Log)}$ for the converses]\label{pairs}
+Suppose $K$ and $E$ have degree at least two.
+\begin{enumerate}
+\item If each has at least one real embedding, $R_K$ and $R_E$ are algebraically dependent if and only if $\zeta_K=\zeta_E$.
+\item In every signature, the following are equivalent. The two residues are algebraically dependent over $\A$, their ratio is in $\A$, or $r_2(K)=r_2(E)$ and $b_K=b_E$.
+\end{enumerate}
+Arithmetic equivalence in the first assertion and equality of the indicated rows in the second give dependence without the logarithm theorem.
+\end{theorem}
+
+\paragraph{Inputs and verification.}
+We use the following result of OpenAI \cite[Corollary 1.3]{OAI}, often called the weak Schanuel conjecture in earlier papers.
+\begin{quote}
+$\mathrm{(Log)}$ If the complex numbers $z_1,\ldots,z_t$ have algebraic exponentials and are linearly independent over $\Q$, then they are algebraically independent over $\A$.
+\end{quote}
+The proof below isolates this input. The implications from equality of rows to rational quotients and the simultaneous rational normalization do not require it. Our Lean statements use the proof of $\mathrm{(Log)}$ in the cited development, at universe zero. Section~\ref{verification} specifies what is checked and what is presented only as a written argument. The real and $p$-adic statements we use are the logarithm cases. No application here needs algebraic independence for arbitrary input numbers and their exponentials.
+
+\paragraph{Prior results.}
+Gun, Murty and Rath \cite{GMR} used independence of logarithms to study transcendence of special values. Cruz \cite[Theorem 5.3]{Cruz} proved under $\mathrm{(Log)}$ the linear independence of regulators and separately of residues for pairwise arithmetically inequivalent totally real fields of degree at least two. Iizuka and Konomi \cite[Theorems 1.1 and 1.2]{IK} proved under the same hypothesis a criterion for pairs of Galois fields, and independence for Galois families of positive unit rank whose pairwise intersections have unit rank zero. Their determinant arguments are especially close to our starting point. Brauer--Kuroda relations and unit indices already give many rational regulator identities, including in the $S$-unit setting \cite{deSmit}. Our contribution is the converse and the full collection of relations for arbitrary finite families, with complex conjugation accounted for explicitly. We give a direct proof that does not require classifying the irreducible factors of individual regulator polynomials.
+
+\paragraph{Methodology and credit.}
+Willy Nilsson directed the project. ChatGPT/Codex did the mathematical work, implementation and writing. OpenAI supplied the logarithm theorems and Lean proofs. Mathlib supplies the number field and analytic class number theory. A separate Claude reading prompted a clearer division of dependencies and the local example below. That reading did not inspect the upstream sources. No human mathematical verification or peer review is claimed.
+
+\section{Replacing the logarithms}
+
+Write $U=\calO_L^\times\otimes_{\Z}\Q$ additively, and regard the rationalized units $U_K$ of each subfield as a subspace. Fix one embedding of each field into $L$ when doing so. The functional
+\[
+           \lambda(u)=\log|u|
+\]
+on $U$ is invariant under $c$. If $u\in U^c$ and $\lambda(u)=0$, then $u=0$ in $U$. Indeed, clear denominators to represent a multiple of $u$ by a unit $\eta$. Then $\eta\bar\eta=1$, and the class of this product in $U$ is twice the given multiple. In particular, if $v_1,\ldots,v_r$ is a rational basis of $U^c$, the values $\lambda(v_j)$ are rationally independent. Every value of $\lambda$ on $U$ is obtained by first projecting with $(1+c)/2$.
+
+\begin{lemma}\label{logs}
+The tuple formed by the $\lambda(v_j)$, the $\log p$ for $p\in P$ and $\pi$ is algebraically independent over $\A$.
+\end{lemma}
+\begin{proof}
+Use $i\pi$ in the rational independence test. It is the only nonreal entry. A rational relation among the other entries may be cleared of denominators, including those of the units themselves. After exponentiating twice the relation, the unit part is a product of units $\eta\bar\eta$ and the remaining part is a product of rational prime powers. The norm to $\Q$ forces every prime exponent to vanish. The preceding injectivity on $U^c$ finishes the linear test. All exponentials are algebraic, including the prescribed rational roots of positive algebraic numbers. Apply $\mathrm{(Log)}$ and rescale $i\pi$.
+\end{proof}
+
+For a rational-linear functional $f:U\to\R$ fixed by $c$, define
+\[
+ B_K(f)u=\bigl(f(\sigma u)\bigr)_{\sigma\in X_K},\qquad u\in U_K .
+\]
+Here $\sigma u$ uses the embedding of the unit, or equivalently any extension of $\sigma$ to $L$. The coordinates sum to zero by the norm and are equal on conjugate embeddings. Hence the image lies in
+\[
+ W_K=\{z\in\R^{X_K}:\ \textstyle\sum_\sigma z_\sigma=0,\
+                                   z_{c\sigma}=z_\sigma\}.
+\]
+Both domain after extension of scalars and target have dimension $r_1(K)+r_2(K)-1$. Use a basis of fundamental units in the domain, and in the target the coordinates obtained by summing over each $c$-orbit and deleting one orbit. The absolute determinant at $f=\lambda$ is $R_K$ by definition and is nonzero by Dirichlet's theorem. Fix its sign \emph{once}, at $\lambda$, and write
+\[
+             \mathcal R_K(f)=\operatorname{sgn}(\det B_K(\lambda))\det B_K(f).
+\]
+Thus $\mathcal R_K(\lambda)=R_K$ and $\mathcal R_K(f)$ is a polynomial over $\Q$ in the $f(v_j)$. Taking an absolute value after substitution would lose this property.
+
+There exist rational values of all the $f(v_j)$ arbitrarily close to the values of $\lambda$ at which every $\mathcal R_{K_i}(f)$ is positive. Fix such an $f_0$ and put
+\begin{equation}\label{q}
+                     q_i=\mathcal R_{K_i}(f_0)\in\Q_{>0}.
+\end{equation}
+This even gives a finite procedure once the unit data are available. Express the projected conjugates of the chosen units in a common rational basis. One may search rational points avoiding the zero sets of the determinants and choose the signs by certified approximations to the original nonzero determinants. To ensure positivity directly, approximate the original tuple until a whole rational box works. No transcendence test is necessary.
+
+\section{A finite algebra of matrices}
+
+For a vector $z$ indexed by $X_K$, set $(S_g z)_\sigma=z_{g\sigma}$. With this convention $S_g S_h=S_{hg}$. Put $P_c=(I+S_c)/2$ and let
+\[
+       A_K(g)=P_c S_g|_{W_K},\qquad
+       T(g)=\bigl(A_{K_i}(g)\bigr)_i,\qquad
+       \mathcal B=\operatorname{span}_{\R}\{T(g):g\in G\}.
+\]
+We use the same group element simultaneously on every field. This common choice keeps information about intersections of fields.
+
+\begin{lemma}\label{compression}
+The space $\mathcal B$ is a unital algebra under componentwise composition. Its coordinates satisfy
+\[
+          \tr A_K(g)=b_K(g).
+\]
+As $f$ runs over all $c$-invariant functionals, the tuples
+\[
+              \bigl(B_{K_i}(f)B_{K_i}(\lambda)^{-1}\bigr)_i
+\]
+run over exactly $\mathcal B$.
+\end{lemma}
+\begin{proof}
+The identity is $T(1)$ and
+\[
+                T(g)T(h)=\tfrac12\bigl(T(hg)+T(hcg)\bigr).
+\]
+On the full permutation space the trace of $P_c S_g P_c$ is that of $S_gP_c$, namely $(\chi_K(g)+\chi_K(cg))/2$. The orthogonal complement of the $c$-fixed space contributes zero, and constants contribute one. This proves the trace formula.
+
+Set $f_g(u)=\frac12(\lambda(gu)+\lambda(gcu))$. Then
+\[
+              B_K(f_g)=A_K(g)B_K(\lambda)
+\]
+by evaluating a coordinate. The real span of the functionals $u\mapsto\lambda(gu)$ is the entire real dual of $U\otimes\R$. Indeed their common kernel is zero by the logarithmic embedding theorem for $L$ itself. Averaging the arguments under $c$ therefore spans precisely the invariant dual. This proves the last assertion.
+\end{proof}
+
+Let $\mathcal D=\R\times\mathcal B\times\R^P$, with coordinatewise multiplication on the scalar factors. It is convenient to view its elements $(t,A,z)$ as lists of matrices, some of size one. To an exponent tuple $m$ (including $a$ and $d$) associate the multiplicative function
+\[
+       \delta_m(t,A,z)=t^a\prod_i\det(A_i)^{m_i}\prod_{p\in P}z_p^{d_p}.
+\]
+It takes the value one at the identity, even when some exponents or dimensions are zero.
+
+\begin{lemma}\label{traces}
+Two functions $\delta_m,\delta_{m'}$ agree on $\mathcal D$ if and only if $w(M)=w(M')$.
+\end{lemma}
+\begin{proof}
+Let $\Delta_m(B)$ denote the direct sum of the blocks of $B\in\mathcal D$ repeated according to the exponents. Its determinant is $\delta_m(B)$, and
+\[
+       \tr\Delta_m(t,A,z)=a t+\sum_i m_i\tr A_i+\sum_{p\in P}d_p z_p.
+\]
+Equality of the determinant functions implies equality of the traces by comparing the linear coefficients at the identity along every line $1+xB$. Testing the separate scalar slots and the $T(g)$ now gives equality of the rows. Conversely equal rows give equal traces everywhere by linearity. Evaluation at the identity gives equal matrix sizes. Since $B^k$ belongs to the algebra, all traces of positive powers agree. Newton's identities give identical characteristic polynomials, in particular equal determinants. The empty case is immediate.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Substitution of $f$ for $\lambda$, $t\pi$ for $\pi$ and $z_p\log p$ for $\log p$ multiplies the signed polynomial representing $M$ by $\delta_m(t,A,z)$, where $A_i=B_{K_i}(f)B_{K_i}(\lambda)^{-1}$. By Lemma~\ref{compression} this gives all $(t,A,z)\in\mathcal D$.
+
+For equal rows take $f=f_0$ as in \eqref{q} and take every scalar slot to be one. The two monomials have identical powers of $\pi$ and every $\log p$. The determinant multiplier is the same by Lemma~\ref{traces}, and is nonzero at this substitution. Cancellation gives \eqref{calibrate}. In fact, for any substitution $f$ the two signed products divided by their respective constants $q(M)$ coincide. This follows by the same equality of multiplier functions, now using \eqref{calibrate} at the actual point. These are polynomial identities in $f$, including at substitutions where a determinant is zero.
+
+We now use $\mathrm{(Log)}$. Suppose that the rows are distinct and that $\sum_j c_j M_j=0$ for $c_j\in\A$. By Lemma~\ref{logs} this is a polynomial identity in the underlying coordinates. The substitutions just described give
+\begin{equation}\label{pivot}
+            \sum_j c_j M_j\,\delta_{m_j}(B)=0
+                   \qquad(B\in\mathcal D).
+\end{equation}
+Distinct multiplicative functions on a monoid taking one to one are linearly independent over $\C$. Indeed, in a shortest nonempty relation choose a monoid element $C$ where two functions differ. Evaluate at $BC$ and subtract the relation at $B$ multiplied by the value at $C$ of one of those functions. This leaves a shorter nonempty relation. A relation with one term fails at the identity. Lemma~\ref{traces} and \eqref{pivot} now force every $c_j=0$.
+
+This proves both the quotient and linear tests, including nonzero algebraic scalings in the linear test. A nonzero rational relation among the rows clears to an integer relation. Separate its two signs and apply \eqref{calibrate} to obtain a nonzero binomial vanishing on the given numbers. For rationally independent rows, distinct exponent vectors give distinct resulting rows, so no nonzero polynomial can vanish by the linear test. A maximal independent sublist gives the transcendence degree.
+\end{proof}
+
+\section{Real embeddings and pairs of residues}
+
+Here and below we use the classical Gassmann--Perlis criterion \cite{Perlis}. Equality of the two Dedekind zeta functions is equivalent to equality of their embedding permutation characters. One direction follows from the count of degree-one primes at unramified Frobenius elements and Chebotarev. In the other direction the Artin formalism for a permutation representation gives the whole zeta function, ramified factors included.
+
+\begin{lemma}\label{real}
+Suppose every $K_i$ has a real embedding. The two families $(b_{K_i})_i$ and $(\chi_{K_i}-1)_i$ have exactly the same rational linear relations.
+\end{lemma}
+\begin{proof}
+One direction is averaging. Conversely let $D=\sum_i a_i(\chi_{K_i}-1)$ satisfy $D(cg)=-D(g)$ for all $g$. Then $\sum_g D(g)=0$. Since $D$ is a class function it changes sign under multiplication by every conjugate of $c$ on either side. Each stabilizer $G_x$ of an embedding $x\in X_{K_i}$ contains such a conjugate. Indeed $c$ fixes some embedding and the action is transitive. Hence
+\[
+  \sum_g D(g)\chi_{K_i}(g)
+       =\sum_{x\in X_{K_i}}\sum_{g\in G_x}D(g)=0 .
+\]
+It follows that $\sum_gD(g)^2=0$. All values are rational, so $D=0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{pairs}]
+For every field of degree at least two the character $\chi_K-1$ is positive at the identity and has minimum $-1$. Indeed the mean of $\chi_K$ is one by transitivity, and its values are nonnegative integers. Thus two such augmented characters are proportional exactly when equal. Part one follows by Lemma~\ref{real} and Theorem~\ref{main}.
+
+For residues write $v_K=(r_2(K),b_K)$. Two linear functionals on these rows give
+\begin{equation}\label{twofunc}
+          b_K(1)+r_2(K)=n_K-1,\qquad
+          b_K(1)-r_2(K)=r_1(K)-1 .
+\end{equation}
+The first is positive. Suppose $v_K=t v_E$, so $t>0$. If one field is totally imaginary, the second functional is negative there. Both are then totally imaginary, and $-1=-t$ forces $t=1$. If both have real embeddings, their $b$ functions are proportional. Part one gives equality of characters, hence equality of degrees, signatures and rows. Finally proportionality is exactly algebraic dependence by the rank test. Equality is exactly linear dependence by the linear test. Both factors in \eqref{acnf} are nonzero.
+\end{proof}
+
+In particular the residues of any finite collection of fields of degree at least two with pairwise algebraically independent residues are linearly independent. Joint algebraic independence is stricter, as the biquadratic example shows. The restriction on degree for the pair criterion is essential since $\kappa_\Q=1$.
+
+\section{What complex conjugation removes}\label{cm}
+
+There is an alternative rank formula which uses only simple factors of tensor products over $\Q$. It also describes when the real-embedding hypothesis can be weakened. A CM field means a totally imaginary quadratic extension of a totally real field.
+
+Let $N$ be generated by the conjugates of $c$, and $N_0$ by products of two such conjugates. Both are normal in $G$ and $N/N_0$ has order at most two. Define
+\[
+              T_K= K\cap L^N,\qquad C_K= K\cap L^{N_0}.
+\]
+The first is the largest totally real subfield of $K$. In the quotient by $N_0$ all complex conjugations have the same central image. Thus $C_K$ is totally real or CM. Indeed complex conjugation preserves $C_K$, and when nontrivial has fixed field $T_K$ of index two and acts nontrivially at every embedding. Conversely on a CM field every embedding pairs with its complex conjugate by the unique nontrivial automorphism over its maximal real subfield. All conjugates of $c$ therefore restrict to that same automorphism, so $C_K$ contains every CM subfield of $K$. In particular these fields are intrinsic.
+
+Define a rational class function
+\[
+            \eta_K=\chi_K-\chi_{C_K}+\chi_{T_K}-1 .
+\]
+For number fields $A,B$ let $m(A,B)$ denote the number of simple factors of $A\otimes_\Q B$, counted with multiplicity.
+
+\begin{theorem}[Tensor product test]\label{gram}
+The families $(\eta_{K_i})_i$ and $(b_{K_i})_i$ have the same rational linear relations. Using $\mathrm{(Log)}$, the transcendence degree of $(R_{K_i})_i$ is the rank of the integer matrix with entries
+\begin{equation}\label{gramform}
+         m(K_i,K_j)-m(C_{K_i},C_{K_j})+m(T_{K_i},T_{K_j})-1 .
+\end{equation}
+For $(\kappa_{K_i})_i$ add $r_2(K_i)r_2(K_j)$ to each corresponding entry. Without $\mathrm{(Log)}$ these ranks are upper bounds.
+\end{theorem}
+\begin{proof}
+Equip functions on $G$ with the normalized counting inner product. For a normal subgroup $J$ let $P_J$ be averaging over left multiplication by $J$. This is an orthogonal projection. It preserves class functions and takes $\chi_K$ to the character on $J$-orbits, namely $\chi_{K\cap L^J}$. To see this, project the permutation module to its $J$-invariants before taking the trace of $g$. The orbit sums form the required basis.
+
+The kernel on class functions of $D(g)\mapsto (D(g)+D(cg))/2$ consists of functions changing sign under each conjugate of $c$. They are fixed by $N_0$ and have zero $N$-average. Conversely these two conditions force the sign change since $N/N_0$ has order at most two. The orthogonal projection onto this kernel is $P_{N_0}-P_N$, including when $N=N_0$. Consequently
+\[
+           (I-P_{N_0}+P_N)(\chi_K-1)=\eta_K
+\]
+gives the same relations as the averaging in \eqref{row}.
+
+The inner product $\langle\chi_A,\chi_B\rangle$ counts orbits on $X_A\times X_B$ by the orbit counting lemma. These are the simple factors of $A\otimes_\Q B$, since that product of embedding sets is the set of geometric points of the finite étale algebra. Orthogonality of the nested projections now gives \eqref{gramform} as $\langle\eta_{K_i},\eta_{K_j}\rangle$. The constant character contributes the subtraction of one. A rational Gram matrix has the same rank as the underlying rational vectors. The extra coordinate for residues gives the stated outer product.
+\end{proof}
+
+\begin{corollary}\label{nocm}
+Suppose neither $K$ nor $E$ has a CM subfield, and both degrees exceed one. Then $R_K$ and $R_E$ are algebraically dependent exactly when the fields are arithmetically equivalent. Necessity uses $\mathrm{(Log)}$. The statement includes totally imaginary fields with no CM subfield.
+\end{corollary}
+\begin{proof}
+Here $C_K=T_K$ and $C_E=T_E$. The minimum argument of Theorem~\ref{pairs} applies to $\eta_K=\chi_K-1$ and $\eta_E=\chi_E-1$.
+\end{proof}
+
+More generally the ordinary regulator ratio is algebraic precisely when
+\begin{equation}\label{quotientzeta}
+       \frac{\zeta_K(s)\zeta_{T_K}(s)}{\zeta_{C_K}(s)}
+        =\frac{\zeta_E(s)\zeta_{T_E}(s)}{\zeta_{C_E}(s)} .
+\end{equation}
+Indeed, compare virtual characters by unramified degree-one coefficients and Chebotarev, or apply the permutation representation identity to the cross products. The ratio of regulators is then rational. Formula \eqref{quotientzeta} concerns equality of rows. A nontrivial integer relation between the two rows can instead give an equality between powers after dividing each displayed function by $\zeta_\Q$.
+
+\section{Examples and an application to special values}
+
+\begin{example}[A relation with no dependent pair]\label{examplev}
+For a totally real biquadratic field $L$ let $K_1,K_2,K_3$ be its quadratic subfields. Each $\chi_{K_i}-1$ is a different nontrivial character of $C_2^2$. Their sum is $\chi_L-1$. Thus
+\[
+            \frac{R_L}{R_{K_1}R_{K_2}R_{K_3}}\in\Q_{>0}.
+\]
+The rank is three. Each pair, and even each three of the four regulators, is algebraically independent. This is the classical shape of a biquadratic regulator relation. The rank criterion shows there is no further independent polynomial relation.
+\end{example}
+
+\begin{example}[Proportional but unequal rows]
+Take a cubic field $E$ with one real place, for instance $\Q(\sqrt[3]{2})$. Its normal closure $L$ has group $S_3$ and an imaginary quadratic subfield $K$. If $\tau$ is the standard two-dimensional character, then
+\[
+         \chi_E=1+\tau,\qquad \chi_L=1+\operatorname{sgn}+2\tau .
+\]
+Complex conjugation is a transposition. It kills the sign summand under averaging, giving $b_L=2b_E\ne0$. Thus $R_L/R_E^2$ is rational and $R_L/R_E$ is transcendental. The two regulators are linearly independent and algebraically dependent. In contrast $r_2(L)=3$ and $r_2(E)=1$, so $\kappa_L$ and $\kappa_E$ are algebraically independent.
+\end{example}
+
+\begin{example}[Distinct zeta functions, dependent residues]
+Let $K$ and $E$ be CM quadratic extensions of the same totally real field $T$. Then $C_K=K$, $C_E=E$, and $\eta_K=\eta_E=\chi_T-1$. Their complex place counts also agree. Thus the residues have algebraic ratio even when $\zeta_K\ne\zeta_E$. For $T=\Q$ take $\Q(i)$ and $\Q(\sqrt{-3})$.
+\end{example}
+
+\begin{corollary}[Rational permutation combinations]\label{artin}
+Let $D=\sum_i a_i\chi_{K_i}$ be an integral combination of permutation characters with $\sum_i a_i=0$. Then $\prod_i\zeta_{K_i}(s)^{a_i}$ has a finite nonzero value at one. This value is algebraic if and only if
+\[
+           \sum_i a_i r_2(K_i)=0,\qquad D(cg)=-D(g)\quad(g\in G).
+\]
+In particular when $D$ is a nonzero genuine representation character with no trivial summand the value is transcendental. The row conditions imply algebraicity directly. We use $\mathrm{(Log)}$ for necessity and the transcendence assertion.
+\end{corollary}
+\begin{proof}
+The simple poles cancel and the value is $\prod_i\kappa_{K_i}^{a_i}$. Apply Theorem~\ref{main} to its numerator and denominator using \eqref{acnf}. In the genuine case the two conditions above would give
+\[
+          0=2\sum_i a_i r_2(K_i)=D(1)-D(c)=2D(1),
+\]
+which contradicts positive dimension.
+\end{proof}
+
+
+\subsection{Joint Artin values over the rationals}
+
+The single-value transcendence conclusion for a nontrivial rational irreducible character under $\mathrm{(Log)}$ is already due to Gun, Murty and Rath \cite[Theorem 5.3]{GMR}, using Stark's work \cite{Stark}. The rank formula gives a joint statement. All characters in the next theorem are on the same finite $G=\Gal(L/\Q)$. One can pass to a common extension for any finite list.
+
+\begin{theorem}\label{Art}
+For rational-valued virtual characters $D$ with $\langle D,1\rangle=0$, assign to the Artin value $L(1,D)$ the row
+\[
+        \left(\frac{D(1)-D(c)}2,\quad
+          g\longmapsto\frac{D(g)+D(cg)}2\right).
+\]
+These values are finite and nonzero. Jointly with the ordinary regulators, $\pi$ and prime logarithms, the linear and algebraic independence criteria of Theorem~\ref{main} hold with the indicated rows. An algebraic quotient corresponds to equal rows. These independence statements and the necessity of row equality use $\mathrm{(Log)}$.
+
+In particular, take one sum $D_\Omega=\sum_{\chi\in\Omega}\chi$ per Galois orbit $\Omega$ of nontrivial complex irreducible characters for which $c$ has a nonzero fixed vector. Then
+\[
+      \pi,\quad \log p\quad(p\text{ prime}),\quad
+      \prod_{\chi\in\Omega} L(1,\chi)\quad(\Omega\text{ as above})
+\]
+are algebraically independent over $\A$. For any excluded nontrivial orbit, $L(1,D_\Omega)$ is an algebraic multiple of $\pi^{D_\Omega(1)}$. This last formula follows from Artin induction and the equal-row identities alone.
+\end{theorem}
+\begin{proof}
+Artin induction expresses a positive integral multiple $hD$ as $\sum a_i\chi_{K_i}$ with $a_i\in\Z$. The trivial multiplicity condition gives $\sum a_i=0$. By Artin formalism and meromorphic continuation,
+\[
+                     L(1,D)^h=\prod_i\kappa_{K_i}^{a_i}.
+\]
+Indeed the right side is the nonzero limit of the product of zeta functions, so the order of the left side and hence of $L(s,D)$ at one is zero. As $2r_2(K)=\chi_K(1)-\chi_K(c)$, division of the resulting row by $h$ gives the displayed formula.
+
+For the product over individual characters below one may also check each factor at one. Brauer induction writes each irreducible as an integral combination of characters induced from one-dimensional characters. A nontrivial one-dimensional factor is finite and nonzero there by the Hecke nonvanishing theorem. Each trivial factor has a simple pole. Their net multiplicity is the inner product with the trivial character by Frobenius reciprocity, hence zero for every nontrivial irreducible.
+
+Here is why fractional powers create no extra linear relations. In a finite list choose original monomials $B_1,\ldots,B_k$ whose rows form a basis for the span of all the original factors used. For each value $Y$ on the enlarged list, express its row in this basis. Clearing all denominators and induction multiples by one common $N$ gives
+\[
+           Y^N=a_Y\prod_j B_j^{e_{Y,j}},\quad
+           a_Y\in\A^\times,\quad e_{Y,j}\in\Z
+\]
+by Theorem~\ref{main}. Fix $N$th roots of the $B_j$. These roots are algebraically independent, and each $Y$ is an algebraic multiple of their Laurent monomial with exponent vector $e_Y$. Distinct rows therefore give linearly independent numbers. The other tests follow as before.
+
+An irreducible character lies in the kernel described in Theorem~\ref{gram} precisely when every conjugate of $c$ acts by $-I$. Equivalently, the representation factors through $G/N_0$ and has no $N$-invariants. This follows by averaging the representation over the normal subgroups, whose invariant spaces are zero or the whole space. The condition $c=-I$ is constant on a Galois orbit since it amounts to $\chi(c)=-\chi(1)$. Both subgroup projections are diagonal on irreducible characters. The included orbit sums are consequently independent modulo the kernel by character orthogonality. Their second slots alone are independent, leaving all the scalar coordinates free. On an excluded orbit the second slot vanishes and the first is $D_\Omega(1)$.
+\end{proof}
+
+The theorem concerns orbit products. It makes no claim to separate all the individual nonrational characters within an orbit.
+
+\section{The same polynomial tests over a p-adic field}\label{padic}
+
+Fix a rational prime $p$, an embedding $j:L\to\C_p$ and the logarithm with $\log_p p=0$. Choose also an embedding of the coefficient field $\A$ into $\C_p$. The coordinate polynomials below have rational coefficients, so the two choices need not be coupled.
+
+For every fundamental unit $u$ and every archimedean place $w$ represented by $\sigma$ set
+\begin{equation}\label{padentry}
+   B^{(p)}_{K,w}(u)=\frac{m_w}{2}\log_p j\bigl(\sigma u\,\overline{\sigma u}\bigr),
+   \qquad
+   m_w=\begin{cases}1& w\text{ real},\\2& w\text{ complex}.\end{cases}
+\end{equation}
+For a real place this equals $\log_p j(\sigma u)$, and for a complex place it is the sum of the two logarithms. Delete the same place as at infinity, keep the same units and orders, and multiply the determinant by the \emph{real} sign used in $\mathcal R_K$. Write $R^{(p)}_K$ for the result. For a totally real field this is the usual determinant of $p$-adic unit logarithms up to the specified sign. In other signatures \eqref{padentry} specifies exactly which combinations of columns we use. This is an oriented, conjugation-symmetrized determinant. With complex places its value can depend on the embedding $j$ relative to the chosen archimedean embedding. An arbitrary minor of the full local logarithm matrix need not satisfy the same identities.
+
+\begin{theorem}[Transport of relations]\label{transfer}
+All normalized equal-row binomials of Corollary~\ref{poly} with zero $\pi$ exponent hold for these local determinants and prime logarithms at every $p$ outside $P$, without either logarithm theorem. For the following stronger assertion use $\mathrm{(Log)}$ and its $p$-adic counterpart $(\mathrm{Log}_p)$.
+For any finite list of fields, any finite $P$ excluding $p$ and any polynomial over $\A$, its vanishing on
+\[
+             \bigl((R_K)_K,\,(\log q)_{q\in P}\bigr)
+\]
+is equivalent to vanishing, with the transported coefficients, on
+\[
+            \bigl((R_K^{(p)})_K,\,(\log_p q)_{q\in P}\bigr).
+\]
+In particular the same rational normalizers \eqref{q} and the same fixed point test work for every $p$. All these determinants are nonzero.
+\end{theorem}
+
+\begin{proof}
+Write $(\mathrm{Log}_p)$ for the logarithm theorem of OpenAI \cite[Theorem 1.1]{OAIL}, also explained in \cite[p.~4]{OAIP}. It gives algebraic independence over the algebraic numbers for rationally independent normalized $p$-adic logarithms of nonzero algebraic numbers. The kernel of the normalized logarithm on algebraic arguments consists of elements $a$ for which $a^m=p^z$ for some $m>0$ and $z\in\Z$. For example, after raising to a suitable power and removing a power of $p$, reduce to a unit sufficiently close to one for the local exponential and logarithm to be inverse.
+
+With the notation of Lemma~\ref{logs}, put
+\[
+                  f_p(u)=\tfrac12\log_p j(u\bar u)
+\]
+on rationalized units, extending by linearity. Each matrix entry in \eqref{padentry} uses exactly this functional. The polynomial identities proved after \eqref{calibrate} therefore hold at $f_p$ over $\C_p$, without division or an independence hypothesis.\par
+For nonvanishing and the full test, the $f_p(v_j)$ and $\log_p q$ for $q\in P$ are rationally independent. Indeed, clear denominators and use the kernel description. The field norm shows that every exponent at the $q$ and the exponent of $p$ vanish, since $p\notin P$ and the unit factor has norm of absolute value one. On $U^c$ the class of $u\bar u$ is twice the class of $u$, hence the relation on that subspace is trivial. Applying the $p$-adic theorem gives algebraic independence. Expression \eqref{padentry} evaluates exactly the original signed determinant polynomials at these new coordinates. Each side vanishes precisely when the substituted polynomial is identically zero. This proves both directions.
+\end{proof}
+
+\paragraph{Leopoldt and the choice of local columns.}
+The nonvanishing assertion uses $(\mathrm{Log}_p)$ alone. The projected columns are sums of columns of the full local unit logarithm matrix. Full rank after projection therefore implies full rank before it, the assertion of Leopoldt’s conjecture. OpenAI proves Leopoldt directly in \cite[Theorem 1.2(i)]{OAIL}. The extra conclusion here is the precise relation ideal for this particular projection and orientation.
+
+If the biquadratic regulator ratio of Example~\ref{examplev} equals $q\in\Q_{>0}$, then the cross-multiplied identity with coefficient $q$ holds for the four oriented local determinants at every prime, including the ramified primes. Nonvanishing allows division. This is an equality of relation ideals after identifying the algebraic coefficients. It does not compare the sizes of the two determinants or assert independence between numbers in different completions. The exclusion of $p$ is necessary. For example $X=0$ holds at $\log_p p$ and fails at $\log p$.
+
+\begin{example}[A change of the local minor]
+Let $E=\Q(\sqrt[3]{2})$, $L$ its normal closure, and $u$ a nontorsion unit of $E$. Fix a three-cycle $\rho$. Use $u,\rho u$ as rows in $L$. They are independent since their archimedean log vectors are different permutations of $(2t,-t,-t)$ with $t=\log|u|\ne0$ after choosing representatives of the complex places. Write $y,y',z$ for the three $p$-adic logarithms of its conjugates, in the order $u,\rho u,\rho^2u$, with $u$ at the real place. Then $z=-y-y'$. Use the places of $L$ represented by the identity and $\rho$. Before orienting, the paired columns give
+\[
+ \det\begin{pmatrix}2y&-y\\-y&-y\end{pmatrix}=-3y^2 .
+\]
+Keeping only those representatives gives $yz-(y')^2=-y^2-y y'-(y')^2$. The two logarithms $y,y'$ are rationally independent by the kernel argument, hence algebraically independent by $(\mathrm{Log}_p)$. The second expression is never an algebraic multiple of $y^2$. The two units generate a subgroup of finite index. Changing to fundamental units only multiplies both determinants by the same nonzero rational factor. This calculation also shows why changing $j$ can change the value of the rank-one determinant of $E$.\end{example}
+
+\section{Verification and scope}\label{verification}
+
+The accompanying project uses Lean 4.34.1 with the Mathlib revision pinned in the manifest. The original entry point is \texttt{RegulatorTarget.lean}; the combined audit entry point is \texttt{RegulatorAuditTarget.lean}. The development begins with an explicit parameter for $\mathrm{(Log)}$ so that the elementary implications can be separated. The final theorems in the namespace \texttt{RegulatorRelations.Result} supply that parameter from the imported proof. The project does not import comparator challenge statements.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.415\linewidth}p{.53\linewidth}@{}}
+\toprule
+Claim in the paper & Main Lean declaration within \texttt{Result}\\
+\midrule
+Ratio test without prime powers & \texttt{ratios}, \texttt{algebraic\_iff\_rational}\\
+Linear and algebraic independence & \texttt{prime\_linear}, \texttt{with\_primes}\\
+Single normalization for all $P$ & \texttt{prime\_polynomial}\\
+Actual regulators and residues & \texttt{regulators}, \texttt{residues}, \texttt{residue\_from\_limit}\\
+Real embeddings & \texttt{real\_family}, \texttt{real\_pair}\\
+Residue pairs & \texttt{residue\_pair}, \texttt{pair\_linear}\\
+Transport and local rank & \texttt{transport}, \texttt{local\_test}, \texttt{local\_regulators}\\
+Local nonvanishing from $(\mathrm{Log}_p)$ alone & \texttt{nonzero\_at\_every\_prime\_padic}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The main formal criterion uses all embeddings $L\to\C$ and only assumes $L$ contains the images of the given fields under all embeddings. A common such finite $L$ is constructed in \texttt{commonField}. In the Galois case these rows identify with \eqref{row}. The formal proof builds the matrices in coordinates with one place omitted. It recovers the trace by summing over conjugate fibres. In place of Newton's identities, it compares the logarithmic derivatives of the determinant polynomials along lines through the identity, clears denominators and uses the constant term one. The formal transport proof uses the kernel of the normalized $p$-adic logarithm and a valuation of the rational norm to eliminate the possible power of $p$.
+
+The coefficient grouping criterion is checked for nonnegative exponents, including arbitrary algebraic scales. The ideal-generation formulation, scalar clearing for Laurent expressions, transcendence degree terminology, character-to-zeta equivalence, tensor product formula, Artin applications and the worked examples are written consequences. For the real pair result the formal conclusion is inequality of permutation characters. The paper uses the classical arithmetic equivalence theorem for the reformulation. The local theorem uses precisely \eqref{padentry} with the real orientation. The additional declarations \texttt{real\_entry} and \texttt{nonzero\_at\_every\_prime} identify the real-place formula and give nonvanishing without an assumed embedding of the coefficient field. The supplementary file \texttt{PadicNonvanishing.lean} proves the last assertion from $(\mathrm{Log}_p)$ alone. Its helper statements take the exact p-adic independence proposition as their only transcendence input. The polynomial graph needs injectivity only of the local projection: a zero local determinant would force the corresponding real determinant to vanish, contradicting Dirichlet nonvanishing. The closed declaration \texttt{nonzero\_at\_every\_prime\_padic} supplies the imported p-adic theorem without invoking the complex logarithm theorem. The project tests the stated mathematics inside Lean's foundations. It cannot certify priority or evaluate which applications are significant.
+
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{Cruz} J.~Cruz, \emph{Classification of totally real number fields via their zeta function, regulator, and log-unit lattice}, \href{https://arxiv.org/abs/2512.03432v2}{arXiv:2512.03432v2}, 2025.
+\bibitem{deSmit} B.~de Smit, \emph{Brauer--Kuroda relations for $S$-class numbers}, Acta Arith. \textbf{98} (2001), 133--146.
+\bibitem{GMR} S.~Gun, M.~R.~Murty and P.~Rath, \emph{Transcendental nature of special values of $L$-functions}, Canad. J. Math. \textbf{63} (2011), 136--152. \href{https://doi.org/10.4153/CJM-2010-078-9}{doi:10.4153/CJM-2010-078-9}.
+\bibitem{IK} Y.~Iizuka and Y.~Konomi, \emph{Algebraic independence of regulators of number fields Galois over the rational number field under the weak Schanuel conjecture}, \href{https://arxiv.org/abs/2611.41051v1}{arXiv:2611.41051v1}, 2026.
+\bibitem{OAI} OpenAI, \emph{Schanuel's conjecture}, 9 December 2026, released 12 December. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf}{Pinned paper}. The Lean sources used and their hashes accompany this manuscript.
+\bibitem{OAIP} OpenAI, \emph{The $p$-adic Schanuel conjecture}, 9 December 2026, released 12 December. \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf}{Pinned paper}.
+\bibitem{OAIL} OpenAI, \emph{The conjectures of Leopoldt and Gross--Kuz'min}, 2026, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}{pinned paper}, Theorems 1.1 and 1.2.
+\bibitem{Perlis} R.~Perlis, \emph{On the equation $\zeta_K(s)=\zeta_{K'}(s)$}, J. Number Theory \textbf{9} (1977), 342--360.
+\bibitem{Stark} H.~M.~Stark, \emph{$L$-functions at $s=1$. II. Artin $L$-functions with rational characters}, Adv. Math. \textbf{17} (1975), 60--92.
+\end{thebibliography}
+\endgroup
+\end{document}

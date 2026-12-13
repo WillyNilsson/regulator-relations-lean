@@ -1,0 +1,11 @@
+import PadicNonvanishing
+
+#check RegulatorRelations.LocalLogs.padic_basis_of_independence
+#check RegulatorRelations.LocalLogs.linked_from_padic
+#check RegulatorRelations.LocalLogs.local_nonzero_padic
+#check RegulatorRelations.Result.nonzero_at_every_prime_padic
+
+#print axioms RegulatorRelations.LocalLogs.padic_basis_of_independence
+#print axioms RegulatorRelations.LocalLogs.linked_from_padic
+#print axioms RegulatorRelations.LocalLogs.local_nonzero_padic
+#print axioms RegulatorRelations.Result.nonzero_at_every_prime_padic

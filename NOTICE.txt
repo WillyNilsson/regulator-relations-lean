@@ -1,0 +1,9 @@
+Source notice for the private replay
+
+The files under Proof/OAI/ are unmodified Lean source files taken from
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI
+as part of OpenAI's December 2026 research release. The source distribution is subject to the Apache License, Version 2.0, supplied as Proof/LICENSE-OpenAI. Preserve all original copyright and attribution notices in the files. Proof/Upstream.sha256 lists the 859 relative paths and SHA-256 digests. The concatenation of "lean/" and a relative path gives its path in the pinned repository. No proof challenge placeholders are imported.
+
+Lean and the separately fetched Mathlib packages have their own authors and licenses. Their exact revisions are fixed by Proof/lean-toolchain and Proof/lake-manifest.json.
+
+Willy Nilsson directed the project. ChatGPT/Codex developed the new mathematics, local proof code, finite checks, manuscript and verification instructions. No public licensing decision for those new components is made by this private package.

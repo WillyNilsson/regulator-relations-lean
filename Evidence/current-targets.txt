@@ -1,0 +1,493 @@
+def RegulatorRelations.LogarithmTheorem : Prop :=
+∀ (ι : Type) (ℓ : ι → ℂ),
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+def RegulatorRelations.Contains : IntermediateField ℚ ℂ → (K : Type) → [Field K] → Prop :=
+fun L K [Field K] => ∀ (φ : K →+* ℂ) (x : K), φ x ∈ L
+def RegulatorRelations.mon : {ι : Type} →
+  [Fintype ι] → (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → ℝ :=
+fun {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  Real.pi ^ m.1 * ∏ i, NumberField.Units.regulator (F i) ^ m.2 i
+def RegulatorRelations.distinctRatios : {ι J : Type} →
+  [Fintype ι] →
+    (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → (J → Exponents ι) → Prop :=
+fun {ι J} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m =>
+  ∀ (j k : J) (q : ℚ), mon F (m j) = ↑q * mon F (m k) → j = k
+def RegulatorRelations.fixedCount : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → (↥L →+* ℂ) → ℕ :=
+fun L K [Field K] [NumberField K] h σ => {φ | moveEmb L K h σ φ = φ}.card
+def RegulatorRelations.counts : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) →
+        [inst : (i : ι) → Field (F i)] →
+          [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → Exponents ι → Option (↥L →+* ℂ) → ℚ :=
+fun L {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m x =>
+  match x with
+  | none => ↑m.1
+  | some τ => ∑ i, ↑(m.2 i) * ((↑(fixedCount L (F i) ⋯ τ) + ↑(fixedCount L (F i) ⋯ (bar (↥L) τ))) / 2 - 1)
+def RegulatorRelations.combine : {ι J : Type} → [Fintype J] → (J → Exponents ι) → (J →₀ ℕ) → Exponents ι :=
+fun {ι J} [Fintype J] m d => (∑ j, (m j).1 * d j, fun i => ∑ j, (m j).2 i * d j)
+def RegulatorRelations.normalizer : {ι : Type} → [Fintype ι] → (ι → ℚ) → Exponents ι → ℚ :=
+fun {ι} [Fintype ι] r m => ∏ i, r i ^ m.2 i
+def RegulatorRelations.residueRow : {ι : Type} →
+  (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → ι → Exponents ι :=
+fun {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] i =>
+  (NumberField.InfinitePlace.nrComplexPlaces (F i), Pi.single i 1)
+def RegulatorRelations.Permutations.character : (L : IntermediateField ℚ ℂ) →
+  (K : Type) → [inst : Field K] → [NumberField K] → Contains L K → Gal(↥L/ℚ) → ℚ :=
+fun L K [Field K] [NumberField K] h g => ↑(fixedCount L K h (Permutations.promote L g))
+def RegulatorRelations.Permutations.augmentation : (L : IntermediateField ℚ ℂ) →
+  {ι : Type} →
+    (F : ι → Type) →
+      [inst : (i : ι) → Field (F i)] →
+        [∀ (i : ι), NumberField (F i)] → (∀ (i : ι), Contains L (F i)) → ι → Gal(↥L/ℚ) → ℚ :=
+fun L {ι} F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e i g => Permutations.character L (F i) ⋯ g - 1
+OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms.{u} (ι : Type u) (ℓ : ι → ℂ) :
+  (∀ (i : ι), Complex.exp (ℓ i) ∈ algebraicClosure ℚ ℂ) →
+    LinearIndependent ℚ ℓ → AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) ℓ
+NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :
+  Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta K ↑s) (nhdsWithin 1 (Set.Ioi 1))
+    (nhds ↑(NumberField.dedekindZeta_residue K))
+RegulatorRelations.commonField {ι : Type} [Finite ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] : ∃ E, Nonempty (NumberField ↥E) ∧ ∀ (i : ι), Contains E (F i)
+RegulatorRelations.common_normalization (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (h : ∀ (i : ι), Contains L (F i)) :
+  ∃ r, compatible L F h r
+RegulatorRelations.quotient_rational (L : IntermediateField ℚ ℂ) {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [NumberField ↥L]
+  {m n : Exponents ι} (he : counts L F e m = counts L F e n) : ∃ r, mon F m = ↑r * mon F n
+RegulatorRelations.residue_scale (K : Type) [Field K] [NumberField K] :
+  ∃ a,
+    a ≠ 0 ∧
+      ↑(NumberField.dedekindZeta_residue K) =
+        ↑a * (↑Real.pi ^ NumberField.InfinitePlace.nrComplexPlaces K * ↑(NumberField.Units.regulator K))
+RegulatorRelations.trace_count (L : IntermediateField ℚ ℂ) (K : Type) [Field K] [NumberField K] (h : Contains L K)
+  (σ : ↥L →+* ℂ) : traceQ L K h σ = (↑(fixedCount L K h σ) + ↑(fixedCount L K h (bar (↥L) σ))) / 2 - 1
+def RegulatorRelations.PrimeLog.logp : Nat.Primes → ℝ :=
+fun p => Real.log ↑↑p
+def RegulatorRelations.PrimeLog.product : (S : Finset Nat.Primes) → (↥S → ℕ) → ℝ :=
+fun S a => ∏ p, PrimeLog.logp ↑p ^ a p
+def RegulatorRelations.PrimeLog.total : (S : Finset Nat.Primes) →
+  {ι : Type} →
+    [Fintype ι] →
+      (F : ι → Type) → [inst : (i : ι) → Field (F i)] → [∀ (i : ι), NumberField (F i)] → Exponents ι → (↥S → ℕ) → ℂ :=
+fun S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] m a =>
+  ↑(mon F m) * ↑(PrimeLog.product S a)
+def RegulatorRelations.PrimeLog.combineP : (S : Finset Nat.Primes) →
+  {J : Type} → [Fintype J] → (J → ↥S → ℕ) → (J →₀ ℕ) → ↥S → ℕ :=
+fun S {J} [Fintype J] a d p => ∑ j, a j p * d j
+def RegulatorRelations.PrimeLog.joint : (L : IntermediateField ℚ ℂ) →
+  (S : Finset Nat.Primes) →
+    {ι : Type} →
+      [Fintype ι] →
+        (F : ι → Type) →
+          [inst : (i : ι) → Field (F i)] →
+            [∀ (i : ι), NumberField (F i)] →
+              (∀ (i : ι), Contains L (F i)) → Exponents ι → (↥S → ℕ) → (Option (↥L →+* ℂ) → ℚ) × (↥S → ℚ) :=
+fun L S {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e m a =>
+  (counts L F e m, fun p => ↑(a p))
+def RegulatorRelations.LocalLogs.localEntry : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        (K : Type) →
+          [inst_1 : Field K] → Contains L K → (NumberField.RingOfIntegers K)ˣ → NumberField.InfinitePlace K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] h u w =>
+  ↑w.mult * (j ((algebraMap (NumberField.RingOfIntegers ↥L) ↥L) ↑(sqUnit L K h w u))).log / 2
+def RegulatorRelations.LocalLogs.localReg : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) → (K : Type) → [inst_1 : Field K] → [NumberField K] → Contains L K → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j K [Field K] [NumberField K] h =>
+  if 0 ≤ (matrix K LinearMap.id).det then (LocalLogs.localMatrix L p j K h).det
+  else -(LocalLogs.localMatrix L p j K h).det
+def RegulatorRelations.LocalLogs.localMon : (L : IntermediateField ℚ ℂ) →
+  (p : Nat.Primes) →
+    [inst : Fact (Nat.Prime ↑p)] →
+      (↥L →+* ℂ_[↑p]) →
+        {ι : Type} →
+          [Fintype ι] →
+            (F : ι → Type) →
+              [inst_2 : (i : ι) → Field (F i)] →
+                [∀ (i : ι), NumberField (F i)] →
+                  (∀ (i : ι), Contains L (F i)) → (T : Finset Nat.Primes) → (ι → ℕ) → (↥T → ℕ) → ℂ_[↑p] :=
+fun L p [Fact (Nat.Prime ↑p)] j {ι} [Fintype ι] F [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] e T m d =>
+  (∏ i, LocalLogs.localReg L p j (F i) ⋯ ^ m i) * ∏ q, (↑↑↑q).log ^ d q
+OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms (p : ℕ) [Fact (Nat.Prime p)] (ι : Type)
+  (a : ι → ℂ_[p]) :
+  (∀ (i : ι), a i ≠ 0) →
+    (∀ (i : ι), IsAlgebraic ℚ (a i)) →
+      LinearIndependent ℚ (PadicComplex.log ∘ a) →
+        AlgebraicIndependent (↥(OAI.NumberTheory.Transcendence.PadicLogarithms.cpAlg p)) (PadicComplex.log ∘ a)
+PadicComplex.log_eq_zero {p : ℕ} [hp : Fact (Nat.Prime p)] {x : ℂ_[p]} (hx : x ≠ 0) :
+  x.log = 0 ↔ ∃ m, 0 < m ∧ ∃ z, x ^ m = ↑p ^ z
+RegulatorRelations.Result.logarithms : LogarithmTheorem
+RegulatorRelations.Result.ratios (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m n : Exponents ι) :
+  (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ counts L F e m = counts L F e n
+RegulatorRelations.Result.algebraic_iff_rational {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m n : Exponents ι) : (∃ z, ↑(mon F m) = ↑z * ↑(mon F n)) ↔ ∃ r, mon F m = ↑r * mon F n
+RegulatorRelations.Result.independent {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (m : J → Exponents ι) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F m
+RegulatorRelations.Result.linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (m : J → Exponents ι)
+  (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    Function.Injective fun j => counts L F e (m j)
+RegulatorRelations.Result.rank (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι J : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype J]
+  (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * ↑(mon F (m j))) ↔
+    LinearIndependent ℚ fun j => counts L F e (m j)
+RegulatorRelations.Result.algebraic {ι J : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] [Fintype J] (m : J → Exponents ι) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(mon F (m j))) ↔ distinctRatios F (combine m)
+RegulatorRelations.Result.regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.residues (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (F i))) ↔
+    LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+RegulatorRelations.Result.residue_from_limit (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (v : ι → ℂ)
+  (hv :
+    ∀ (i : ι),
+      Filter.Tendsto (fun s => (↑s - 1) * NumberField.dedekindZeta (F i) ↑s) (nhdsWithin 1 (Set.Ioi 1)) (nhds (v i))) :
+  AlgebraicIndependent (↥(algebraicClosure ℚ ℂ)) v ↔ LinearIndependent ℚ fun i => counts L F e (residueRow F i)
+RegulatorRelations.Result.polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ {J : Type} [inst : Fintype J] (m : J → Exponents ι) (u : J → ↥(algebraicClosure ℚ ℂ))
+        (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * ↑(mon F (m j))) p = 0 ↔
+          ∀ a ∈ p.support,
+            ∑ d ∈ p.support with counts L F e (combine m d) = counts L F e (combine m a),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+RegulatorRelations.Result.real_family (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι] (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Normal ℚ ↥L]
+  (hr : ∀ (i : ι), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (F i))) ↔
+    LinearIndependent ℚ (Permutations.augmentation L F e)
+RegulatorRelations.Result.real_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] [Normal ℚ ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hr : ∀ (i : Bool), ∃ φ, NumberField.ComplexEmbedding.IsReal φ) (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.Units.regulator (B i))) ↔
+    Permutations.character L (B false) ⋯ ≠ Permutations.character L (B true) ⋯
+RegulatorRelations.Result.with_primes (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  [Fintype J] (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    LinearIndependent ℚ fun j => PrimeLog.joint L S F e (m j) (a j)
+RegulatorRelations.Result.prime_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes) {ι J : Type}
+  [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i))
+  (m : J → Exponents ι) (a : J → ↥S → ℕ) (u : J → ↥(algebraicClosure ℚ ℂ)) (hu : ∀ (j : J), u j ≠ 0) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    Function.Injective fun j => PrimeLog.joint L S F e (m j) (a j)
+RegulatorRelations.Result.prime_polynomial (L : IntermediateField ℚ ℂ) [NumberField ↥L] {ι : Type} [Fintype ι]
+  (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) :
+  ∃ r,
+    (∀ (i : ι), 0 < r i) ∧
+      ∀ (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J → Exponents ι) (a : J → ↥T → ℕ)
+        (u : J → ↥(algebraicClosure ℚ ℂ)) (p : MvPolynomial J ↥(algebraicClosure ℚ ℂ)),
+        (MvPolynomial.aeval fun j => ↑(u j) * PrimeLog.total T F (m j) (a j)) p = 0 ↔
+          ∀ b ∈ p.support,
+            ∑ d ∈ p.support with
+                PrimeLog.joint L T F e (combine m d) (PrimeLog.combineP T a d) =
+                  PrimeLog.joint L T F e (combine m b) (PrimeLog.combineP T a b),
+                (↑(MvPolynomial.coeff d p) * ∏ j, ↑(u j) ^ d j) * ↑(normalizer r (combine m d)) =
+              0
+RegulatorRelations.Result.distinguished_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (S : Finset Nat.Primes)
+  {ι : Type} [Fintype ι] (F : ι → Type) [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)]
+  (e : ∀ (i : ι), Contains L (F i)) (m : Bool → Exponents ι) (a : Bool → ↥S → ℕ) (u : Bool → ↥(algebraicClosure ℚ ℂ))
+  (hu : ∀ (j : Bool), u j ≠ 0) (p : ↥S) (hp : ∀ (j : Bool), a j p = 1) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun j => ↑(u j) * PrimeLog.total S F (m j) (a j)) ↔
+    ¬(counts L F e (m false) = counts L F e (m true) ∧ a false = a true)
+RegulatorRelations.Result.residue_pair (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i)) [Normal ℚ ↥L]
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    counts L B d (residueRow B false) ≠ counts L B d (residueRow B true)
+RegulatorRelations.Result.pair_linear (L : IntermediateField ℚ ℂ) [NumberField ↥L] (B : Bool → Type)
+  [(i : Bool) → Field (B i)] [∀ (i : Bool), NumberField (B i)] (d : ∀ (i : Bool), Contains L (B i))
+  (hn : ∀ (i : Bool), 1 < Module.finrank ℚ (B i)) [Normal ℚ ↥L] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))) ↔
+    LinearIndependent ↥(algebraicClosure ℚ ℂ) fun i => ↑(NumberField.dedekindZeta_residue (B i))
+RegulatorRelations.Result.transport (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) (ht : p ∉ T)
+  (P : MvPolynomial (ι ⊕ ↥T) ↥(algebraicClosure ℚ ℂ)) :
+  (MvPolynomial.aeval (Sum.elim (fun i => ↑(NumberField.Units.regulator (F i))) fun q => ↑(PrimeLog.logp ↑q))) P = 0 ↔
+    (MvPolynomial.aeval (Sum.elim (fun i => LocalLogs.localReg L p j (F i) ⋯) fun q => (↑↑↑q).log)) P = 0
+RegulatorRelations.Result.local_regulators (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes) [Fintype ι] [Fintype J]
+  (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    LinearIndependent ℚ fun k => PrimeLog.joint L T F e (0, m k) (a k)
+RegulatorRelations.Result.local_linear_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] {ι J : Type} (F : ι → Type)
+  [(i : ι) → Field (F i)] [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) (T : Finset Nat.Primes)
+  [Fintype ι] (ht : p ∉ T) (m : J → ι → ℕ) (a : J → ↥T → ℕ) :
+  (LinearIndependent ↥(algebraicClosure ℚ ℂ) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) ↔
+    Function.Injective fun k => PrimeLog.joint L T F e (0, m k) (a k)
+RegulatorRelations.Result.nonzero_at_every_prime (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :
+  LocalLogs.localReg L p j K h ≠ 0
+RegulatorRelations.Result.rational_local_test (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) {ι : Type} (F : ι → Type) [(i : ι) → Field (F i)]
+  [∀ (i : ι), NumberField (F i)] (e : ∀ (i : ι), Contains L (F i)) [Fintype ι] :
+  (AlgebraicIndependent ℚ fun i => LocalLogs.localReg L p j (F i) ⋯) ↔
+    LinearIndependent ℚ fun i => counts L F e (plain i)
+RegulatorRelations.Result.real_entry (L : IntermediateField ℚ ℂ) (p : Nat.Primes) [Fact (Nat.Prime ↑p)]
+  (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] (h : Contains L K) (u : (NumberField.RingOfIntegers K)ˣ)
+  (w : NumberField.InfinitePlace K) (hr : w.IsReal) :
+  LocalLogs.localEntry L p j K h u w =
+    (j ((into L K h w.embedding) ((algebraMap (NumberField.RingOfIntegers K) K) ↑u))).log
+RegulatorRelations.Result.exists_embedding (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] : Nonempty (↥L →+* ℂ_[↑p])
+'OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PadicComplex.log_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.specialize_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.positive_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.commonField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sqUnit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.exp_log_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.exp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.lift_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.col_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.raw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.turn_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.interpolate_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.match_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.signedReg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sub_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.sub_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linked_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.transfer_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rationalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.independence_implies_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.ratios_imply_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.monomial_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.powers_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.power_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.root_discr_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.character_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.same_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.split_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.polynomial_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.test_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.value_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.probe_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.left_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.weight_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.cancel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.has_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.has_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.weight_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.equal_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.finite_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rationalRaw_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.traceQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.nat_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.linear_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.rational_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.algebraic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.polynomial_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.common_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.calibrated_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.twice_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.summed_over_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.move_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.hit_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.atPlace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.raw_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.vector_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.quotient_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.quotient_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.counts_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.scaled_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.residue_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.promote_transit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.promote_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.turn_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.derangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.counts_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.logarithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.algebraic_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residue_from_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.character_cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_counts_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.equal_residue_of_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.witness_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Permutations.residue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.exists_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.cost_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.logp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.logp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.cost_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.mult_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.twist_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.linked_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.separated_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.power_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.joint_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.multiplied_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.multiplied_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.PrimeLog.one_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.with_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.prime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.prime_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.distinguished_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.residue_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.exists_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.toLocal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.clear_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.span_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.map_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.padic_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.complex_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.entry_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.entry_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.prod_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.det_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.neg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.reg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.prime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.poly_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.regulator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.poly_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_regulators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.local_linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.nonzero_at_every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.rational_local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.exists_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+RegulatorRelations.LocalLogs.padic_basis_of_independence (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]]
+  (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) {B : Set ℝ} (hb : B ⊆ LocalLogs.clean L p)
+  (hli : LinearIndependent ℚ Subtype.val) :
+  AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun x => (LocalLogs.toLocal L p j) ↑x
+RegulatorRelations.LocalLogs.linked_from_padic (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]]
+  (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) :
+  ∃ S,
+    (∀ x ∈ LocalLogs.clean L p, (↑x, (LocalLogs.toLocal L p j) x) ∈ S) ∧
+      ∀ (x : ℂ) (y : ℂ_[↑p]), (x, y) ∈ S → y = 0 → x = 0
+RegulatorRelations.LocalLogs.local_nonzero_padic (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) [Algebra ↥(algebraicClosure ℚ ℂ) ℂ_[↑p]] (K : Type) [Field K]
+  [NumberField K] (h : Contains L K) (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) :
+  LocalLogs.localReg L p j K h ≠ 0
+RegulatorRelations.Result.nonzero_at_every_prime_padic (L : IntermediateField ℚ ℂ) [NumberField ↥L] (p : Nat.Primes)
+  [Fact (Nat.Prime ↑p)] (j : ↥L →+* ℂ_[↑p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :
+  LocalLogs.localReg L p j K h ≠ 0
+'RegulatorRelations.LocalLogs.padic_basis_of_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.linked_from_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.LocalLogs.local_nonzero_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegulatorRelations.Result.nonzero_at_every_prime_padic' depends on axioms: [propext, Classical.choice, Quot.sound]

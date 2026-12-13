@@ -1,0 +1,87 @@
+{
+  "command": [
+    "bash",
+    "replay.sh",
+    "--cached"
+  ],
+  "started_at_utc": "2026-12-13T18:05:36.009799+00:00",
+  "exit_code": 0,
+  "seconds": 3021.972,
+  "peak_child_rss_kib": 3254980,
+  "source_digest_sha256": "6f6ed35c885444491db30232d91e81d022e49a75fc12342422c93eee633d9ba3",
+  "source_unchanged": true,
+  "local_kernel_replays": [
+    {
+      "module": "Regulators",
+      "seconds": 14,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "FixedCounts",
+      "seconds": 4,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Scaled",
+      "seconds": 3,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Fields",
+      "seconds": 4,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Closed",
+      "seconds": 146,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Prices",
+      "seconds": 14,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "ResiduePairs",
+      "seconds": 3,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Extended",
+      "seconds": 148,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "LocalLogs",
+      "seconds": 54,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "Transport",
+      "seconds": 148,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "RegulatorTarget",
+      "seconds": 158,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "PadicNonvanishing",
+      "seconds": 54,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "PadicOnlyTarget",
+      "seconds": 50,
+      "mode": "ordinary against compiled imports"
+    },
+    {
+      "module": "RegulatorAuditTarget",
+      "seconds": 145,
+      "mode": "ordinary against compiled imports"
+    }
+  ],
+  "full_fresh_import_replay": false,
+  "log": "/workspace/scratch/9cedad61dc0d/audits/regulator/build/full-replay.log"
+}

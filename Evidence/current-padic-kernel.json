@@ -1,0 +1,15 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "leanchecker",
+    "--fresh",
+    "-v",
+    "PadicOnlyTarget"
+  ],
+  "started_at_utc": "2026-12-13T17:34:07.548416+00:00",
+  "exit_code": 0,
+  "seconds": 1741.377,
+  "peak_child_rss_kib": 2824136,
+  "log": "/workspace/scratch/9cedad61dc0d/audits/regulator/build/padic-kernel.log"
+}

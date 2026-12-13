@@ -1,0 +1,11 @@
+{
+  "command": [
+    "lake",
+    "build",
+    "PadicOnlyTarget"
+  ],
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "exit_code": 0,
+  "seconds": 739.839,
+  "log": "/workspace/scratch/9cedad61dc0d/audits/regulator/build/padic-build.log"
+}

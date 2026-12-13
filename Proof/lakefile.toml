@@ -1,0 +1,41 @@
+name = "regulator_relations"
+defaultTargets = ["RegulatorAuditTarget"]
+version = "1.2.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+leanOptions = { autoImplicit = false }
+[[lean_lib]]
+name = "Regulators"
+[[lean_lib]]
+name = "FixedCounts"
+[[lean_lib]]
+name = "Scaled"
+[[lean_lib]]
+name = "Fields"
+[[lean_lib]]
+name = "Closed"
+[[lean_lib]]
+name = "Prices"
+[[lean_lib]]
+name = "ResiduePairs"
+[[lean_lib]]
+name = "Extended"
+[[lean_lib]]
+name = "LocalLogs"
+[[lean_lib]]
+name = "Transport"
+[[lean_lib]]
+name = "RegulatorTarget"
+
+[[lean_lib]]
+name = "PadicNonvanishing"
+[[lean_lib]]
+name = "PadicOnlyTarget"
+[[lean_lib]]
+name = "RegulatorAuditTarget"

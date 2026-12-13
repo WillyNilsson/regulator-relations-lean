@@ -1,0 +1,47 @@
+[
+  {
+    "path": "lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Def.lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "git_blob": "759d741716dd549346840a491de899c923826b7b",
+    "sha256": "8436f0e1d080d39f879cb5b2a1efbfe5057d78bd718354eafb668185c1df6374",
+    "bytes": 1537,
+    "byte_equal": true,
+    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Def.lean"
+  },
+  {
+    "path": "lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Spec/Main.lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "git_blob": "611d3d23bb16ab3b18471696b4bf615064b8d44c",
+    "sha256": "c8424743c365e90a6fa787e9e46ad307af6c21ddb4d26f705a3612902396c3b4",
+    "bytes": 2416,
+    "byte_equal": true,
+    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Spec/Main.lean"
+  },
+  {
+    "path": "lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Consequences/Specialization.lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "git_blob": "10ff1f592f0701a76d5a911cef466c01f6a23097",
+    "sha256": "79cfc072654065b54f188bcf5331fd556c135ed478a8761302337f4077076d9e",
+    "bytes": 4054,
+    "byte_equal": true,
+    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Consequences/Specialization.lean"
+  },
+  {
+    "path": "lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "git_blob": "163afe69fcc412ff10910f1096214b523a6c44ac",
+    "sha256": "8a40d0b5f6056d786361b6d3566371a43a0272b76e5296a07175020fd37ade65",
+    "bytes": 7997,
+    "byte_equal": true,
+    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Basic.lean"
+  },
+  {
+    "path": "lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Exp.lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "git_blob": "901d18dae421155f58e0006a82dc89e2fa277be6",
+    "sha256": "9c0dc862a899ea781893bf3f12ec892061ed332ef7b788e7bba1629143471a8e",
+    "bytes": 12005,
+    "byte_equal": true,
+    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/Log/Exp.lean"
+  }
+]

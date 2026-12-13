@@ -1,0 +1,33 @@
+{
+  "new_axiom_reports": {
+    "RegulatorRelations.LocalLogs.padic_basis_of_independence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RegulatorRelations.LocalLogs.linked_from_padic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RegulatorRelations.LocalLogs.local_nonzero_padic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RegulatorRelations.Result.nonzero_at_every_prime_padic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "local_upstream_closure_count": 300,
+  "mathlib_direct_roots": 224,
+  "excluded_complex_entry_module": "OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods",
+  "source_sha256": {
+    "PadicNonvanishing.lean": "5d9a962390c6eabbe4d47674d78f611652b20964b9d92e4251803dbcd67033c8",
+    "PadicOnlyTarget.lean": "85f09ac636a6dab868e982ee5a1742f1afa09ea7b15140a927a2f22ccf9ed009"
+  },
+  "fresh_kernel_status": "passed",
+  "fresh_kernel_receipt": "padic-kernel.json"
+}

@@ -1,0 +1,21 @@
+{
+  "upstream_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "checked": "2026-12-13",
+  "scope": "This receipt covers two directly invoked theorem entry files independently fetched. Five additional defining/API files are recorded in upstream_padic_semantics_provenance.json; the remaining 852 files matched the supplied hash manifest.",
+  "files": [
+    {
+      "path": "OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean",
+      "git_blob_sha": "8858fff3236e97953124bef574489c8695605546",
+      "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean",
+      "sha256": "f3692a85314cf92763e28f1b2aa5fec72e5fe94395f6c7e89447bb0be5f3e48f",
+      "byte_match": true
+    },
+    {
+      "path": "OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean",
+      "git_blob_sha": "ed487b87ea4704b8c07ac5477d4562f19ab62ded",
+      "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean",
+      "sha256": "ebe1da4b142af3ee6bec70e576a9cbe535373ac8db8c8c666fd113b76d43fbfd",
+      "byte_match": true
+    }
+  ]
+}
