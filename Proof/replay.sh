@@ -34,23 +34,23 @@ fi
 phase_started=$SECONDS
 lake build
 echo "Source build passed: $((SECONDS-phase_started)) seconds"
-lake env lean RegulatorAuditTarget.lean | tee "$f"
+lake env lean RegulatorIdealTarget.lean | tee "$f"
 python3 -B check.py "$f"
 if [[ -n "${REGULATOR_TARGET_REPORT:-}" ]]; then
   cp -- "$f" "$REGULATOR_TARGET_REPORT"
 fi
 if [[ "$fresh" == all ]]; then
-  lake env leanchecker --fresh -v RegulatorAuditTarget
-  echo "Complete fresh-import kernel replay passed: RegulatorAuditTarget"
+  lake env leanchecker --fresh -v RegulatorIdealTarget
+  echo "Complete fresh-import kernel replay passed: RegulatorIdealTarget"
 else
-  modules=(Regulators FixedCounts Scaled Fields Closed Prices ResiduePairs Extended LocalLogs Transport RegulatorTarget PadicNonvanishing PadicOnlyTarget RegulatorAuditTarget)
+  modules=(Regulators FixedCounts Scaled Fields Closed Prices ResiduePairs Extended LocalLogs Transport RegulatorTarget PadicNonvanishing PadicOnlyTarget RegulatorAuditTarget WeightedRelationIdeal RegulatorRelationIdeal NormalizedRelationIdeal ClosedRelationIdeal RegulatorIdealTarget)
   for module in "${modules[@]}"; do
     phase_started=$SECONDS
     echo "Kernel command: lake env leanchecker -v $module"
     lake env leanchecker -v "$module"
     echo "Local kernel replay passed: $module $((SECONDS-phase_started)) seconds"
   done
-  echo "All 14 local modules passed ordinary kernel replay against their compiled imports."
+  echo "All 19 local modules passed ordinary kernel replay against their compiled imports."
   if [[ "$fresh" == padic ]]; then
     lake env leanchecker --fresh -v PadicOnlyTarget
     echo "Reduced fresh-import kernel replay passed: PadicOnlyTarget"

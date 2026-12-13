@@ -1,0 +1,1719 @@
+{
+  "WeightedRelationIdeal": {
+    "synthetic": false,
+    "schemaVersion": "2025-09-10",
+    "outputs": {
+      "o": [
+        "1216507c47683ddd.olean"
+      ],
+      "m": false,
+      "i": "8fcff438ff6f99eb.ilean",
+      "c": "d53f91b7e53949ad.c"
+    },
+    "log": [
+      {
+        "message": ".> LEAN_PATH=/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean /workspace/scratch/9cedad61dc0d/runtime/elan434/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/WeightedRelationIdeal.lean -o /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/WeightedRelationIdeal.olean -i /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/WeightedRelationIdeal.ilean -c /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/WeightedRelationIdeal.c --setup /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/WeightedRelationIdeal.setup.json --json",
+        "level": "trace"
+      }
+    ],
+    "inputs": [
+      [
+        "deps",
+        [
+          [
+            "regulator_relations/WeightedRelationIdeal:extraDep",
+            [
+              [
+                "@regulator_relations:extraDep",
+                "00000000000006bb"
+              ]
+            ]
+          ],
+          [
+            "imports",
+            [
+              [
+                "Mathlib.Algebra.MvPolynomial.Eval transitive imports (legacy)",
+                "086cb169ba53dec1"
+              ],
+              [
+                "Mathlib.Algebra.MvPolynomial.Eval:importAllArts",
+                "becdf8552ad92964"
+              ],
+              [
+                "Mathlib.RingTheory.Ideal.Quotient.Operations transitive imports (legacy)",
+                "ff6437adedcc04c6"
+              ],
+              [
+                "Mathlib.RingTheory.Ideal.Quotient.Operations:importAllArts",
+                "e9658c918d2ae2b9"
+              ],
+              [
+                "Mathlib.Algebra.BigOperators.Group.Finset.Basic transitive imports (legacy)",
+                "1593a11982770d61"
+              ],
+              [
+                "Mathlib.Algebra.BigOperators.Group.Finset.Basic:importAllArts",
+                "93ce8ce77b04c2e1"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "libs",
+        [
+          [
+            "import dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "package external libraries",
+            "00000000000006bb"
+          ],
+          [
+            "module dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "module plugins",
+            "00000000000006bb"
+          ]
+        ]
+      ],
+      [
+        "Lean 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52",
+        "e9f3658beb070375"
+      ],
+      [
+        "/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/WeightedRelationIdeal.lean",
+        "eadd1097124e505a"
+      ],
+      [
+        "options",
+        "00000000000006bb"
+      ],
+      [
+        "isModule: false",
+        "feefd2a0d3a1847e"
+      ],
+      [
+        "Module.name: WeightedRelationIdeal",
+        "1dd7364b13e9c64c"
+      ],
+      [
+        "Package.id?: (some regulator_relations)",
+        "7857456fc82db0d7"
+      ],
+      [
+        "Module.leanArgs: #[]",
+        "00000000000006bb"
+      ]
+    ],
+    "depHash": "26cccdb052749e82"
+  },
+  "RegulatorRelationIdeal": {
+    "synthetic": false,
+    "schemaVersion": "2025-09-10",
+    "outputs": {
+      "o": [
+        "00f45d46547ede5a.olean"
+      ],
+      "m": false,
+      "i": "0874e4f358947944.ilean",
+      "c": "68a2affc3d54def9.c"
+    },
+    "log": [
+      {
+        "message": ".> LEAN_PATH=/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean /workspace/scratch/9cedad61dc0d/runtime/elan434/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/RegulatorRelationIdeal.lean -o /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/RegulatorRelationIdeal.olean -i /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/RegulatorRelationIdeal.ilean -c /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/RegulatorRelationIdeal.c --setup /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/RegulatorRelationIdeal.setup.json --json",
+        "level": "trace"
+      }
+    ],
+    "inputs": [
+      [
+        "deps",
+        [
+          [
+            "regulator_relations/RegulatorRelationIdeal:extraDep",
+            [
+              [
+                "@regulator_relations:extraDep",
+                "00000000000006bb"
+              ]
+            ]
+          ],
+          [
+            "imports",
+            [
+              [
+                "Prices transitive imports (legacy)",
+                "359b246e140f12c9"
+              ],
+              [
+                "Prices:importAllArts",
+                "f8f7482f065a8a91"
+              ],
+              [
+                "WeightedRelationIdeal transitive imports (legacy)",
+                "5dbcf0a21b237926"
+              ],
+              [
+                "WeightedRelationIdeal:importAllArts",
+                "2d8a5bfdf12fa3d1"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "libs",
+        [
+          [
+            "import dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "package external libraries",
+            "00000000000006bb"
+          ],
+          [
+            "module dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "module plugins",
+            "00000000000006bb"
+          ]
+        ]
+      ],
+      [
+        "Lean 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52",
+        "e9f3658beb070375"
+      ],
+      [
+        "/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/RegulatorRelationIdeal.lean",
+        "59d75b06451a57d6"
+      ],
+      [
+        "options",
+        "00000000000006bb"
+      ],
+      [
+        "isModule: false",
+        "feefd2a0d3a1847e"
+      ],
+      [
+        "Module.name: RegulatorRelationIdeal",
+        "f744f584b14aa49a"
+      ],
+      [
+        "Package.id?: (some regulator_relations)",
+        "7857456fc82db0d7"
+      ],
+      [
+        "Module.leanArgs: #[]",
+        "00000000000006bb"
+      ]
+    ],
+    "depHash": "50188a786a95f580"
+  },
+  "NormalizedRelationIdeal": {
+    "synthetic": false,
+    "schemaVersion": "2025-09-10",
+    "outputs": {
+      "o": [
+        "098fa3dd6e8ca98b.olean"
+      ],
+      "m": false,
+      "i": "6b505b5103b9156f.ilean",
+      "c": "e29f78568cdb4848.c"
+    },
+    "log": [
+      {
+        "message": ".> LEAN_PATH=/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean /workspace/scratch/9cedad61dc0d/runtime/elan434/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/NormalizedRelationIdeal.lean -o /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/NormalizedRelationIdeal.olean -i /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/NormalizedRelationIdeal.ilean -c /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/NormalizedRelationIdeal.c --setup /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/NormalizedRelationIdeal.setup.json --json",
+        "level": "trace"
+      }
+    ],
+    "inputs": [
+      [
+        "deps",
+        [
+          [
+            "regulator_relations/NormalizedRelationIdeal:extraDep",
+            [
+              [
+                "@regulator_relations:extraDep",
+                "00000000000006bb"
+              ]
+            ]
+          ],
+          [
+            "imports",
+            [
+              [
+                "RegulatorRelationIdeal transitive imports (legacy)",
+                "ec1b4191a9209456"
+              ],
+              [
+                "RegulatorRelationIdeal:importAllArts",
+                "4eeb28eb6b07d0bb"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "libs",
+        [
+          [
+            "import dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "package external libraries",
+            "00000000000006bb"
+          ],
+          [
+            "module dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "module plugins",
+            "00000000000006bb"
+          ]
+        ]
+      ],
+      [
+        "Lean 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52",
+        "e9f3658beb070375"
+      ],
+      [
+        "/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/NormalizedRelationIdeal.lean",
+        "cdf0a76c9bedae33"
+      ],
+      [
+        "options",
+        "00000000000006bb"
+      ],
+      [
+        "isModule: false",
+        "feefd2a0d3a1847e"
+      ],
+      [
+        "Module.name: NormalizedRelationIdeal",
+        "c5a1d4526a2c9adc"
+      ],
+      [
+        "Package.id?: (some regulator_relations)",
+        "7857456fc82db0d7"
+      ],
+      [
+        "Module.leanArgs: #[]",
+        "00000000000006bb"
+      ]
+    ],
+    "depHash": "02010644ff1f226e"
+  },
+  "ClosedRelationIdeal": {
+    "synthetic": false,
+    "schemaVersion": "2025-09-10",
+    "outputs": {
+      "o": [
+        "24e3d005ada2f952.olean"
+      ],
+      "m": false,
+      "i": "c3e0f89fbf74130a.ilean",
+      "c": "6f4a427756f0fd9b.c"
+    },
+    "log": [
+      {
+        "message": ".> LEAN_PATH=/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean /workspace/scratch/9cedad61dc0d/runtime/elan434/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/ClosedRelationIdeal.lean -o /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/ClosedRelationIdeal.olean -i /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/ClosedRelationIdeal.ilean -c /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/ClosedRelationIdeal.c --setup /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/ClosedRelationIdeal.setup.json --json",
+        "level": "trace"
+      }
+    ],
+    "inputs": [
+      [
+        "deps",
+        [
+          [
+            "regulator_relations/ClosedRelationIdeal:extraDep",
+            [
+              [
+                "@regulator_relations:extraDep",
+                "00000000000006bb"
+              ]
+            ]
+          ],
+          [
+            "imports",
+            [
+              [
+                "Closed transitive imports (legacy)",
+                "94ab2d9cc47cde2e"
+              ],
+              [
+                "Closed:importAllArts",
+                "9910328772cdbbc9"
+              ],
+              [
+                "NormalizedRelationIdeal transitive imports (legacy)",
+                "4f0d5448b8dbdf0d"
+              ],
+              [
+                "NormalizedRelationIdeal:importAllArts",
+                "687e998048ebb82f"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "libs",
+        [
+          [
+            "import dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "package external libraries",
+            "00000000000006bb"
+          ],
+          [
+            "module dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "module plugins",
+            "00000000000006bb"
+          ]
+        ]
+      ],
+      [
+        "Lean 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52",
+        "e9f3658beb070375"
+      ],
+      [
+        "/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/ClosedRelationIdeal.lean",
+        "2a2a9ed71c17447a"
+      ],
+      [
+        "options",
+        "00000000000006bb"
+      ],
+      [
+        "isModule: false",
+        "feefd2a0d3a1847e"
+      ],
+      [
+        "Module.name: ClosedRelationIdeal",
+        "4645061ed80de506"
+      ],
+      [
+        "Package.id?: (some regulator_relations)",
+        "7857456fc82db0d7"
+      ],
+      [
+        "Module.leanArgs: #[]",
+        "00000000000006bb"
+      ]
+    ],
+    "depHash": "e4457dd3e72295c7"
+  },
+  "RegulatorIdealTarget": {
+    "synthetic": false,
+    "schemaVersion": "2025-09-10",
+    "outputs": {
+      "o": [
+        "588c7d5050906cba.olean"
+      ],
+      "m": false,
+      "i": "1f2ce6a1414f5ba4.ilean",
+      "c": "3029a44fa4d4f760.c"
+    },
+    "log": [
+      {
+        "message": ".> LEAN_PATH=/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/units/submission/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean /workspace/scratch/9cedad61dc0d/runtime/elan434/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/RegulatorIdealTarget.lean -o /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/RegulatorIdealTarget.olean -i /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/lib/lean/RegulatorIdealTarget.ilean -c /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/RegulatorIdealTarget.c --setup /workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/.lake/build/ir/RegulatorIdealTarget.setup.json --json",
+        "level": "trace"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:10:0: def RegulatorRelations.LogarithmTheorem : Prop :=\n\u2200 (\u03b9 : Type) (\u2113 : \u03b9 \u2192 \u2102),\n  (\u2200 (i : \u03b9), Complex.exp (\u2113 i) \u2208 algebraicClosure \u211a \u2102) \u2192\n    LinearIndependent \u211a \u2113 \u2192 AlgebraicIndependent (\u21a5(algebraicClosure \u211a \u2102)) \u2113",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:11:0: def RegulatorRelations.Contains : IntermediateField \u211a \u2102 \u2192 (K : Type) \u2192 [Field K] \u2192 Prop :=\nfun L K [Field K] => \u2200 (\u03c6 : K \u2192+* \u2102) (x : K), \u03c6 x \u2208 L",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:12:0: def RegulatorRelations.mon : {\u03b9 : Type} \u2192\n  [Fintype \u03b9] \u2192 (F : \u03b9 \u2192 Type) \u2192 [inst : (i : \u03b9) \u2192 Field (F i)] \u2192 [\u2200 (i : \u03b9), NumberField (F i)] \u2192 Exponents \u03b9 \u2192 \u211d :=\nfun {\u03b9} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] m =>\n  Real.pi ^ m.1 * \u220f i, NumberField.Units.regulator (F i) ^ m.2 i",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:13:0: def RegulatorRelations.distinctRatios : {\u03b9 J : Type} \u2192\n  [Fintype \u03b9] \u2192\n    (F : \u03b9 \u2192 Type) \u2192 [inst : (i : \u03b9) \u2192 Field (F i)] \u2192 [\u2200 (i : \u03b9), NumberField (F i)] \u2192 (J \u2192 Exponents \u03b9) \u2192 Prop :=\nfun {\u03b9 J} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] m =>\n  \u2200 (j k : J) (q : \u211a), mon F (m j) = \u2191q * mon F (m k) \u2192 j = k",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:14:0: def RegulatorRelations.fixedCount : (L : IntermediateField \u211a \u2102) \u2192\n  (K : Type) \u2192 [inst : Field K] \u2192 [NumberField K] \u2192 Contains L K \u2192 (\u21a5L \u2192+* \u2102) \u2192 \u2115 :=\nfun L K [Field K] [NumberField K] h \u03c3 => {\u03c6 | moveEmb L K h \u03c3 \u03c6 = \u03c6}.card",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:15:0: def RegulatorRelations.counts : (L : IntermediateField \u211a \u2102) \u2192\n  {\u03b9 : Type} \u2192\n    [Fintype \u03b9] \u2192\n      (F : \u03b9 \u2192 Type) \u2192\n        [inst : (i : \u03b9) \u2192 Field (F i)] \u2192\n          [\u2200 (i : \u03b9), NumberField (F i)] \u2192 (\u2200 (i : \u03b9), Contains L (F i)) \u2192 Exponents \u03b9 \u2192 Option (\u21a5L \u2192+* \u2102) \u2192 \u211a :=\nfun L {\u03b9} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] e m x =>\n  match x with\n  | none => \u2191m.1\n  | some \u03c4 => \u2211 i, \u2191(m.2 i) * ((\u2191(fixedCount L (F i) \u22ef \u03c4) + \u2191(fixedCount L (F i) \u22ef (bar (\u21a5L) \u03c4))) / 2 - 1)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:16:0: def RegulatorRelations.combine : {\u03b9 J : Type} \u2192 [Fintype J] \u2192 (J \u2192 Exponents \u03b9) \u2192 (J \u2192\u2080 \u2115) \u2192 Exponents \u03b9 :=\nfun {\u03b9 J} [Fintype J] m d => (\u2211 j, (m j).1 * d j, fun i => \u2211 j, (m j).2 i * d j)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:17:0: def RegulatorRelations.normalizer : {\u03b9 : Type} \u2192 [Fintype \u03b9] \u2192 (\u03b9 \u2192 \u211a) \u2192 Exponents \u03b9 \u2192 \u211a :=\nfun {\u03b9} [Fintype \u03b9] r m => \u220f i, r i ^ m.2 i",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:18:0: def RegulatorRelations.residueRow : {\u03b9 : Type} \u2192\n  (F : \u03b9 \u2192 Type) \u2192 [inst : (i : \u03b9) \u2192 Field (F i)] \u2192 [\u2200 (i : \u03b9), NumberField (F i)] \u2192 \u03b9 \u2192 Exponents \u03b9 :=\nfun {\u03b9} F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] i =>\n  (NumberField.InfinitePlace.nrComplexPlaces (F i), Pi.single i 1)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:19:0: def RegulatorRelations.Permutations.character : (L : IntermediateField \u211a \u2102) \u2192\n  (K : Type) \u2192 [inst : Field K] \u2192 [NumberField K] \u2192 Contains L K \u2192 Gal(\u21a5L/\u211a) \u2192 \u211a :=\nfun L K [Field K] [NumberField K] h g => \u2191(fixedCount L K h (Permutations.promote L g))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:20:0: def RegulatorRelations.Permutations.augmentation : (L : IntermediateField \u211a \u2102) \u2192\n  {\u03b9 : Type} \u2192\n    (F : \u03b9 \u2192 Type) \u2192\n      [inst : (i : \u03b9) \u2192 Field (F i)] \u2192\n        [\u2200 (i : \u03b9), NumberField (F i)] \u2192 (\u2200 (i : \u03b9), Contains L (F i)) \u2192 \u03b9 \u2192 Gal(\u21a5L/\u211a) \u2192 \u211a :=\nfun L {\u03b9} F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] e i g => Permutations.character L (F i) \u22ef g - 1",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:21:0: OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms.{u} (\u03b9 : Type u) (\u2113 : \u03b9 \u2192 \u2102) :\n  (\u2200 (i : \u03b9), Complex.exp (\u2113 i) \u2208 algebraicClosure \u211a \u2102) \u2192\n    LinearIndependent \u211a \u2113 \u2192 AlgebraicIndependent (\u21a5(algebraicClosure \u211a \u2102)) \u2113",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:22:0: NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT.{u_1} (K : Type u_1) [Field K] [NumberField K] :\n  Filter.Tendsto (fun s => (\u2191s - 1) * NumberField.dedekindZeta K \u2191s) (nhdsWithin 1 (Set.Ioi 1))\n    (nhds \u2191(NumberField.dedekindZeta_residue K))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:23:0: RegulatorRelations.commonField {\u03b9 : Type} [Finite \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] : \u2203 E, Nonempty (NumberField \u21a5E) \u2227 \u2200 (i : \u03b9), Contains E (F i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:24:0: RegulatorRelations.common_normalization (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9]\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (h : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r, compatible L F h r",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:25:0: RegulatorRelations.quotient_rational (L : IntermediateField \u211a \u2102) {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) [NumberField \u21a5L]\n  {m n : Exponents \u03b9} (he : counts L F e m = counts L F e n) : \u2203 r, mon F m = \u2191r * mon F n",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:26:0: RegulatorRelations.residue_scale (K : Type) [Field K] [NumberField K] :\n  \u2203 a,\n    a \u2260 0 \u2227\n      \u2191(NumberField.dedekindZeta_residue K) =\n        \u2191a * (\u2191Real.pi ^ NumberField.InfinitePlace.nrComplexPlaces K * \u2191(NumberField.Units.regulator K))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:27:0: RegulatorRelations.trace_count (L : IntermediateField \u211a \u2102) (K : Type) [Field K] [NumberField K] (h : Contains L K)\n  (\u03c3 : \u21a5L \u2192+* \u2102) : traceQ L K h \u03c3 = (\u2191(fixedCount L K h \u03c3) + \u2191(fixedCount L K h (bar (\u21a5L) \u03c3))) / 2 - 1",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:29:0: def RegulatorRelations.PrimeLog.logp : Nat.Primes \u2192 \u211d :=\nfun p => Real.log \u2191\u2191p",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:30:0: def RegulatorRelations.PrimeLog.product : (S : Finset Nat.Primes) \u2192 (\u21a5S \u2192 \u2115) \u2192 \u211d :=\nfun S a => \u220f p, PrimeLog.logp \u2191p ^ a p",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:31:0: def RegulatorRelations.PrimeLog.total : (S : Finset Nat.Primes) \u2192\n  {\u03b9 : Type} \u2192\n    [Fintype \u03b9] \u2192\n      (F : \u03b9 \u2192 Type) \u2192 [inst : (i : \u03b9) \u2192 Field (F i)] \u2192 [\u2200 (i : \u03b9), NumberField (F i)] \u2192 Exponents \u03b9 \u2192 (\u21a5S \u2192 \u2115) \u2192 \u2102 :=\nfun S {\u03b9} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] m a =>\n  \u2191(mon F m) * \u2191(PrimeLog.product S a)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:32:0: def RegulatorRelations.PrimeLog.combineP : (S : Finset Nat.Primes) \u2192\n  {J : Type} \u2192 [Fintype J] \u2192 (J \u2192 \u21a5S \u2192 \u2115) \u2192 (J \u2192\u2080 \u2115) \u2192 \u21a5S \u2192 \u2115 :=\nfun S {J} [Fintype J] a d p => \u2211 j, a j p * d j",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:33:0: def RegulatorRelations.PrimeLog.joint : (L : IntermediateField \u211a \u2102) \u2192\n  (S : Finset Nat.Primes) \u2192\n    {\u03b9 : Type} \u2192\n      [Fintype \u03b9] \u2192\n        (F : \u03b9 \u2192 Type) \u2192\n          [inst : (i : \u03b9) \u2192 Field (F i)] \u2192\n            [\u2200 (i : \u03b9), NumberField (F i)] \u2192\n              (\u2200 (i : \u03b9), Contains L (F i)) \u2192 Exponents \u03b9 \u2192 (\u21a5S \u2192 \u2115) \u2192 (Option (\u21a5L \u2192+* \u2102) \u2192 \u211a) \u00d7 (\u21a5S \u2192 \u211a) :=\nfun L S {\u03b9} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] e m a =>\n  (counts L F e m, fun p => \u2191(a p))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:34:0: def RegulatorRelations.LocalLogs.localEntry : (L : IntermediateField \u211a \u2102) \u2192\n  (p : Nat.Primes) \u2192\n    [inst : Fact (Nat.Prime \u2191p)] \u2192\n      (\u21a5L \u2192+* \u2102_[\u2191p]) \u2192\n        (K : Type) \u2192\n          [inst_1 : Field K] \u2192 Contains L K \u2192 (NumberField.RingOfIntegers K)\u02e3 \u2192 NumberField.InfinitePlace K \u2192 \u2102_[\u2191p] :=\nfun L p [Fact (Nat.Prime \u2191p)] j K [Field K] h u w =>\n  \u2191w.mult * (j ((algebraMap (NumberField.RingOfIntegers \u21a5L) \u21a5L) \u2191(sqUnit L K h w u))).log / 2",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:35:0: def RegulatorRelations.LocalLogs.localReg : (L : IntermediateField \u211a \u2102) \u2192\n  (p : Nat.Primes) \u2192\n    [inst : Fact (Nat.Prime \u2191p)] \u2192\n      (\u21a5L \u2192+* \u2102_[\u2191p]) \u2192 (K : Type) \u2192 [inst_1 : Field K] \u2192 [NumberField K] \u2192 Contains L K \u2192 \u2102_[\u2191p] :=\nfun L p [Fact (Nat.Prime \u2191p)] j K [Field K] [NumberField K] h =>\n  if 0 \u2264 (matrix K LinearMap.id).det then (LocalLogs.localMatrix L p j K h).det\n  else -(LocalLogs.localMatrix L p j K h).det",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:36:0: def RegulatorRelations.LocalLogs.localMon : (L : IntermediateField \u211a \u2102) \u2192\n  (p : Nat.Primes) \u2192\n    [inst : Fact (Nat.Prime \u2191p)] \u2192\n      (\u21a5L \u2192+* \u2102_[\u2191p]) \u2192\n        {\u03b9 : Type} \u2192\n          [Fintype \u03b9] \u2192\n            (F : \u03b9 \u2192 Type) \u2192\n              [inst_2 : (i : \u03b9) \u2192 Field (F i)] \u2192\n                [\u2200 (i : \u03b9), NumberField (F i)] \u2192\n                  (\u2200 (i : \u03b9), Contains L (F i)) \u2192 (T : Finset Nat.Primes) \u2192 (\u03b9 \u2192 \u2115) \u2192 (\u21a5T \u2192 \u2115) \u2192 \u2102_[\u2191p] :=\nfun L p [Fact (Nat.Prime \u2191p)] j {\u03b9} [Fintype \u03b9] F [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] e T m d =>\n  (\u220f i, LocalLogs.localReg L p j (F i) \u22ef ^ m i) * \u220f q, (\u2191\u2191\u2191q).log ^ d q",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:37:0: OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms (p : \u2115) [Fact (Nat.Prime p)] (\u03b9 : Type)\n  (a : \u03b9 \u2192 \u2102_[p]) :\n  (\u2200 (i : \u03b9), a i \u2260 0) \u2192\n    (\u2200 (i : \u03b9), IsAlgebraic \u211a (a i)) \u2192\n      LinearIndependent \u211a (PadicComplex.log \u2218 a) \u2192\n        AlgebraicIndependent (\u21a5(OAI.NumberTheory.Transcendence.PadicLogarithms.cpAlg p)) (PadicComplex.log \u2218 a)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:38:0: PadicComplex.log_eq_zero {p : \u2115} [hp : Fact (Nat.Prime p)] {x : \u2102_[p]} (hx : x \u2260 0) :\n  x.log = 0 \u2194 \u2203 m, 0 < m \u2227 \u2203 z, x ^ m = \u2191p ^ z",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:39:0: RegulatorRelations.Result.logarithms : LogarithmTheorem",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:40:0: RegulatorRelations.Result.ratios (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (m n : Exponents \u03b9) :\n  (\u2203 z, \u2191(mon F m) = \u2191z * \u2191(mon F n)) \u2194 counts L F e m = counts L F e n",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:41:0: RegulatorRelations.Result.algebraic_iff_rational {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] (m n : Exponents \u03b9) : (\u2203 z, \u2191(mon F m) = \u2191z * \u2191(mon F n)) \u2194 \u2203 r, mon F m = \u2191r * mon F n",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:42:0: RegulatorRelations.Result.independent {\u03b9 J : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] (m : J \u2192 Exponents \u03b9) :\n  (LinearIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(mon F (m j))) \u2194 distinctRatios F m",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:43:0: RegulatorRelations.Result.linear (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 J : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (m : J \u2192 Exponents \u03b9)\n  (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) :\n  (LinearIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(u j) * \u2191(mon F (m j))) \u2194\n    Function.Injective fun j => counts L F e (m j)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:44:0: RegulatorRelations.Result.rank (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 J : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) [Fintype J]\n  (m : J \u2192 Exponents \u03b9) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(u j) * \u2191(mon F (m j))) \u2194\n    LinearIndependent \u211a fun j => counts L F e (m j)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:45:0: RegulatorRelations.Result.algebraic {\u03b9 J : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] [Fintype J] (m : J \u2192 Exponents \u03b9) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(mon F (m j))) \u2194 distinctRatios F (combine m)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:46:0: RegulatorRelations.Result.regulators (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.Units.regulator (F i))) \u2194\n    LinearIndependent \u211a fun i => counts L F e (plain i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:47:0: RegulatorRelations.Result.residues (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.dedekindZeta_residue (F i))) \u2194\n    LinearIndependent \u211a fun i => counts L F e (residueRow F i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:48:0: RegulatorRelations.Result.residue_from_limit (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9]\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (v : \u03b9 \u2192 \u2102)\n  (hv :\n    \u2200 (i : \u03b9),\n      Filter.Tendsto (fun s => (\u2191s - 1) * NumberField.dedekindZeta (F i) \u2191s) (nhdsWithin 1 (Set.Ioi 1)) (nhds (v i))) :\n  AlgebraicIndependent (\u21a5(algebraicClosure \u211a \u2102)) v \u2194 LinearIndependent \u211a fun i => counts L F e (residueRow F i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:49:0: RegulatorRelations.Result.polynomial (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r,\n    (\u2200 (i : \u03b9), 0 < r i) \u2227\n      \u2200 {J : Type} [inst : Fintype J] (m : J \u2192 Exponents \u03b9) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102))\n        (p : MvPolynomial J \u21a5(algebraicClosure \u211a \u2102)),\n        (MvPolynomial.aeval fun j => \u2191(u j) * \u2191(mon F (m j))) p = 0 \u2194\n          \u2200 a \u2208 p.support,\n            \u2211 d \u2208 p.support with counts L F e (combine m d) = counts L F e (combine m a),\n                (\u2191(MvPolynomial.coeff d p) * \u220f j, \u2191(u j) ^ d j) * \u2191(normalizer r (combine m d)) =\n              0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:50:0: RegulatorRelations.Result.real_family (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) [Normal \u211a \u21a5L]\n  (hr : \u2200 (i : \u03b9), \u2203 \u03c6, NumberField.ComplexEmbedding.IsReal \u03c6) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.Units.regulator (F i))) \u2194\n    LinearIndependent \u211a (Permutations.augmentation L F e)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:51:0: RegulatorRelations.Result.real_pair (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] [Normal \u211a \u21a5L] (B : Bool \u2192 Type)\n  [(i : Bool) \u2192 Field (B i)] [\u2200 (i : Bool), NumberField (B i)] (d : \u2200 (i : Bool), Contains L (B i))\n  (hr : \u2200 (i : Bool), \u2203 \u03c6, NumberField.ComplexEmbedding.IsReal \u03c6) (hn : \u2200 (i : Bool), 1 < Module.finrank \u211a (B i)) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.Units.regulator (B i))) \u2194\n    Permutations.character L (B false) \u22ef \u2260 Permutations.character L (B true) \u22ef",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:52:0: RegulatorRelations.Result.with_primes (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (S : Finset Nat.Primes) {\u03b9 J : Type}\n  [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i))\n  [Fintype J] (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5S \u2192 \u2115) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(u j) * PrimeLog.total S F (m j) (a j)) \u2194\n    LinearIndependent \u211a fun j => PrimeLog.joint L S F e (m j) (a j)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:53:0: RegulatorRelations.Result.prime_linear (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (S : Finset Nat.Primes) {\u03b9 J : Type}\n  [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i))\n  (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5S \u2192 \u2115) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) :\n  (LinearIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(u j) * PrimeLog.total S F (m j) (a j)) \u2194\n    Function.Injective fun j => PrimeLog.joint L S F e (m j) (a j)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:54:0: RegulatorRelations.Result.prime_polynomial (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9]\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r,\n    (\u2200 (i : \u03b9), 0 < r i) \u2227\n      \u2200 (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5T \u2192 \u2115)\n        (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (p : MvPolynomial J \u21a5(algebraicClosure \u211a \u2102)),\n        (MvPolynomial.aeval fun j => \u2191(u j) * PrimeLog.total T F (m j) (a j)) p = 0 \u2194\n          \u2200 b \u2208 p.support,\n            \u2211 d \u2208 p.support with\n                PrimeLog.joint L T F e (combine m d) (PrimeLog.combineP T a d) =\n                  PrimeLog.joint L T F e (combine m b) (PrimeLog.combineP T a b),\n                (\u2191(MvPolynomial.coeff d p) * \u220f j, \u2191(u j) ^ d j) * \u2191(normalizer r (combine m d)) =\n              0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:55:0: RegulatorRelations.Result.distinguished_prime (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (S : Finset Nat.Primes)\n  {\u03b9 : Type} [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)]\n  (e : \u2200 (i : \u03b9), Contains L (F i)) (m : Bool \u2192 Exponents \u03b9) (a : Bool \u2192 \u21a5S \u2192 \u2115) (u : Bool \u2192 \u21a5(algebraicClosure \u211a \u2102))\n  (hu : \u2200 (j : Bool), u j \u2260 0) (p : \u21a5S) (hp : \u2200 (j : Bool), a j p = 1) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun j => \u2191(u j) * PrimeLog.total S F (m j) (a j)) \u2194\n    \u00ac(counts L F e (m false) = counts L F e (m true) \u2227 a false = a true)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:56:0: RegulatorRelations.Result.residue_pair (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (B : Bool \u2192 Type)\n  [(i : Bool) \u2192 Field (B i)] [\u2200 (i : Bool), NumberField (B i)] (d : \u2200 (i : Bool), Contains L (B i)) [Normal \u211a \u21a5L]\n  (hn : \u2200 (i : Bool), 1 < Module.finrank \u211a (B i)) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.dedekindZeta_residue (B i))) \u2194\n    counts L B d (residueRow B false) \u2260 counts L B d (residueRow B true)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:57:0: RegulatorRelations.Result.pair_linear (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (B : Bool \u2192 Type)\n  [(i : Bool) \u2192 Field (B i)] [\u2200 (i : Bool), NumberField (B i)] (d : \u2200 (i : Bool), Contains L (B i))\n  (hn : \u2200 (i : Bool), 1 < Module.finrank \u211a (B i)) [Normal \u211a \u21a5L] :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.dedekindZeta_residue (B i))) \u2194\n    LinearIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => \u2191(NumberField.dedekindZeta_residue (B i))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:58:0: RegulatorRelations.Result.transport (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes) [Fact (Nat.Prime \u2191p)]\n  (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]] {\u03b9 : Type} (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (T : Finset Nat.Primes) (ht : p \u2209 T)\n  (P : MvPolynomial (\u03b9 \u2295 \u21a5T) \u21a5(algebraicClosure \u211a \u2102)) :\n  (MvPolynomial.aeval (Sum.elim (fun i => \u2191(NumberField.Units.regulator (F i))) fun q => \u2191(PrimeLog.logp \u2191q))) P = 0 \u2194\n    (MvPolynomial.aeval (Sum.elim (fun i => LocalLogs.localReg L p j (F i) \u22ef) fun q => (\u2191\u2191\u2191q).log)) P = 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:59:0: RegulatorRelations.Result.local_regulators (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]] {\u03b9 : Type} (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) [Fintype \u03b9] :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun i => LocalLogs.localReg L p j (F i) \u22ef) \u2194\n    LinearIndependent \u211a fun i => counts L F e (plain i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:60:0: RegulatorRelations.Result.local_test (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes) [Fact (Nat.Prime \u2191p)]\n  (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]] {\u03b9 J : Type} (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (T : Finset Nat.Primes) [Fintype \u03b9] [Fintype J]\n  (ht : p \u2209 T) (m : J \u2192 \u03b9 \u2192 \u2115) (a : J \u2192 \u21a5T \u2192 \u2115) :\n  (AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) \u2194\n    LinearIndependent \u211a fun k => PrimeLog.joint L T F e (0, m k) (a k)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:61:0: RegulatorRelations.Result.local_linear_test (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]] {\u03b9 J : Type} (F : \u03b9 \u2192 Type)\n  [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) (T : Finset Nat.Primes)\n  [Fintype \u03b9] (ht : p \u2209 T) (m : J \u2192 \u03b9 \u2192 \u2115) (a : J \u2192 \u21a5T \u2192 \u2115) :\n  (LinearIndependent \u21a5(algebraicClosure \u211a \u2102) fun k => LocalLogs.localMon L p j F e T (m k) (a k)) \u2194\n    Function.Injective fun k => PrimeLog.joint L T F e (0, m k) (a k)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:62:0: RegulatorRelations.Result.nonzero_at_every_prime (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :\n  LocalLogs.localReg L p j K h \u2260 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:63:0: RegulatorRelations.Result.rational_local_test (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) {\u03b9 : Type} (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)]\n  [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) [Fintype \u03b9] :\n  (AlgebraicIndependent \u211a fun i => LocalLogs.localReg L p j (F i) \u22ef) \u2194\n    LinearIndependent \u211a fun i => counts L F e (plain i)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:64:0: RegulatorRelations.Result.real_entry (L : IntermediateField \u211a \u2102) (p : Nat.Primes) [Fact (Nat.Prime \u2191p)]\n  (j : \u21a5L \u2192+* \u2102_[\u2191p]) (K : Type) [Field K] (h : Contains L K) (u : (NumberField.RingOfIntegers K)\u02e3)\n  (w : NumberField.InfinitePlace K) (hr : w.IsReal) :\n  LocalLogs.localEntry L p j K h u w =\n    (j ((into L K h w.embedding) ((algebraMap (NumberField.RingOfIntegers K) K) \u2191u))).log",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:65:0: RegulatorRelations.Result.exists_embedding (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] : Nonempty (\u21a5L \u2192+* \u2102_[\u2191p])",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:67:0: 'OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:68:0: 'NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:69:0: 'OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:70:0: 'PadicComplex.log_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:71:0: 'RegulatorRelations.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:72:0: 'RegulatorRelations.specialize_pi' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:73:0: 'RegulatorRelations.positive_ne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:74:0: 'RegulatorRelations.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:75:0: 'RegulatorRelations.lift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:76:0: 'RegulatorRelations.commonField' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:77:0: 'RegulatorRelations.reg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:78:0: 'RegulatorRelations.det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:79:0: 'RegulatorRelations.sqUnit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:80:0: 'RegulatorRelations.exp_log_sq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:81:0: 'RegulatorRelations.exp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:82:0: 'RegulatorRelations.lift_twice' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:83:0: 'RegulatorRelations.col_apply' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:84:0: 'RegulatorRelations.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:85:0: 'RegulatorRelations.raw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:86:0: 'RegulatorRelations.act' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:87:0: 'RegulatorRelations.turn_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:88:0: 'RegulatorRelations.linked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:89:0: 'RegulatorRelations.linked_prod' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:90:0: 'RegulatorRelations.linked_det' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:91:0: 'RegulatorRelations.linked_reg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:92:0: 'RegulatorRelations.interpolate_space' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:93:0: 'RegulatorRelations.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:94:0: 'RegulatorRelations.match_entry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:95:0: 'RegulatorRelations.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:96:0: 'RegulatorRelations.signedReg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:97:0: 'RegulatorRelations.mon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:98:0: 'RegulatorRelations.sub_id' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:99:0: 'RegulatorRelations.sub_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:100:0: 'RegulatorRelations.realize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:101:0: 'RegulatorRelations.linked_mon' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:102:0: 'RegulatorRelations.transfer_relation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:103:0: 'RegulatorRelations.separated' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:104:0: 'RegulatorRelations.rationalize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:105:0: 'RegulatorRelations.rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:106:0: 'RegulatorRelations.equal_signature' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:107:0: 'RegulatorRelations.independence_implies_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:108:0: 'RegulatorRelations.ratios_imply_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:109:0: 'RegulatorRelations.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:110:0: 'RegulatorRelations.monomial_independence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:111:0: 'RegulatorRelations.powers_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:112:0: 'RegulatorRelations.power_mon' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:113:0: 'RegulatorRelations.algebraic_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:114:0: 'RegulatorRelations.algebraic_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:115:0: 'RegulatorRelations.root_discr_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:116:0: 'RegulatorRelations.residue_scale' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:117:0: 'RegulatorRelations.scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:118:0: 'RegulatorRelations.residue_mon' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:119:0: 'RegulatorRelations.residue_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:120:0: 'RegulatorRelations.character_filter' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:121:0: 'RegulatorRelations.same_character' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:122:0: 'RegulatorRelations.split_terms' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:123:0: 'RegulatorRelations.rational_rule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:124:0: 'RegulatorRelations.polynomial_relations' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:125:0: 'RegulatorRelations.equal_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:126:0: 'RegulatorRelations.test_eval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:127:0: 'RegulatorRelations.value_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:128:0: 'RegulatorRelations.probe_eval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:129:0: 'RegulatorRelations.probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:130:0: 'RegulatorRelations.probe_trace' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:131:0: 'RegulatorRelations.left_inj' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:132:0: 'RegulatorRelations.inside' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:133:0: 'RegulatorRelations.derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:134:0: 'RegulatorRelations.weight_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:135:0: 'RegulatorRelations.cancel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:136:0: 'RegulatorRelations.has_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:137:0: 'RegulatorRelations.has_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:138:0: 'RegulatorRelations.weight_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:139:0: 'RegulatorRelations.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:140:0: 'RegulatorRelations.equal_label' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:141:0: 'RegulatorRelations.finite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:142:0: 'RegulatorRelations.finite_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:143:0: 'RegulatorRelations.finite_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:144:0: 'RegulatorRelations.finite_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:145:0: 'RegulatorRelations.rationalRaw_cast' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:146:0: 'RegulatorRelations.traceQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:147:0: 'RegulatorRelations.vector_cast' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:148:0: 'RegulatorRelations.vector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:149:0: 'RegulatorRelations.vector_combine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:150:0: 'RegulatorRelations.nat_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:151:0: 'RegulatorRelations.linear_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:152:0: 'RegulatorRelations.rational_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:153:0: 'RegulatorRelations.algebraic_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:154:0: 'RegulatorRelations.residue_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:155:0: 'RegulatorRelations.regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:156:0: 'RegulatorRelations.polynomial_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:157:0: 'RegulatorRelations.common_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:158:0: 'RegulatorRelations.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:159:0: 'RegulatorRelations.calibrated_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:160:0: 'RegulatorRelations.twice_bar' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:161:0: 'RegulatorRelations.summed_over_places' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:162:0: 'RegulatorRelations.move_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:163:0: 'RegulatorRelations.hit_place' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:164:0: 'RegulatorRelations.atPlace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:165:0: 'RegulatorRelations.raw_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:166:0: 'RegulatorRelations.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:167:0: 'RegulatorRelations.vector_counts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:168:0: 'RegulatorRelations.quotient_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:169:0: 'RegulatorRelations.quotient_rational' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:170:0: 'RegulatorRelations.counts_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:171:0: 'RegulatorRelations.scaled_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:172:0: 'RegulatorRelations.scaled_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:173:0: 'RegulatorRelations.scaled_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:174:0: 'RegulatorRelations.residue_limits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:175:0: 'RegulatorRelations.Permutations.promote_transit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:176:0: 'RegulatorRelations.Permutations.promote_cc' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:177:0: 'RegulatorRelations.Permutations.turn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:178:0: 'RegulatorRelations.Permutations.turn_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:179:0: 'RegulatorRelations.Permutations.turn_cc' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:180:0: 'RegulatorRelations.Permutations.turn_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:181:0: 'RegulatorRelations.Permutations.character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:182:0: 'RegulatorRelations.Permutations.character_swap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:183:0: 'RegulatorRelations.Permutations.annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:184:0: 'RegulatorRelations.Permutations.character_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:185:0: 'RegulatorRelations.Permutations.derangement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:186:0: 'RegulatorRelations.Permutations.counts_promote' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:187:0: 'RegulatorRelations.Permutations.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:188:0: 'RegulatorRelations.Permutations.character_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:189:0: 'RegulatorRelations.Permutations.character_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:190:0: 'RegulatorRelations.Permutations.character_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:191:0: 'RegulatorRelations.Permutations.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:192:0: 'RegulatorRelations.Permutations.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:193:0: 'RegulatorRelations.Result.logarithms' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:194:0: 'RegulatorRelations.Result.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:195:0: 'RegulatorRelations.Result.algebraic_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:196:0: 'RegulatorRelations.Result.independent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:197:0: 'RegulatorRelations.Result.linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:198:0: 'RegulatorRelations.Result.rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:199:0: 'RegulatorRelations.Result.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:200:0: 'RegulatorRelations.Result.regulators' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:201:0: 'RegulatorRelations.Result.residues' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:202:0: 'RegulatorRelations.Result.residue_from_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:203:0: 'RegulatorRelations.Result.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:204:0: 'RegulatorRelations.Result.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:205:0: 'RegulatorRelations.Result.real_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:206:0: 'RegulatorRelations.Permutations.character_cc' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:207:0: 'RegulatorRelations.Permutations.residue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:208:0: 'RegulatorRelations.Permutations.residue_counts_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:209:0: 'RegulatorRelations.Permutations.equal_residue_of_character' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:210:0: 'RegulatorRelations.Permutations.witness_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:211:0: 'RegulatorRelations.Permutations.residue_pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:212:0: 'RegulatorRelations.Permutations.residue_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:213:0: 'RegulatorRelations.PrimeLog.exists_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:214:0: 'RegulatorRelations.PrimeLog.cost_entry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:215:0: 'RegulatorRelations.PrimeLog.logp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:216:0: 'RegulatorRelations.PrimeLog.logp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:217:0: 'RegulatorRelations.PrimeLog.cost_prime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:218:0: 'RegulatorRelations.PrimeLog.twist_entry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:219:0: 'RegulatorRelations.PrimeLog.twist_prime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:220:0: 'RegulatorRelations.PrimeLog.twist_reg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:221:0: 'RegulatorRelations.PrimeLog.product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:222:0: 'RegulatorRelations.PrimeLog.mult_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:223:0: 'RegulatorRelations.PrimeLog.twist_mon' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:224:0: 'RegulatorRelations.PrimeLog.linked_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:225:0: 'RegulatorRelations.PrimeLog.separated_primes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:226:0: 'RegulatorRelations.PrimeLog.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:227:0: 'RegulatorRelations.PrimeLog.joint_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:228:0: 'RegulatorRelations.PrimeLog.power_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:229:0: 'RegulatorRelations.PrimeLog.joint_combine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:230:0: 'RegulatorRelations.PrimeLog.joint_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:231:0: 'RegulatorRelations.PrimeLog.joint_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:232:0: 'RegulatorRelations.PrimeLog.joint_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:233:0: 'RegulatorRelations.PrimeLog.multiplied_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:234:0: 'RegulatorRelations.PrimeLog.multiplied_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:235:0: 'RegulatorRelations.PrimeLog.one_prime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:236:0: 'RegulatorRelations.Result.with_primes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:237:0: 'RegulatorRelations.Result.prime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:238:0: 'RegulatorRelations.Result.prime_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:239:0: 'RegulatorRelations.Result.distinguished_prime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:240:0: 'RegulatorRelations.Result.residue_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:241:0: 'RegulatorRelations.Result.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:242:0: 'RegulatorRelations.LocalLogs.exists_log' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:243:0: 'RegulatorRelations.LocalLogs.toLocal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:244:0: 'RegulatorRelations.LocalLogs.trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:245:0: 'RegulatorRelations.LocalLogs.clear_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:246:0: 'RegulatorRelations.LocalLogs.span_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:247:0: 'RegulatorRelations.LocalLogs.map_basis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:248:0: 'RegulatorRelations.LocalLogs.padic_basis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:249:0: 'RegulatorRelations.LocalLogs.complex_basis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:250:0: 'RegulatorRelations.LocalLogs.linked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:251:0: 'RegulatorRelations.LocalLogs.entry_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:252:0: 'RegulatorRelations.LocalLogs.entry_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:253:0: 'RegulatorRelations.LocalLogs.sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:254:0: 'RegulatorRelations.LocalLogs.prod_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:255:0: 'RegulatorRelations.LocalLogs.det_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:256:0: 'RegulatorRelations.LocalLogs.neg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:257:0: 'RegulatorRelations.LocalLogs.reg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:258:0: 'RegulatorRelations.LocalLogs.prime_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:259:0: 'RegulatorRelations.LocalLogs.poly_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:260:0: 'RegulatorRelations.LocalLogs.regulator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:261:0: 'RegulatorRelations.LocalLogs.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:262:0: 'RegulatorRelations.LocalLogs.poly_transport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:263:0: 'RegulatorRelations.LocalLogs.local_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:264:0: 'RegulatorRelations.LocalLogs.local_regulator_rank' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:265:0: 'RegulatorRelations.LocalLogs.all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:266:0: 'RegulatorRelations.LocalLogs.local_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:267:0: 'RegulatorRelations.LocalLogs.local_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:268:0: 'RegulatorRelations.Result.transport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:269:0: 'RegulatorRelations.Result.local_regulators' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:270:0: 'RegulatorRelations.Result.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:271:0: 'RegulatorRelations.Result.local_linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:272:0: 'RegulatorRelations.Result.nonzero_at_every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:273:0: 'RegulatorRelations.Result.rational_local_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:274:0: 'RegulatorRelations.Result.real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:275:0: 'RegulatorRelations.Result.exists_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:278:0: RegulatorRelations.LocalLogs.padic_basis_of_independence (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]]\n  (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) {B : Set \u211d} (hb : B \u2286 LocalLogs.clean L p)\n  (hli : LinearIndependent \u211a Subtype.val) :\n  AlgebraicIndependent \u21a5(algebraicClosure \u211a \u2102) fun x => (LocalLogs.toLocal L p j) \u2191x",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:279:0: RegulatorRelations.LocalLogs.linked_from_padic (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]]\n  (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) :\n  \u2203 S,\n    (\u2200 x \u2208 LocalLogs.clean L p, (\u2191x, (LocalLogs.toLocal L p j) x) \u2208 S) \u2227\n      \u2200 (x : \u2102) (y : \u2102_[\u2191p]), (x, y) \u2208 S \u2192 y = 0 \u2192 x = 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:280:0: RegulatorRelations.LocalLogs.local_nonzero_padic (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) [Algebra \u21a5(algebraicClosure \u211a \u2102) \u2102_[\u2191p]] (K : Type) [Field K]\n  [NumberField K] (h : Contains L K) (hi : OAI.NumberTheory.Transcendence.PadicLogarithms.Independence) :\n  LocalLogs.localReg L p j K h \u2260 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:281:0: RegulatorRelations.Result.nonzero_at_every_prime_padic (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] (p : Nat.Primes)\n  [Fact (Nat.Prime \u2191p)] (j : \u21a5L \u2192+* \u2102_[\u2191p]) (K : Type) [Field K] [NumberField K] (h : Contains L K) :\n  LocalLogs.localReg L p j K h \u2260 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:283:0: 'RegulatorRelations.LocalLogs.padic_basis_of_independence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:284:0: 'RegulatorRelations.LocalLogs.linked_from_padic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:285:0: 'RegulatorRelations.LocalLogs.local_nonzero_padic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:286:0: 'RegulatorRelations.Result.nonzero_at_every_prime_padic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:289:0: RegulatorRelations.RelationIdeal.mem_span_of_grouped.{u_1, u_2, u_3} {\u03c3 : Type u_1} {W : Type u_2} {R : Type u_3}\n  [Field R] [DecidableEq W] (label : (\u03c3 \u2192\u2080 \u2115) \u2192 W) (w : (\u03c3 \u2192\u2080 \u2115) \u2192 R) (hw : \u2200 (d : \u03c3 \u2192\u2080 \u2115), w d \u2260 0)\n  (p : MvPolynomial \u03c3 R) (hp : \u2200 b \u2208 p.support, \u2211 d \u2208 p.support with label d = label b, p.coeff d * w d = 0) :\n  p \u2208 Ideal.span (RelationIdeal.binomials label w)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:290:0: RegulatorRelations.RelationIdeal.ker_eq_span.{u_1, u_2, u_3, u_4} {\u03c3 : Type u_1} {W : Type u_2} {R : Type u_3}\n  {A : Type u_4} [Field R] [CommRing A] [DecidableEq W] (f : MvPolynomial \u03c3 R \u2192+* A) (label : (\u03c3 \u2192\u2080 \u2115) \u2192 W)\n  (w : (\u03c3 \u2192\u2080 \u2115) \u2192 R) (hw : \u2200 (d : \u03c3 \u2192\u2080 \u2115), w d \u2260 0)\n  (hgroup :\n    \u2200 (p : MvPolynomial \u03c3 R), f p = 0 \u2192 \u2200 b \u2208 p.support, \u2211 d \u2208 p.support with label d = label b, p.coeff d * w d = 0)\n  (hbin :\n    \u2200 (d e : \u03c3 \u2192\u2080 \u2115),\n      label d = label e \u2192 f (RelationIdeal.weightedMonomial w d) = f (RelationIdeal.weightedMonomial w e)) :\n  RingHom.ker f = Ideal.span (RelationIdeal.binomials label w)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:291:0: RegulatorRelations.PrimeLog.relationWeight_ne_zero {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (r : \u03b9 \u2192 \u211a)\n  (hr : \u2200 (i : \u03b9), 0 < r i) (m : J \u2192 Exponents \u03b9) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0)\n  (d : J \u2192\u2080 \u2115) : PrimeLog.relationWeight r m u d \u2260 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:292:0: RegulatorRelations.PrimeLog.aeval_weightedMonomial {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (S : Finset Nat.Primes)\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (r : \u03b9 \u2192 \u211a) (m : J \u2192 Exponents \u03b9)\n  (a : J \u2192 \u21a5S \u2192 \u2115) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) (d : J \u2192\u2080 \u2115) :\n  (MvPolynomial.aeval fun j => \u2191(u j) * PrimeLog.total S F (m j) (a j))\n      (RelationIdeal.weightedMonomial (PrimeLog.relationWeight r m u) d) =\n    PrimeLog.total S F (combine m d) (PrimeLog.combineP S a d) / \u2191(normalizer r (combine m d))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:293:0: RegulatorRelations.PrimeLog.normalized_total_eq {\u03b9 : Type} [Fintype \u03b9] (L : IntermediateField \u211a \u2102)\n  (S : Finset Nat.Primes) (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)]\n  (e : \u2200 (i : \u03b9), Contains L (F i)) {r : \u03b9 \u2192 \u211a} (hr : compatible L F e r) {m n : Exponents \u03b9} {a b : \u21a5S \u2192 \u2115}\n  (h : PrimeLog.joint L S F e m a = PrimeLog.joint L S F e n b) :\n  PrimeLog.total S F m a / \u2191(normalizer r m) = PrimeLog.total S F n b / \u2191(normalizer r n)",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:294:0: RegulatorRelations.PrimeLog.relation_ideal {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (L : IntermediateField \u211a \u2102)\n  [NumberField \u21a5L] (S : Finset Nat.Primes) (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)]\n  (e : \u2200 (i : \u03b9), Contains L (F i)) (law : LogarithmTheorem) {r : \u03b9 \u2192 \u211a} (hr : compatible L F e r) (m : J \u2192 Exponents \u03b9)\n  (a : J \u2192 \u21a5S \u2192 \u2115) (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)) (hu : \u2200 (j : J), u j \u2260 0) :\n  RingHom.ker (MvPolynomial.aeval fun j => \u2191(u j) * PrimeLog.total S F (m j) (a j)).toRingHom =\n    Ideal.span (RelationIdeal.binomials (PrimeLog.relationRow L S F e m a) (PrimeLog.relationWeight r m u))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:295:0: RegulatorRelations.PrimeLog.normalizer_combine {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (r : \u03b9 \u2192 \u211a) (m : J \u2192 Exponents \u03b9)\n  (d : J \u2192\u2080 \u2115) : normalizer r (combine m d) = \u220f j, normalizer r (m j) ^ d j",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:296:0: RegulatorRelations.PrimeLog.inverseCalibration_ne_zero {\u03b9 J : Type} [Fintype \u03b9] (r : \u03b9 \u2192 \u211a) (hr : \u2200 (i : \u03b9), 0 < r i)\n  (m : J \u2192 Exponents \u03b9) (j : J) : PrimeLog.inverseCalibration r m j \u2260 0",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:297:0: RegulatorRelations.PrimeLog.relationWeight_inverseCalibration {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (r : \u03b9 \u2192 \u211a)\n  (hr : \u2200 (i : \u03b9), 0 < r i) (m : J \u2192 Exponents \u03b9) :\n  PrimeLog.relationWeight r m (PrimeLog.inverseCalibration r m) = fun x => 1",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:298:0: RegulatorRelations.PrimeLog.normalized_relation_ideal {\u03b9 J : Type} [Fintype \u03b9] [Fintype J] (L : IntermediateField \u211a \u2102)\n  [NumberField \u21a5L] (S : Finset Nat.Primes) (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)]\n  (e : \u2200 (i : \u03b9), Contains L (F i)) (law : LogarithmTheorem) {r : \u03b9 \u2192 \u211a} (hr : compatible L F e r) (m : J \u2192 Exponents \u03b9)\n  (a : J \u2192 \u21a5S \u2192 \u2115) :\n  RingHom.ker (MvPolynomial.aeval fun j => PrimeLog.total S F (m j) (a j) / \u2191(normalizer r (m j))).toRingHom =\n    Ideal.span\n      {p |\n        \u2203 d b,\n          PrimeLog.relationRow L S F e m a d = PrimeLog.relationRow L S F e m a b \u2227\n            p = (MvPolynomial.monomial d) 1 - (MvPolynomial.monomial b) 1}",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:299:0: RegulatorRelations.Result.prime_relation_ideals (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9]\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r,\n    (\u2200 (i : \u03b9), 0 < r i) \u2227\n      \u2200 (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5T \u2192 \u2115),\n        RingHom.ker (MvPolynomial.aeval fun j => PrimeLog.total T F (m j) (a j) / \u2191(normalizer r (m j))).toRingHom =\n            Ideal.span\n              {p |\n                \u2203 d b,\n                  PrimeLog.relationRow L T F e m a d = PrimeLog.relationRow L T F e m a b \u2227\n                    p = (MvPolynomial.monomial d) 1 - (MvPolynomial.monomial b) 1} \u2227\n          \u2200 (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)),\n            (\u2200 (j : J), u j \u2260 0) \u2192\n              RingHom.ker (MvPolynomial.aeval fun j => \u2191(u j) * PrimeLog.total T F (m j) (a j)).toRingHom =\n                Ideal.span (RelationIdeal.binomials (PrimeLog.relationRow L T F e m a) (PrimeLog.relationWeight r m u))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:300:0: RegulatorRelations.Result.prime_normalized_relation_ideal (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type}\n  [Fintype \u03b9] (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r,\n    (\u2200 (i : \u03b9), 0 < r i) \u2227\n      \u2200 (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5T \u2192 \u2115),\n        RingHom.ker (MvPolynomial.aeval fun j => PrimeLog.total T F (m j) (a j) / \u2191(normalizer r (m j))).toRingHom =\n          Ideal.span\n            {p |\n              \u2203 d b,\n                PrimeLog.relationRow L T F e m a d = PrimeLog.relationRow L T F e m a b \u2227\n                  p = (MvPolynomial.monomial d) 1 - (MvPolynomial.monomial b) 1}",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:301:0: RegulatorRelations.Result.prime_relation_ideal (L : IntermediateField \u211a \u2102) [NumberField \u21a5L] {\u03b9 : Type} [Fintype \u03b9]\n  (F : \u03b9 \u2192 Type) [(i : \u03b9) \u2192 Field (F i)] [\u2200 (i : \u03b9), NumberField (F i)] (e : \u2200 (i : \u03b9), Contains L (F i)) :\n  \u2203 r,\n    (\u2200 (i : \u03b9), 0 < r i) \u2227\n      \u2200 (T : Finset Nat.Primes) {J : Type} [inst : Fintype J] (m : J \u2192 Exponents \u03b9) (a : J \u2192 \u21a5T \u2192 \u2115)\n        (u : J \u2192 \u21a5(algebraicClosure \u211a \u2102)),\n        (\u2200 (j : J), u j \u2260 0) \u2192\n          RingHom.ker (MvPolynomial.aeval fun j => \u2191(u j) * PrimeLog.total T F (m j) (a j)).toRingHom =\n            Ideal.span (RelationIdeal.binomials (PrimeLog.relationRow L T F e m a) (PrimeLog.relationWeight r m u))",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:303:0: 'RegulatorRelations.RelationIdeal.mem_span_of_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:304:0: 'RegulatorRelations.RelationIdeal.ker_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:305:0: 'RegulatorRelations.PrimeLog.relationWeight_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:306:0: 'RegulatorRelations.PrimeLog.aeval_weightedMonomial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:307:0: 'RegulatorRelations.PrimeLog.normalized_total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:308:0: 'RegulatorRelations.PrimeLog.relation_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:309:0: 'RegulatorRelations.PrimeLog.normalizer_combine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:310:0: 'RegulatorRelations.PrimeLog.inverseCalibration_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:311:0: 'RegulatorRelations.PrimeLog.relationWeight_inverseCalibration' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:312:0: 'RegulatorRelations.PrimeLog.normalized_relation_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:313:0: 'RegulatorRelations.Result.prime_relation_ideals' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:314:0: 'RegulatorRelations.Result.prime_normalized_relation_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      },
+      {
+        "message": "RegulatorIdealTarget.lean:315:0: 'RegulatorRelations.Result.prime_relation_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "level": "info"
+      }
+    ],
+    "inputs": [
+      [
+        "deps",
+        [
+          [
+            "regulator_relations/RegulatorIdealTarget:extraDep",
+            [
+              [
+                "@regulator_relations:extraDep",
+                "00000000000006bb"
+              ]
+            ]
+          ],
+          [
+            "imports",
+            [
+              [
+                "RegulatorAuditTarget transitive imports (legacy)",
+                "40c877039766b5ba"
+              ],
+              [
+                "RegulatorAuditTarget:importAllArts",
+                "50c9d448dd3a3c67"
+              ],
+              [
+                "ClosedRelationIdeal transitive imports (legacy)",
+                "5e73573a659a2e03"
+              ],
+              [
+                "ClosedRelationIdeal:importAllArts",
+                "07083d412680a115"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "libs",
+        [
+          [
+            "import dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "package external libraries",
+            "00000000000006bb"
+          ],
+          [
+            "module dynlibs",
+            "00000000000006bb"
+          ],
+          [
+            "module plugins",
+            "00000000000006bb"
+          ]
+        ]
+      ],
+      [
+        "Lean 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52",
+        "e9f3658beb070375"
+      ],
+      [
+        "/workspace/scratch/9cedad61dc0d/audits/regulator/build/Proof/RegulatorIdealTarget.lean",
+        "ebd1b28ae953240e"
+      ],
+      [
+        "options",
+        "00000000000006bb"
+      ],
+      [
+        "isModule: false",
+        "feefd2a0d3a1847e"
+      ],
+      [
+        "Module.name: RegulatorIdealTarget",
+        "7263618f35b2ddda"
+      ],
+      [
+        "Package.id?: (some regulator_relations)",
+        "7857456fc82db0d7"
+      ],
+      [
+        "Module.leanArgs: #[]",
+        "00000000000006bb"
+      ]
+    ],
+    "depHash": "1dd5edc0a2590bab"
+  }
+}

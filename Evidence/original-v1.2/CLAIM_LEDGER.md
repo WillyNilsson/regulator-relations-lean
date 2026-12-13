@@ -1,0 +1,54 @@
+# Claim ledger
+
+This ledger distinguishes formal types, written deductions and finite checks.
+The current default target is `Proof/RegulatorAuditTarget.lean`. Its complete
+source build and 213 exact dependency reports passed, as did serialized
+ordinary kernel replay of all fourteen local modules against their compiled
+imports. The new p-adic-only theorem additionally passed a fresh kernel replay
+including its entire import graph. The full complex-plus-p-adic import graph
+was not freshly replayed again in this audit. `Evidence/replay.txt` is the
+historical v1.1 record; current receipts have the `current-` prefix.
+No formal check of priority or of every written corollary is claimed.
+
+| Manuscript claim | Formal source / evidence | Exact scope |
+| --- | --- | --- |
+| Equal rows give a common positive rational calibration | `Regulators.common_normalization`, `quotient_rational` | No `LogarithmTheorem` premise. All field scales chosen together. |
+| Algebraic regulator/pi monomial quotient iff row equality | `Result.ratios`, `Result.algebraic_iff_rational` | Actual regulator values and pi; complex logarithm input supplied by `Closed.logarithms`. |
+| Joint algebraic independence with prime logarithms | `Result.with_primes` | Finite monomial family, nonzero algebraic scales; weighted rows independent over Q. |
+| Joint linear independence with prime logarithms | `Result.prime_linear` | Nonzero algebraic scales; row injectivity. |
+| One normalization works for every finite prime set and polynomial | `Result.prime_polynomial` | Existential positive rational scales precede universal prime set, family, scales and polynomial. |
+| All relations form the equal-row binomial ideal | Written deduction from `Result.prime_polynomial` | Coefficient grouping has a formal counterpart; `Ideal.span` equality is not a named target. |
+| Transcendence degree equals row rank | Written deduction from `Result.with_primes` | Formal theorem states algebraic independence iff linear independence; transcendence-degree reformulation uses a maximal independent subfamily. |
+| Regulator and residue independence | `Result.regulators`, `Result.residues` | Uses actual Mathlib regulator and zeta residue definitions. |
+| Residue understood as a one-sided limit at one | `Result.residue_from_limit` | Connects any supplied limiting values to Mathlib's residue. |
+| Families with a real embedding | `Result.real_family` | Normal containing field; each field has a real embedding. |
+| Real-embedding pair test | `Result.real_pair` | Degrees exceed one; formal conclusion compares permutation characters. Zeta equivalence is a written use of Gassmann--Perlis. |
+| Residue pair dependence iff linear dependence | `Result.residue_pair`, `Result.pair_linear` | Arbitrary signatures, degrees exceed one. |
+| Local polynomial transport | `Result.transport`, `local_test`, `local_linear_test` | Specified signed conjugation-symmetrized determinant, prime excluded from added logarithms; both inputs used in the existing formal route. |
+| Nonvanishing of every specified local determinant | `Result.nonzero_at_every_prime_padic` in `PadicNonvanishing.lean` | New closed theorem supplies only the p-adic transcendence input. Its helpers expose that input explicitly. The reduced graph passed fresh kernel replay. The original `Result.nonzero_at_every_prime` remains available with both inputs. |
+| Real-place local formula | `Result.real_entry` | Identifies the chosen entry with the usual p-adic logarithm at a real place. |
+| Tensor Gram formula, CM interpretation | Written proof; `Checks/check.py` | 3,572 finite pair checks are examples, not a universal proof. |
+| Joint Artin orbit products | Written proof | Uses Artin/Brauer induction, common denominator/root argument and orbit orthogonality; no complete Lean theorem here. |
+| V4/S3 polynomial examples and local-minor distinction | `Checks/check_polynomial_identities.py` | Exact finite symbolic checks; no approximation of transcendental values. |
+
+## Upstream entry points
+
+Complex input:
+`OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms`.
+Its explicit hypotheses are algebraic exponentials and rational linear
+independence. Its conclusion is algebraic independence over algebraic numbers.
+
+Local input:
+`OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms`.
+Its inputs are nonzero algebraic p-adic arguments with rationally independent
+normalized logarithms. Its conclusion is algebraic independence over the
+algebraic-number subfield of the p-adic completion. `LocalLogs.padic_basis`
+transfers this to the coefficient-field embedding used in the manuscript.
+
+Both entry files and five p-adic defining/API files were independently
+fetched at the pinned upstream commit and matched byte for byte. See
+`Evidence/upstream_entry_provenance.json` and
+`Evidence/upstream_padic_semantics_provenance.json`. The remaining 852 vendored
+files match the supplied upstream hash inventory. The new helpers use the
+same normalized p-adic logarithm; no complex logarithm entry module occurs
+in their 300-module local/upstream closure.

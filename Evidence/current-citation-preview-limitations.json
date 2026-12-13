@@ -1,0 +1,43 @@
+{
+  "preview_source_sha256": "3f351364c84e27750cff18f83b29b7323179d532a1a4b3d69d83ac042b2d0596",
+  "preview_ready": true,
+  "preview_reported_verified_count": 9,
+  "manual_rejections": [
+    {
+      "arxiv_id": null,
+      "cite_key": "OAI",
+      "doi": "10.1017/9781009170314.014",
+      "doi_url": "https://doi.org/10.1017/9781009170314.014",
+      "raw_title": "Schanuel's conjecture",
+      "resolved_title": "Schanuel\u2019s Conjecture and Ax\u2013Schanuel",
+      "resolver": "crossref-title",
+      "similarity": 1,
+      "status": "verified"
+    },
+    {
+      "arxiv_id": null,
+      "cite_key": "OAIP",
+      "doi": "10.1017/9781009170314.014",
+      "doi_url": "https://doi.org/10.1017/9781009170314.014",
+      "raw_title": "The $p$-adic Schanuel conjecture",
+      "resolved_title": "Schanuel\u2019s Conjecture and Ax\u2013Schanuel",
+      "resolver": "crossref-title",
+      "similarity": 0.833,
+      "status": "verified"
+    },
+    {
+      "arxiv_id": null,
+      "cite_key": "OAIL",
+      "doi": "10.4310/mrl.2015.v22.n5.a11",
+      "doi_url": "https://doi.org/10.4310/mrl.2015.v22.n5.a11",
+      "raw_title": "The conjectures of Leopoldt and Gross--Kuz'min",
+      "resolved_title": "On the conjectures of Gross and Leopoldt",
+      "resolver": "openalex",
+      "similarity": 0.8,
+      "status": "verified"
+    }
+  ],
+  "correct_sources": "The OAI, OAIP and OAIL entries in Manuscript/references.bib have exact pinned OpenAI GitHub URLs and intentionally no DOI.",
+  "decision": "Reject all three inferred identifiers. Retain the supplied accurate source titles, author/year and pinned URLs. The other six references matched their intended works.",
+  "scope": "Citation preview only; ready=true does not establish a correct bibliographic match, publication, or repository/kernel replay."
+}

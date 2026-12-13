@@ -1,0 +1,15 @@
+COMMAND: lake env leanchecker -v WeightedRelationIdeal
+replaying WeightedRelationIdeal
+RESULT: {"command": ["lake", "env", "leanchecker", "-v", "WeightedRelationIdeal"], "exit_code": 0, "seconds": 4.822}
+COMMAND: lake env leanchecker -v RegulatorRelationIdeal
+replaying RegulatorRelationIdeal
+RESULT: {"command": ["lake", "env", "leanchecker", "-v", "RegulatorRelationIdeal"], "exit_code": 0, "seconds": 15.357}
+COMMAND: lake env leanchecker -v NormalizedRelationIdeal
+replaying NormalizedRelationIdeal
+RESULT: {"command": ["lake", "env", "leanchecker", "-v", "NormalizedRelationIdeal"], "exit_code": 0, "seconds": 21.359}
+COMMAND: lake env leanchecker -v ClosedRelationIdeal
+replaying ClosedRelationIdeal
+RESULT: {"command": ["lake", "env", "leanchecker", "-v", "ClosedRelationIdeal"], "exit_code": 0, "seconds": 170.146}
+COMMAND: lake env leanchecker -v RegulatorIdealTarget
+replaying RegulatorIdealTarget
+RESULT: {"command": ["lake", "env", "leanchecker", "-v", "RegulatorIdealTarget"], "exit_code": 0, "seconds": 186.487}

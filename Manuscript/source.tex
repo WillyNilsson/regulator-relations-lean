@@ -23,7 +23,7 @@
 \setlength{\parindent}{1.1em}
 \setlength{\parskip}{.23em}
 \author{Willy Nilsson\quad{\small(project direction)}\\[3pt]\small Technical work and manuscript by ChatGPT/Codex}
-\date{13 December 2026 \quad $\cdot$ \quad Private manuscript 1.2}
+\date{13 December 2026 \quad $\cdot$ \quad Research manuscript 1.3}
 
 \newcommand{\Q}{\mathbb Q}
 \newcommand{\A}{\overline{\Q}}
@@ -449,7 +449,7 @@ Keeping only those representatives gives $yz-(y')^2=-y^2-y y'-(y')^2$. The two l
 
 \section{Verification and scope}\label{verification}
 
-The accompanying project uses Lean 4.34.1 with the Mathlib revision pinned in the manifest. The original entry point is \texttt{RegulatorTarget.lean}; the combined audit entry point is \texttt{RegulatorAuditTarget.lean}. The development begins with an explicit parameter for $\mathrm{(Log)}$ so that the elementary implications can be separated. The final theorems in the namespace \texttt{RegulatorRelations.Result} supply that parameter from the imported proof. The project does not import comparator challenge statements.
+The accompanying project uses Lean 4.34.1 with the Mathlib revision pinned in the manifest. The combined audit entry point is \texttt{RegulatorIdealTarget.lean}. The development begins with an explicit parameter for $\mathrm{(Log)}$ so that the elementary implications can be separated. The final theorems in the namespace \texttt{RegulatorRelations.Result} supply that parameter from the imported proof. The project does not import comparator challenge statements.
 
 \begin{center}\small
 \begin{tabular}{@{}p{.415\linewidth}p{.53\linewidth}@{}}
@@ -459,6 +459,7 @@ Claim in the paper & Main Lean declaration within \texttt{Result}\\
 Ratio test without prime powers & \texttt{ratios}, \texttt{algebraic\_iff\_rational}\\
 Linear and algebraic independence & \texttt{prime\_linear}, \texttt{with\_primes}\\
 Single normalization for all $P$ & \texttt{prime\_polynomial}\\
+Full relation ideals & \texttt{prime\_relation\_ideals}\\
 Actual regulators and residues & \texttt{regulators}, \texttt{residues}, \texttt{residue\_from\_limit}\\
 Real embeddings & \texttt{real\_family}, \texttt{real\_pair}\\
 Residue pairs & \texttt{residue\_pair}, \texttt{pair\_linear}\\
@@ -470,7 +471,9 @@ Local nonvanishing from $(\mathrm{Log}_p)$ alone & \texttt{nonzero\_at\_every\_p
 
 The main formal criterion uses all embeddings $L\to\C$ and only assumes $L$ contains the images of the given fields under all embeddings. A common such finite $L$ is constructed in \texttt{commonField}. In the Galois case these rows identify with \eqref{row}. The formal proof builds the matrices in coordinates with one place omitted. It recovers the trace by summing over conjugate fibres. In place of Newton's identities, it compares the logarithmic derivatives of the determinant polynomials along lines through the identity, clears denominators and uses the constant term one. The formal transport proof uses the kernel of the normalized $p$-adic logarithm and a valuation of the rational norm to eliminate the possible power of $p$.
 
-The coefficient grouping criterion is checked for nonnegative exponents, including arbitrary algebraic scales. The ideal-generation formulation, scalar clearing for Laurent expressions, transcendence degree terminology, character-to-zeta equivalence, tensor product formula, Artin applications and the worked examples are written consequences. For the real pair result the formal conclusion is inequality of permutation characters. The paper uses the classical arithmetic equivalence theorem for the reformulation. The local theorem uses precisely \eqref{padentry} with the real orientation. The additional declarations \texttt{real\_entry} and \texttt{nonzero\_at\_every\_prime} identify the real-place formula and give nonvanishing without an assumed embedding of the coefficient field. The supplementary file \texttt{PadicNonvanishing.lean} proves the last assertion from $(\mathrm{Log}_p)$ alone. Its helper statements take the exact p-adic independence proposition as their only transcendence input. The polynomial graph needs injectivity only of the local projection: a zero local determinant would force the corresponding real determinant to vanish, contradicting Dirichlet nonvanishing. The closed declaration \texttt{nonzero\_at\_every\_prime\_padic} supplies the imported p-adic theorem without invoking the complex logarithm theorem. The project tests the stated mathematics inside Lean's foundations. It cannot certify priority or evaluate which applications are significant.
+The coefficient grouping criterion and the full ideal-generation statement are checked for nonnegative exponents, including arbitrary nonzero algebraic scales. The declaration \texttt{prime\_relation\_ideals} chooses one positive rational calibration before every prime set and monomial family. It identifies the evaluation kernel with \texttt{Ideal.span} of all equal-row binomials, both in normalized coordinates and with the corresponding algebraic coefficient weights. The generic proof passes to the quotient by those binomials and sums each finite coefficient group.
+
+Scalar clearing for Laurent expressions, transcendence degree terminology, character-to-zeta equivalence, tensor product formula, Artin applications and the worked examples remain written consequences. For the real pair result the formal conclusion is inequality of permutation characters. The paper uses the classical arithmetic equivalence theorem for the reformulation. The local theorem uses precisely \eqref{padentry} with the real orientation. The additional declarations \texttt{real\_entry} and \texttt{nonzero\_at\_every\_prime} identify the real-place formula and give nonvanishing without an assumed embedding of the coefficient field. The supplementary file \texttt{PadicNonvanishing.lean} proves the last assertion from $(\mathrm{Log}_p)$ alone. Its helper statements take the exact p-adic independence proposition as their only transcendence input. The polynomial graph needs injectivity only of the local projection: a zero local determinant would force the corresponding real determinant to vanish, contradicting Dirichlet nonvanishing. The closed declaration \texttt{nonzero\_at\_every\_prime\_padic} supplies the imported p-adic theorem without invoking the complex logarithm theorem. The project tests the stated mathematics inside Lean's foundations. It cannot certify priority or evaluate which applications are significant.
 
 \begingroup\small
 \begin{thebibliography}{99}
